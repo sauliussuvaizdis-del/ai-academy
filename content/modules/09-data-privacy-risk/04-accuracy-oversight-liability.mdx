@@ -1,0 +1,103 @@
+---
+title: "Accuracy, human oversight and liability"
+module: 9
+lesson: "9.4"
+minutes: 8
+objectives:
+  - Design the right level of human oversight for each type of AI output
+  - Use contract clauses and disclaimers that set fair expectations
+  - Understand professional indemnity insurance and limits of liability
+lastChecked: 2026-12-03
+quiz: l09-04
+---
+
+## Why this matters
+
+AI will make mistakes. Your job isn't to promise it won't, but to design builds where mistakes are caught before they cause harm, and to agree in writing who is responsible for what. That protects your client, their customers and your business.
+
+## Core explanation
+
+### Oversight matched to risk
+
+Use the traffic-light check from [lesson 1.3](/lesson/1-3) to decide the level of human oversight:
+
+```mermaid
+flowchart TB
+  A["What could go wrong<br/>if this output is wrong?"] --> B["GREEN: internal, low impact<br/>(labels, summaries, logs)<br/>→ automatic + spot checks"]
+  B --> C["AMBER: customer-facing<br/>or money-related<br/>(replies, quotes, chasers)<br/>→ human approves before sending"]
+  C --> D["RED: safety, legal, health,<br/>decisions about people<br/>→ AI drafts only; competent<br/>person decides and signs"]
+```
+
+Oversight only works if it's **real**. Watch out for "rubber-stamping": when approvals become a habit, people click "approve" without reading. Keep approval screens short, highlight `[CHECK]` items, and review samples of approved outputs during support.
+
+### Measuring accuracy
+
+Agree how you'll measure accuracy for each build, for example: "At least 9 out of 10 drafts need no more than a small edit" or "Every extracted invoice total matches the document or is flagged". Record test results at handover, and track them in the monthly support report (lesson 13.3).
+
+### Who is liable?
+
+- **The client** is responsible for what their business sends to customers and decides about people. That's why approval steps matter.
+- **You** are responsible for building what you agreed, competently, and for giving honest advice about limits.
+- **Tool providers** limit their own liability heavily in their terms.
+
+### Contract clauses that set fair expectations
+
+Include clauses along these lines in your terms or proposal (adapt with legal advice):
+
+- **Nature of AI outputs:** "AI tools can produce inaccurate or incomplete outputs. The Client is responsible for reviewing outputs before they are sent to customers or relied on for business decisions, in line with the approval steps in the handover documentation."
+- **Scope of advice:** "The Consultant does not provide legal, tax, health and safety or financial advice. Where these issues arise, the Client should consult a suitably qualified adviser."
+- **Third-party tools:** "The solution relies on third-party services. The Consultant is not liable for their availability, changes to their features or pricing, or their outputs."
+- **Limitation of liability:** "The Consultant's total liability under this agreement is limited to the fees paid in the 12 months before the claim", excluding liabilities that can't be limited by law.
+- **Client responsibilities:** providing accurate information (price lists, policies), keeping it up to date, and following the documented approval process.
+
+<Callout type="money">
+Get **professional indemnity (PI) insurance** before your first paid project. It covers claims that your advice or work caused a client financial loss. For a small consultancy, PI cover is typically a few hundred pounds a year, depending on the level of cover and your activities. Add public liability if you visit client premises, and cyber cover if you hold client data.
+</Callout>
+
+### Customer-facing disclaimers
+
+Where customers interact with AI directly (chatbots, phone assistants), the client should tell them, for example: "You're chatting with our automated assistant. It can make mistakes; for anything important, our team will confirm." Remember the **Air Canada** case from [lesson 2.4](/lesson/2-4): a business can be held responsible for what its chatbot tells customers, so disclaimers don't replace accuracy.
+
+## Worked example: Okoro Roofing (continued)
+
+*Fictional business; all figures are an illustrative example.*
+
+The consultant's proposal for **Okoro Roofing** (lesson 7.1) included the clauses above, an approval step for every quote and customer reply, and a measured accuracy target ("8 of 10 quote drafts need under 15 minutes of editing"). Three months in, a draft quote missed scaffolding on a job. Femi caught it at review, because the handover note told him to check access items. The consultant added a "[CHECK] access and scaffolding" line to the template the same day, and logged it in the monthly report. No customer ever saw the mistake, and no one argued about who was responsible.
+
+## Tools
+
+<Callout type="changes" title="Changes fast: checked 3 December 2026">
+Insurance prices depend on turnover, activities and claims history. Get quotes from specialist brokers or insurers that cover IT and consultancy businesses.
+</Callout>
+
+| Item | What it's for | Approximate UK cost 🔄 |
+|---|---|---|
+| **Professional indemnity insurance** | Claims arising from your advice or work | Roughly £150–£600 a year for a small consultancy, depending on cover |
+| **Public liability insurance** | Injury or damage at client premises | Roughly £60–£200 a year |
+| **Cyber insurance** | Data breaches and cyber incidents | Roughly £150–£500 a year for small firms |
+| **Template terms of business** (e.g. from a legal template service or solicitor) | Contract base to adapt | From free templates to a few hundred pounds for a solicitor review |
+
+## Hands-on exercise
+
+<Exercise minutes={12} title="Write your AI terms schedule">
+
+Draft a one-page "AI services schedule" for your terms of business, using the five clause headings above in your own plain English. Then classify the outputs of three builds from Module 8 as green, amber or red, and write the oversight rule for each.
+
+**Expected result:** a one-page schedule covering AI output accuracy, scope of advice, third-party tools, limitation of liability and client responsibilities, plus a three-row oversight table (e.g. email labels = green, enquiry replies = amber, RAMS drafts = red). Mark the schedule "to be reviewed by a solicitor" before you use it.
+
+</Exercise>
+
+## Common mistakes
+
+1. **Promising accuracy** you can't guarantee.
+2. **Rubber-stamp approvals** that nobody really reads.
+3. **No limitation of liability** in your terms.
+4. **Working without PI insurance.**
+5. **Relying on disclaimers** instead of building accurate, checked systems.
+
+## Key takeaways
+
+- Match oversight to risk: **green automatic, amber approved, red drafted only**.
+- Make oversight **real**: short approval screens, highlighted checks, sample reviews.
+- Use **clear contract clauses**: AI limits, scope of advice, third-party tools, liability cap, client responsibilities.
+- Get **professional indemnity insurance** before your first paid project.

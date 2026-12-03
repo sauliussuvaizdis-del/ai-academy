@@ -1,0 +1,163 @@
+{
+ "id": "l13-04",
+ "title": "Lesson 13.4 quiz",
+ "kind": "lesson",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "What should a build template include?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Blueprint, prompts, information-sheet template, test plan and handover note",
+     "correct": true,
+     "explanation": "Correct: blueprint, prompts, information-sheet template, test plan and handover note."
+    },
+    {
+     "id": "b",
+     "text": "Client passwords",
+     "correct": false,
+     "explanation": "Never keep passwords in templates."
+    },
+    {
+     "id": "c",
+     "text": "Customer data",
+     "correct": false,
+     "explanation": "Strip all client data."
+    },
+    {
+     "id": "d",
+     "text": "Nothing",
+     "correct": false,
+     "explanation": "Templates save time."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "How do templates affect your effective hourly rate at a fixed price?",
+   "options": [
+    {
+     "id": "a",
+     "text": "It rises, because each build takes less time",
+     "correct": true,
+     "explanation": "Correct: it rises, because each build takes less time."
+    },
+    {
+     "id": "b",
+     "text": "It falls",
+     "correct": false,
+     "explanation": "The opposite."
+    },
+    {
+     "id": "c",
+     "text": "It stays the same",
+     "correct": false,
+     "explanation": "Time drops, so rate rises."
+    },
+    {
+     "id": "d",
+     "text": "It doesn't matter",
+     "correct": false,
+     "explanation": "It matters a lot."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "multi",
+   "prompt": "What do you need before using subcontractors? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "A written agreement covering confidentiality, data and IP",
+     "correct": true,
+     "explanation": "Yes: a written agreement covering confidentiality, data and IP belongs here."
+    },
+    {
+     "id": "b",
+     "text": "Limited access in client accounts",
+     "correct": true,
+     "explanation": "Yes: limited access in client accounts belongs here."
+    },
+    {
+     "id": "c",
+     "text": "Your review before handover",
+     "correct": true,
+     "explanation": "Yes: your review before handover belongs here."
+    },
+    {
+     "id": "d",
+     "text": "Giving them your clients outright",
+     "correct": false,
+     "explanation": "No. Keep the relationship."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "single",
+   "prompt": "What should you do before hiring help?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Productise: templates and checklists first",
+     "correct": true,
+     "explanation": "Correct: productise: templates and checklists first."
+    },
+    {
+     "id": "b",
+     "text": "Nothing",
+     "correct": false,
+     "explanation": "Without templates, briefing is constant."
+    },
+    {
+     "id": "c",
+     "text": "Raise prices tenfold",
+     "correct": false,
+     "explanation": "Not the prerequisite."
+    },
+    {
+     "id": "d",
+     "text": "Stop doing discovery",
+     "correct": false,
+     "explanation": "Keep discovery yourself."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "scenario",
+   "scenario": "Your fifth Enquiry Express took 5 hours versus 9 for the first, at the same £795.",
+   "prompt": "What happened to your effective rate?",
+   "options": [
+    {
+     "id": "a",
+     "text": "It rose from about £88 to about £159 an hour",
+     "correct": true,
+     "explanation": "Correct: £795 ÷ 9 vs £795 ÷ 5."
+    },
+    {
+     "id": "b",
+     "text": "It fell",
+     "correct": false,
+     "explanation": "Less time at the same price raises it."
+    },
+    {
+     "id": "c",
+     "text": "Unchanged",
+     "correct": false,
+     "explanation": "Time changed."
+    },
+    {
+     "id": "d",
+     "text": "It doubled to £1,590",
+     "correct": false,
+     "explanation": "That's the price doubled, not the rate."
+    }
+   ]
+  }
+ ]
+}

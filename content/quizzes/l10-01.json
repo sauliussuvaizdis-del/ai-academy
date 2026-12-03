@@ -1,0 +1,163 @@
+{
+ "id": "l10-01",
+ "title": "Lesson 10.1 quiz",
+ "kind": "lesson",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "When should you measure the baseline?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Before building anything",
+     "correct": true,
+     "explanation": "Correct: before building anything."
+    },
+    {
+     "id": "b",
+     "text": "After go-live",
+     "correct": false,
+     "explanation": "Then you can't compare."
+    },
+    {
+     "id": "c",
+     "text": "Never",
+     "correct": false,
+     "explanation": "You can't prove results without it."
+    },
+    {
+     "id": "d",
+     "text": "Only if the client asks",
+     "correct": false,
+     "explanation": "Always do it."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "How should extra jobs be valued?",
+   "options": [
+    {
+     "id": "a",
+     "text": "At profit (margin), not turnover",
+     "correct": true,
+     "explanation": "Correct: at profit (margin), not turnover."
+    },
+    {
+     "id": "b",
+     "text": "At turnover",
+     "correct": false,
+     "explanation": "Overstates the benefit."
+    },
+    {
+     "id": "c",
+     "text": "At the highest job value ever",
+     "correct": false,
+     "explanation": "Unrealistic."
+    },
+    {
+     "id": "d",
+     "text": "They shouldn't be counted",
+     "correct": false,
+     "explanation": "They often matter most, valued cautiously."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "multi",
+   "prompt": "Which are low-effort baseline methods? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Phone call logs",
+     "correct": true,
+     "explanation": "Yes. No extra work."
+    },
+    {
+     "id": "b",
+     "text": "Tally sheets for two weeks",
+     "correct": true,
+     "explanation": "Yes. Seconds per task."
+    },
+    {
+     "id": "c",
+     "text": "Sampling five typical tasks",
+     "correct": true,
+     "explanation": "Yes: sampling five typical tasks belongs here."
+    },
+    {
+     "id": "d",
+     "text": "A detailed daily timesheet for six months",
+     "correct": false,
+     "explanation": "No. Nobody keeps it up."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "scenario",
+   "scenario": "20 missed calls a month; half never call back; a quarter would become jobs at £400 profit.",
+   "prompt": "What's the monthly profit at risk?",
+   "options": [
+    {
+     "id": "a",
+     "text": "£1,000",
+     "correct": true,
+     "explanation": "Correct: 20 × 0.5 × 0.25 × £400."
+    },
+    {
+     "id": "b",
+     "text": "£8,000",
+     "correct": false,
+     "explanation": "That's 20 × £400 with no adjustments."
+    },
+    {
+     "id": "c",
+     "text": "£4,000",
+     "correct": false,
+     "explanation": "Missing the conversion factor."
+    },
+    {
+     "id": "d",
+     "text": "£100",
+     "correct": false,
+     "explanation": "Too low: recalculate 20 × 0.5 × 0.25 × £400."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "single",
+   "prompt": "What's a reasonable rough on-cost multiplier for employee hourly cost?",
+   "options": [
+    {
+     "id": "a",
+     "text": "About 1.2–1.3 times salary, divided by working hours",
+     "correct": true,
+     "explanation": "Correct, as a rule of thumb; use real figures where possible."
+    },
+    {
+     "id": "b",
+     "text": "Exactly 1.0",
+     "correct": false,
+     "explanation": "Ignores NI, pension and holiday."
+    },
+    {
+     "id": "c",
+     "text": "5 times",
+     "correct": false,
+     "explanation": "Far too high."
+    },
+    {
+     "id": "d",
+     "text": "0.5 times",
+     "correct": false,
+     "explanation": "Too low: on-costs add to salary, not reduce it."
+    }
+   ]
+  }
+ ]
+}

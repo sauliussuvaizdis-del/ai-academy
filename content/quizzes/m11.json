@@ -1,0 +1,318 @@
+{
+ "id": "m11",
+ "title": "Module 11 quiz: Packaging and Pricing",
+ "kind": "module",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "What's the main risk of underpricing?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Being busy but not profitable",
+     "correct": true,
+     "explanation": "Correct: being busy but not profitable."
+    },
+    {
+     "id": "b",
+     "text": "Too few emails",
+     "correct": false,
+     "explanation": "Not the issue."
+    },
+    {
+     "id": "c",
+     "text": "Clients paying too much",
+     "correct": false,
+     "explanation": "The opposite."
+    },
+    {
+     "id": "d",
+     "text": "Nothing",
+     "correct": false,
+     "explanation": "It's a common cause of failure."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "Which rung is most important for converting prospects?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Paid discovery",
+     "correct": true,
+     "explanation": "Correct: paid discovery."
+    },
+    {
+     "id": "b",
+     "text": "Unlimited free calls",
+     "correct": false,
+     "explanation": "Unsustainable."
+    },
+    {
+     "id": "c",
+     "text": "Training only",
+     "correct": false,
+     "explanation": "Usually later."
+    },
+    {
+     "id": "d",
+     "text": "Logo design",
+     "correct": false,
+     "explanation": "Not on the ladder."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "multi",
+   "prompt": "Which are good scope-creep defences? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "A clear exclusions list",
+     "correct": true,
+     "explanation": "Yes: a clear exclusions list belongs here."
+    },
+    {
+     "id": "b",
+     "text": "A written change process",
+     "correct": true,
+     "explanation": "Yes: a written change process belongs here."
+    },
+    {
+     "id": "c",
+     "text": "Acceptance criteria",
+     "correct": true,
+     "explanation": "Yes: acceptance criteria belongs here."
+    },
+    {
+     "id": "d",
+     "text": "Saying yes to everything",
+     "correct": false,
+     "explanation": "No. That's scope creep."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "scenario",
+   "scenario": "A client asks 'Can you do it cheaper?'",
+   "prompt": "What's the best approach?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Reduce the scope, not the quality or the rate",
+     "correct": true,
+     "explanation": "Correct: reduce the scope, not the quality or the rate."
+    },
+    {
+     "id": "b",
+     "text": "Discount by half immediately",
+     "correct": false,
+     "explanation": "Devalues your work."
+    },
+    {
+     "id": "c",
+     "text": "End the conversation",
+     "correct": false,
+     "explanation": "Too abrupt."
+    },
+    {
+     "id": "d",
+     "text": "Agree and cut testing",
+     "correct": false,
+     "explanation": "Creates risk."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "single",
+   "prompt": "Who should usually pay for tool subscriptions?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The client, directly on their own accounts",
+     "correct": true,
+     "explanation": "Correct: the client, directly on their own accounts."
+    },
+    {
+     "id": "b",
+     "text": "You, forever",
+     "correct": false,
+     "explanation": "You carry the risk."
+    },
+    {
+     "id": "c",
+     "text": "Nobody",
+     "correct": false,
+     "explanation": "Tools cost money."
+    },
+    {
+     "id": "d",
+     "text": "The tool provider",
+     "correct": false,
+     "explanation": "Not how it works."
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "type": "single",
+   "prompt": "What should every price state?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Whether it includes or excludes VAT",
+     "correct": true,
+     "explanation": "Correct: whether it includes or excludes VAT."
+    },
+    {
+     "id": "b",
+     "text": "Your star sign",
+     "correct": false,
+     "explanation": "Not relevant."
+    },
+    {
+     "id": "c",
+     "text": "The AI model version",
+     "correct": false,
+     "explanation": "Not needed in the price."
+    },
+    {
+     "id": "d",
+     "text": "Nothing",
+     "correct": false,
+     "explanation": "Clarity prevents disputes."
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "type": "single",
+   "prompt": "What's the purpose of named build products?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Clear, repeatable offers with fixed scope and price",
+     "correct": true,
+     "explanation": "Correct: clear, repeatable offers with fixed scope and price."
+    },
+    {
+     "id": "b",
+     "text": "To sound technical",
+     "correct": false,
+     "explanation": "Clarity, not jargon."
+    },
+    {
+     "id": "c",
+     "text": "To confuse competitors",
+     "correct": false,
+     "explanation": "Not the aim."
+    },
+    {
+     "id": "d",
+     "text": "To avoid writing scopes",
+     "correct": false,
+     "explanation": "You still need scopes."
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "type": "single",
+   "prompt": "When should you raise prices?",
+   "options": [
+    {
+     "id": "a",
+     "text": "When consistently busy, with case studies, for new clients first",
+     "correct": true,
+     "explanation": "Correct: when consistently busy, with case studies, for new clients first."
+    },
+    {
+     "id": "b",
+     "text": "Every week",
+     "correct": false,
+     "explanation": "Unsettling for clients."
+    },
+    {
+     "id": "c",
+     "text": "Never",
+     "correct": false,
+     "explanation": "Prices should reflect value and demand."
+    },
+    {
+     "id": "d",
+     "text": "Only for existing clients without notice",
+     "correct": false,
+     "explanation": "Unfair without notice."
+    }
+   ]
+  },
+  {
+   "id": "q9",
+   "type": "single",
+   "prompt": "How long should a proposal be?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Four pages at most",
+     "correct": true,
+     "explanation": "Correct: four pages at most."
+    },
+    {
+     "id": "b",
+     "text": "Forty pages",
+     "correct": false,
+     "explanation": "Nobody reads it."
+    },
+    {
+     "id": "c",
+     "text": "One line",
+     "correct": false,
+     "explanation": "Too little."
+    },
+    {
+     "id": "d",
+     "text": "As long as possible",
+     "correct": false,
+     "explanation": "Length doesn't sell."
+    }
+   ]
+  },
+  {
+   "id": "q10",
+   "type": "single",
+   "prompt": "Which tool in the course helps price builds?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The pricing calculator",
+     "correct": true,
+     "explanation": "Correct: the pricing calculator."
+    },
+    {
+     "id": "b",
+     "text": "The glossary",
+     "correct": false,
+     "explanation": "Not a calculator."
+    },
+    {
+     "id": "c",
+     "text": "The flashcards",
+     "correct": false,
+     "explanation": "Not a calculator."
+    },
+    {
+     "id": "d",
+     "text": "The role-plays",
+     "correct": false,
+     "explanation": "Not a calculator."
+    }
+   ]
+  }
+ ]
+}

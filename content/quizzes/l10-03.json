@@ -1,0 +1,162 @@
+{
+ "id": "l10-03",
+ "title": "Lesson 10.3 quiz",
+ "kind": "lesson",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "How long should the business case be?",
+   "options": [
+    {
+     "id": "a",
+     "text": "One page",
+     "correct": true,
+     "explanation": "Correct: one page."
+    },
+    {
+     "id": "b",
+     "text": "Twenty pages",
+     "correct": false,
+     "explanation": "Owners won't read it."
+    },
+    {
+     "id": "c",
+     "text": "Ten slides",
+     "correct": false,
+     "explanation": "Too much for a small firm."
+    },
+    {
+     "id": "d",
+     "text": "No document",
+     "correct": false,
+     "explanation": "A page helps the decision."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "Whose numbers are most persuasive?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The owner's own figures from discovery",
+     "correct": true,
+     "explanation": "Correct: the owner's own figures from discovery."
+    },
+    {
+     "id": "b",
+     "text": "Generic industry statistics",
+     "correct": false,
+     "explanation": "Often met with suspicion."
+    },
+    {
+     "id": "c",
+     "text": "Competitors' figures",
+     "correct": false,
+     "explanation": "Not relevant to their business."
+    },
+    {
+     "id": "d",
+     "text": "Made-up examples",
+     "correct": false,
+     "explanation": "Never invent figures."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "single",
+   "prompt": "How should you respond to 'those numbers look optimistic'?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Agree it's fair and walk through the cautious case",
+     "correct": true,
+     "explanation": "Correct: agree it's fair and walk through the cautious case."
+    },
+    {
+     "id": "b",
+     "text": "Insist they're right",
+     "correct": false,
+     "explanation": "Argumentative."
+    },
+    {
+     "id": "c",
+     "text": "Change the subject",
+     "correct": false,
+     "explanation": "Evasive answers lose trust."
+    },
+    {
+     "id": "d",
+     "text": "Offer a discount",
+     "correct": false,
+     "explanation": "Doesn't address the concern."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "multi",
+   "prompt": "What belongs in the seven-part one-pager? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The problem in their words",
+     "correct": true,
+     "explanation": "Yes: the problem in their words belongs here."
+    },
+    {
+     "id": "b",
+     "text": "Cost and payback",
+     "correct": true,
+     "explanation": "Yes: cost and payback belongs here."
+    },
+    {
+     "id": "c",
+     "text": "Risks and controls",
+     "correct": true,
+     "explanation": "Yes: risks and controls belongs here."
+    },
+    {
+     "id": "d",
+     "text": "The history of AI",
+     "correct": false,
+     "explanation": "No. Not relevant."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "single",
+   "prompt": "Why include risks in a business case?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Naming risks with controls makes the case more credible",
+     "correct": true,
+     "explanation": "Correct: naming risks with controls makes the case more credible."
+    },
+    {
+     "id": "b",
+     "text": "To scare the owner",
+     "correct": false,
+     "explanation": "Not the aim."
+    },
+    {
+     "id": "c",
+     "text": "Legal requirement",
+     "correct": false,
+     "explanation": "It's good practice."
+    },
+    {
+     "id": "d",
+     "text": "It doesn't help",
+     "correct": false,
+     "explanation": "It builds trust."
+    }
+   ]
+  }
+ ]
+}

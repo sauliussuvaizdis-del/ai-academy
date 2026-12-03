@@ -1,0 +1,163 @@
+{
+ "id": "l09-02",
+ "title": "Lesson 9.2 quiz",
+ "kind": "lesson",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "In a typical project, who is the controller?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The client's business",
+     "correct": true,
+     "explanation": "Correct. It decides why and how data is used."
+    },
+    {
+     "id": "b",
+     "text": "You, the consultant",
+     "correct": false,
+     "explanation": "You're usually a processor."
+    },
+    {
+     "id": "c",
+     "text": "The AI provider",
+     "correct": false,
+     "explanation": "Usually a processor for business services."
+    },
+    {
+     "id": "d",
+     "text": "The customer",
+     "correct": false,
+     "explanation": "They're the data subject."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "What must be in place between a controller and each processor?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A written data processing agreement",
+     "correct": true,
+     "explanation": "Correct. Required by UK GDPR."
+    },
+    {
+     "id": "b",
+     "text": "A handshake",
+     "correct": false,
+     "explanation": "Must be written."
+    },
+    {
+     "id": "c",
+     "text": "Nothing",
+     "correct": false,
+     "explanation": "A contract is required."
+    },
+    {
+     "id": "d",
+     "text": "A non-disclosure agreement only",
+     "correct": false,
+     "explanation": "An NDA doesn't cover the required terms."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "single",
+   "prompt": "Why avoid consumer AI accounts for client data?",
+   "options": [
+    {
+     "id": "a",
+     "text": "They generally lack a DPA and may use data for training unless settings change",
+     "correct": true,
+     "explanation": "Correct: they generally lack a DPA and may use data for training unless settings change."
+    },
+    {
+     "id": "b",
+     "text": "They're too fast",
+     "correct": false,
+     "explanation": "Speed isn't the issue."
+    },
+    {
+     "id": "c",
+     "text": "They don't work in the UK",
+     "correct": false,
+     "explanation": "They do work; the terms are the problem."
+    },
+    {
+     "id": "d",
+     "text": "They cost too much",
+     "correct": false,
+     "explanation": "Cost isn't the reason."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "multi",
+   "prompt": "What goes in a supplier register? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Each provider's role and plan",
+     "correct": true,
+     "explanation": "Yes: each provider's role and plan belongs here."
+    },
+    {
+     "id": "b",
+     "text": "Whether a DPA is in place",
+     "correct": true,
+     "explanation": "Yes: whether a DPA is in place belongs here."
+    },
+    {
+     "id": "c",
+     "text": "Data location and training policy",
+     "correct": true,
+     "explanation": "Yes: data location and training policy belongs here."
+    },
+    {
+     "id": "d",
+     "text": "The API keys",
+     "correct": false,
+     "explanation": "Never record keys in documents."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "scenario",
+   "scenario": "A US-based AI provider stores the client's data in the US.",
+   "prompt": "What should you check?",
+   "options": [
+    {
+     "id": "a",
+     "text": "That its DPA includes UK transfer safeguards, e.g. the UK Extension to the Data Privacy Framework or the IDTA/Addendum",
+     "correct": true,
+     "explanation": "Correct. Check and record it."
+    },
+    {
+     "id": "b",
+     "text": "Nothing: US storage is never allowed",
+     "correct": false,
+     "explanation": "Transfers are allowed with safeguards."
+    },
+    {
+     "id": "c",
+     "text": "Nothing: all transfers are fine",
+     "correct": false,
+     "explanation": "Safeguards are required."
+    },
+    {
+     "id": "d",
+     "text": "Whether the provider has a UK phone number",
+     "correct": false,
+     "explanation": "Not the relevant check."
+    }
+   ]
+  }
+ ]
+}

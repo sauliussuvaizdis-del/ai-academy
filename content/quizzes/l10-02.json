@@ -1,0 +1,163 @@
+{
+ "id": "l10-02",
+ "title": "Lesson 10.2 quiz",
+ "kind": "lesson",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "What's the payback period formula?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Build cost ÷ (monthly benefit − monthly running costs)",
+     "correct": true,
+     "explanation": "Correct: build cost ÷ (monthly benefit − monthly running costs)."
+    },
+    {
+     "id": "b",
+     "text": "Monthly benefit ÷ build cost",
+     "correct": false,
+     "explanation": "That's inverted."
+    },
+    {
+     "id": "c",
+     "text": "Build cost × 12",
+     "correct": false,
+     "explanation": "Not payback."
+    },
+    {
+     "id": "d",
+     "text": "Running costs ÷ benefit",
+     "correct": false,
+     "explanation": "Not payback."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "scenario",
+   "scenario": "Build £750; tools £15/month; monthly benefit £527.",
+   "prompt": "Roughly what's the payback?",
+   "options": [
+    {
+     "id": "a",
+     "text": "About 1.5 months",
+     "correct": true,
+     "explanation": "Correct: £750 ÷ £512."
+    },
+    {
+     "id": "b",
+     "text": "About 15 months",
+     "correct": false,
+     "explanation": "Off by a factor of ten."
+    },
+    {
+     "id": "c",
+     "text": "Immediate",
+     "correct": false,
+     "explanation": "There's a build cost to recover."
+    },
+    {
+     "id": "d",
+     "text": "Never",
+     "correct": false,
+     "explanation": "The benefit exceeds the running costs."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "single",
+   "prompt": "Which scenario should you lead with?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The cautious one",
+     "correct": true,
+     "explanation": "Correct. If it pays back, the decision is easy."
+    },
+    {
+     "id": "b",
+     "text": "The optimistic one",
+     "correct": false,
+     "explanation": "Looks like overselling."
+    },
+    {
+     "id": "c",
+     "text": "None",
+     "correct": false,
+     "explanation": "Show a range."
+    },
+    {
+     "id": "d",
+     "text": "Whichever is biggest",
+     "correct": false,
+     "explanation": "Undermines trust."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "multi",
+   "prompt": "What must be subtracted from the annual benefit in year one? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tool subscriptions",
+     "correct": true,
+     "explanation": "Yes: tool subscriptions belongs here."
+    },
+    {
+     "id": "b",
+     "text": "The build cost",
+     "correct": true,
+     "explanation": "Yes: the build cost belongs here."
+    },
+    {
+     "id": "c",
+     "text": "Retainer fees, if part of the package",
+     "correct": true,
+     "explanation": "Yes: retainer fees, if part of the package belongs here."
+    },
+    {
+     "id": "d",
+     "text": "The owner's salary",
+     "correct": false,
+     "explanation": "No. Not a project cost."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "single",
+   "prompt": "How should soft benefits be presented?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Listed separately, without pound values",
+     "correct": true,
+     "explanation": "Correct: listed separately, without pound values."
+    },
+    {
+     "id": "b",
+     "text": "With large pound values",
+     "correct": false,
+     "explanation": "Hard to justify."
+    },
+    {
+     "id": "c",
+     "text": "Hidden",
+     "correct": false,
+     "explanation": "They help the decision."
+    },
+    {
+     "id": "d",
+     "text": "As the main case",
+     "correct": false,
+     "explanation": "Lead with measurable figures."
+    }
+   ]
+  }
+ ]
+}

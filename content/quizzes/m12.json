@@ -1,0 +1,318 @@
+{
+ "id": "m12",
+ "title": "Module 12 quiz: Sales and Objection Handling",
+ "kind": "module",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "What's the best first source of clients for a new trades-focused consultant?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Their existing network and introductions",
+     "correct": true,
+     "explanation": "Correct: their existing network and introductions."
+    },
+    {
+     "id": "b",
+     "text": "National TV adverts",
+     "correct": false,
+     "explanation": "Not cost-effective."
+    },
+    {
+     "id": "c",
+     "text": "Mass cold emails",
+     "correct": false,
+     "explanation": "Compliance and quality risks."
+    },
+    {
+     "id": "d",
+     "text": "Waiting",
+     "correct": false,
+     "explanation": "Clients rarely come unprompted."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "What's the purpose of the first conversation?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Understand their pain, build trust, and agree a paid discovery",
+     "correct": true,
+     "explanation": "Correct: understand their pain, build trust, and agree a paid discovery."
+    },
+    {
+     "id": "b",
+     "text": "Sell the biggest package",
+     "correct": false,
+     "explanation": "Too early."
+    },
+    {
+     "id": "c",
+     "text": "Explain how AI works in detail",
+     "correct": false,
+     "explanation": "Not needed."
+    },
+    {
+     "id": "d",
+     "text": "Do the whole project for free",
+     "correct": false,
+     "explanation": "Unsustainable."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "multi",
+   "prompt": "Which are signs of a good objection response? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Acknowledges the concern",
+     "correct": true,
+     "explanation": "Yes: acknowledges the concern belongs here."
+    },
+    {
+     "id": "b",
+     "text": "Clarifies what's behind it",
+     "correct": true,
+     "explanation": "Yes: clarifies what's behind it belongs here."
+    },
+    {
+     "id": "c",
+     "text": "Uses their numbers or a demo",
+     "correct": true,
+     "explanation": "Yes: uses their numbers or a demo belongs here."
+    },
+    {
+     "id": "d",
+     "text": "Pressures them to decide today",
+     "correct": false,
+     "explanation": "No. Pressure loses trust."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "scenario",
+   "scenario": "'What about data protection?'",
+   "prompt": "Best response?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Explain business accounts with DPAs, data minimisation and a one-page data record",
+     "correct": true,
+     "explanation": "Correct: explain business accounts with DPAs, data minimisation and a one-page data record."
+    },
+    {
+     "id": "b",
+     "text": "'Don't worry about it'",
+     "correct": false,
+     "explanation": "Dismissive."
+    },
+    {
+     "id": "c",
+     "text": "'AI is completely secure'",
+     "correct": false,
+     "explanation": "Never claim this."
+    },
+    {
+     "id": "d",
+     "text": "'That's your problem'",
+     "correct": false,
+     "explanation": "Unprofessional."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "single",
+   "prompt": "What should you avoid in demos?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Real customers' personal data",
+     "correct": true,
+     "explanation": "Correct: real customers' personal data."
+    },
+    {
+     "id": "b",
+     "text": "Their trade terminology",
+     "correct": false,
+     "explanation": "That helps."
+    },
+    {
+     "id": "c",
+     "text": "Short examples",
+     "correct": false,
+     "explanation": "Short is good."
+    },
+    {
+     "id": "d",
+     "text": "Showing [CHECK] markers",
+     "correct": false,
+     "explanation": "They show honesty."
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "type": "single",
+   "prompt": "'I'll do it myself' is best answered by…",
+   "options": [
+    {
+     "id": "a",
+     "text": "Showing where they could start, and explaining the value of getting it right first time and maintained",
+     "correct": true,
+     "explanation": "Correct: showing where they could start, and explaining the value of getting it right first time and maintained."
+    },
+    {
+     "id": "b",
+     "text": "Saying they can't",
+     "correct": false,
+     "explanation": "Disrespectful."
+    },
+    {
+     "id": "c",
+     "text": "Discounting heavily",
+     "correct": false,
+     "explanation": "Not the issue."
+    },
+    {
+     "id": "d",
+     "text": "Ending the call",
+     "correct": false,
+     "explanation": "Too abrupt."
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "type": "single",
+   "prompt": "Who should you approach from planning-application data?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Businesses such as builders and architects",
+     "correct": true,
+     "explanation": "Correct: businesses such as builders and architects."
+    },
+    {
+     "id": "b",
+     "text": "Homeowners",
+     "correct": false,
+     "explanation": "Personal data risks."
+    },
+    {
+     "id": "c",
+     "text": "Planning officers",
+     "correct": false,
+     "explanation": "Not prospects."
+    },
+    {
+     "id": "d",
+     "text": "Nobody",
+     "correct": false,
+     "explanation": "Business-to-business use is fine."
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "type": "single",
+   "prompt": "How many targeted outreach messages a week is a good starting habit?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Around ten well-researched messages",
+     "correct": true,
+     "explanation": "Correct: around ten well-researched messages."
+    },
+    {
+     "id": "b",
+     "text": "Thousands",
+     "correct": false,
+     "explanation": "Low quality and compliance risk."
+    },
+    {
+     "id": "c",
+     "text": "None",
+     "correct": false,
+     "explanation": "You need some outreach."
+    },
+    {
+     "id": "d",
+     "text": "One a year",
+     "correct": false,
+     "explanation": "Far too few."
+    }
+   ]
+  },
+  {
+   "id": "q9",
+   "type": "single",
+   "prompt": "What's 'demo-first' selling?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Showing a short demo with the prospect's own example before talking at length",
+     "correct": true,
+     "explanation": "Correct: showing a short demo with the prospect's own example before talking at length."
+    },
+    {
+     "id": "b",
+     "text": "Demanding payment first",
+     "correct": false,
+     "explanation": "Not what it means."
+    },
+    {
+     "id": "c",
+     "text": "Only demos, no conversation",
+     "correct": false,
+     "explanation": "Listening comes first."
+    },
+    {
+     "id": "d",
+     "text": "A demolition business",
+     "correct": false,
+     "explanation": "Not this meaning."
+    }
+   ]
+  },
+  {
+   "id": "q10",
+   "type": "single",
+   "prompt": "What's the right attitude to 'Let me think about it'?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ask what they'd want to be sure of, answer it, and agree a follow-up date",
+     "correct": true,
+     "explanation": "Correct: ask what they'd want to be sure of, answer it, and agree a follow-up date."
+    },
+    {
+     "id": "b",
+     "text": "Pressure them to decide now",
+     "correct": false,
+     "explanation": "Loses trust."
+    },
+    {
+     "id": "c",
+     "text": "Never contact them again",
+     "correct": false,
+     "explanation": "Misses the opportunity."
+    },
+    {
+     "id": "d",
+     "text": "Send ten emails a day",
+     "correct": false,
+     "explanation": "Annoying, and it damages the relationship."
+    }
+   ]
+  }
+ ]
+}

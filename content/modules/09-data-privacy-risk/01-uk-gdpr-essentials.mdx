@@ -1,0 +1,125 @@
+---
+title: "UK GDPR essentials for AI projects"
+module: 9
+lesson: "9.1"
+minutes: 12
+objectives:
+  - Explain the UK GDPR principles that matter most in small AI projects
+  - Choose and record a lawful basis for each processing activity in a build
+  - Apply data minimisation, transparency and retention to AI automations
+  - Know what changed with the Data (Use and Access) Act 2025 and where to find ICO guidance
+lastChecked: 2026-12-03
+quiz: l09-01
+---
+
+## Why this matters
+
+Almost every build in this course touches personal data: names, phone numbers, addresses, emails, call recordings. Getting data protection right protects your client from complaints and fines, protects you from liability, and is a selling point: owners are worried about AI and data, and a consultant who can explain it calmly wins their trust.
+
+<Callout type="warning">
+This lesson is practical guidance, not legal advice. For anything unusual or high-risk, point the client to the ICO's guidance and, where needed, a data protection specialist.
+</Callout>
+
+## Core explanation
+
+### The law in one paragraph
+
+In the UK, personal data is governed by the **UK GDPR** and the **Data Protection Act 2018**, amended by the **Data (Use and Access) Act 2025** (DUAA), whose main data protection changes came into force on 5 February 2026. The regulator is the **Information Commissioner's Office (ICO)**, which publishes free, plain-English guidance and a dedicated hub for small organisations. **Personal data** is any information about an identifiable living person: a name, a phone number, an email address, a photo of their house with the number visible, a voice recording.
+
+### The principles that matter most in AI builds
+
+Think of the principles as a building's structural requirements: you can design the house any way you like, but it must stand up.
+
+| Principle | What it means in an AI build |
+|---|---|
+| **Lawfulness, fairness, transparency** | Have a lawful basis; tell people how their data is used, including AI processing, in a privacy notice |
+| **Purpose limitation** | Use enquiry data to handle the enquiry, not for unrelated purposes without thinking it through |
+| **Data minimisation** | Send the AI only the fields it needs; don't paste whole customer histories into a prompt |
+| **Accuracy** | Check AI outputs about people; correct mistakes |
+| **Storage limitation** | Set how long logs, recordings and transcripts are kept, then delete them |
+| **Security** | Business accounts, strong access controls, trustworthy providers (lesson 9.3) |
+| **Accountability** | Be able to show what you did: records, DPAs, decisions |
+
+### Lawful basis: pick one per purpose
+
+Every processing activity needs one of six lawful bases. For small-business AI builds, three cover most cases:
+
+- **Contract:** processing needed to deal with a customer's request or carry out a job (replying to their enquiry, preparing their quote, booking the job).
+- **Legitimate interests:** processing that's in the business's reasonable interests and that people would expect, after weighing their interests (e.g. triaging the inbox, internal reports, review requests to existing customers). The DUAA also created **recognised legitimate interests** for specific purposes such as crime prevention and safeguarding, which don't need the balancing test; the ICO published guidance on these in 2026. Ordinary business uses still use standard legitimate interests.
+- **Consent:** needed for some things, notably most **electronic marketing** to individuals under PECR (the e-privacy rules), and often for publishing customer photos.
+
+```mermaid
+flowchart TB
+  A["What is the build doing<br/>with personal data?"] --> B["Handling a customer's own<br/>request or job?<br/>→ Contract"]
+  B --> C["Reasonable, expected<br/>business use, low impact?<br/>→ Legitimate interests<br/>(do a short LIA)"]
+  C --> D["Marketing emails or texts<br/>to individuals, or<br/>publishing photos?<br/>→ Usually consent"]
+  D --> E["Health, ethnicity,<br/>biometrics or other<br/>special category data?<br/>→ Stop and get advice"]
+```
+
+Write the basis down in a simple **record of processing** for each build. A legitimate interests assessment (LIA) can be a half-page note: what's the interest, is the processing necessary, and do people's interests override it?
+
+### Special category data
+
+Health, racial or ethnic origin, religion, sexual orientation, trade union membership, genetic and biometric data need an extra condition and much more care. In practice: **keep special category data out of general AI builds**. A tenant's disability, a client's medical history at a clinic, or an employee's sickness record should not flow through an enquiry bot.
+
+### Automated decisions about people
+
+The DUAA relaxed some rules on automated decision-making, but safeguards remain for **significant decisions made solely by automated means** (such as rejecting a job applicant or a tenancy application with no meaningful human involvement): people must be told, be able to make representations, get human intervention and contest the decision. And these decisions can't rely on recognised legitimate interests. For small-business builds, the simplest approach is the one used throughout this course: **AI drafts and sorts; people decide.**
+
+### Transparency: update the privacy notice
+
+If a client uses AI to process enquiries, calls or emails, their privacy notice should say so in plain English, for example:
+
+> "We use trusted software, including AI tools, to help us read and reply to enquiries quickly. A member of our team checks replies before they're sent. Your details are only used to deal with your enquiry and are kept for 12 months."
+
+### Other essentials
+
+- **ICO data protection fee:** most organisations that process personal data must pay it. Following the government's 2025 consultation, the fee tiers rose (tier 1, for micro organisations, to £52; tier 2 to £78). Check the ICO website for the current amount and whether an exemption applies.
+- **Data Protection Impact Assessment (DPIA):** required when processing is likely to be high risk (for example, large-scale monitoring, special category data, or innovative technology used in ways that significantly affect people). Many small builds won't need one, but a short DPIA is good practice for AI phone answering, call recording or anything involving vulnerable people.
+- **Individual rights:** people can ask for a copy of their data, correction or deletion. Make sure logs and recordings can be found and deleted.
+
+## Worked example: Fenwick Lettings (continued)
+
+*Fictional business; all figures are an illustrative example.*
+
+Before building the maintenance triage for **Fenwick Lettings** (lesson 7.2), the consultant wrote a one-page record: purpose (handling maintenance requests), lawful basis (contract with tenants, legitimate interests for landlord updates), data used (name, address, contact details, description, photos), data **not** sent to AI (tenant references, ID, financial details, any health information), retention (form data and logs kept 2 years, photos deleted after the job closes plus 6 months), and the AI provider's business terms (no training on data, DPA signed, UK/EU hosting option). They added two sentences to Fenwick's privacy notice.
+
+When a tenant later asked what data was held about them, the agency found everything in ten minutes from the log, without panic.
+
+## Tools
+
+<Callout type="changes" title="Changes fast: checked 3 December 2026">
+DUAA guidance from the ICO is still being published and updated through 2026. Check the ICO website for the latest guidance on recognised legitimate interests, automated decision-making and the data protection fee before advising clients.
+</Callout>
+
+| Resource | What it's for | Cost 🔄 |
+|---|---|---|
+| **ICO website: SME hub and guidance** | Plain-English guidance, templates and checklists | Free |
+| **ICO data protection fee** | Annual fee most businesses must pay | Tier 1 about £52; tier 2 about £78 (check current amounts) |
+| **ICO DPIA template and LIA template** | Assessments | Free |
+| **Privacy notice generators (ICO and others)** | Drafting privacy notices | Free–low cost |
+
+## Hands-on exercise
+
+<Exercise minutes={20} title="Write the data record for the auto-responder">
+
+For the enquiry auto-responder ([lesson 8.1](/lesson/8-1)), complete a one-page record with these headings: purpose; personal data used; data sent to the AI provider; data never sent; lawful basis (with one line of reasoning); retention period for the form data, log and drafts; AI provider terms checked (training, DPA, location); privacy notice wording.
+
+**Expected result:** a one-page record that a client could keep on file, naming contract as the main lawful basis, a specific retention period (e.g. 12–24 months), and a two- or three-sentence privacy notice addition in plain English.
+
+</Exercise>
+
+## Common mistakes
+
+1. **Assuming "it's only names and numbers" means GDPR doesn't apply.** It does.
+2. **Sending more data than needed to the AI.** Minimise fields and truncate text.
+3. **Forgetting retention.** Logs and recordings pile up forever unless you set a period.
+4. **Letting AI make significant decisions about people** without meaningful human involvement.
+5. **Not updating the privacy notice** to mention AI processing.
+
+## Key takeaways
+
+- UK GDPR, the DPA 2018 and the **Data (Use and Access) Act 2025** apply to almost every build; the **ICO** is the regulator and its guidance is free.
+- Choose and **record a lawful basis** per purpose: usually **contract** or **legitimate interests**; **consent** for most electronic marketing.
+- Apply **minimisation, retention and transparency** to every automation.
+- Keep **special category data** out of general AI builds, and keep **people in charge of significant decisions**.

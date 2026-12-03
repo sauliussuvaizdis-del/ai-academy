@@ -1,0 +1,162 @@
+{
+ "id": "l12-04",
+ "title": "Lesson 12.4 quiz",
+ "kind": "lesson",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "What scores highest in the role-play scenarios?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Listening, honesty, specifics and a clear next step",
+     "correct": true,
+     "explanation": "Correct: listening, honesty, specifics and a clear next step."
+    },
+    {
+     "id": "b",
+     "text": "Jargon",
+     "correct": false,
+     "explanation": "Scores zero."
+    },
+    {
+     "id": "c",
+     "text": "Pressure tactics",
+     "correct": false,
+     "explanation": "Scores zero."
+    },
+    {
+     "id": "d",
+     "text": "Overpromising",
+     "correct": false,
+     "explanation": "Scores zero."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "What does the 'Practise with Claude' button do?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Copies a prompt so an AI assistant plays the owner live and gives feedback",
+     "correct": true,
+     "explanation": "Correct: copies a prompt so an AI assistant plays the owner live and gives feedback."
+    },
+    {
+     "id": "b",
+     "text": "Sends your answers to the owner",
+     "correct": false,
+     "explanation": "It only copies a prompt."
+    },
+    {
+     "id": "c",
+     "text": "Books a call",
+     "correct": false,
+     "explanation": "Not its function."
+    },
+    {
+     "id": "d",
+     "text": "Deletes your progress",
+     "correct": false,
+     "explanation": "Not its function."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "single",
+   "prompt": "In Scenario 2, how should you respond to a request for a discount?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Offer a smaller scope instead of cutting the price",
+     "correct": true,
+     "explanation": "Correct: offer a smaller scope instead of cutting the price."
+    },
+    {
+     "id": "b",
+     "text": "Agree immediately",
+     "correct": false,
+     "explanation": "Teaches the client your prices are negotiable."
+    },
+    {
+     "id": "c",
+     "text": "Ignore it",
+     "correct": false,
+     "explanation": "Unhelpful."
+    },
+    {
+     "id": "d",
+     "text": "Raise the price",
+     "correct": false,
+     "explanation": "Unhelpful."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "single",
+   "prompt": "What suits the cautious letting agent in Scenario 3?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A small, measurable, reversible pilot with clear data documentation",
+     "correct": true,
+     "explanation": "Correct: a small, measurable, reversible pilot with clear data documentation."
+    },
+    {
+     "id": "b",
+     "text": "The biggest package",
+     "correct": false,
+     "explanation": "Too much for a cautious owner."
+    },
+    {
+     "id": "c",
+     "text": "No documentation",
+     "correct": false,
+     "explanation": "He needs reassurance on data."
+    },
+    {
+     "id": "d",
+     "text": "Promising perfection",
+     "correct": false,
+     "explanation": "Undermines trust."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "single",
+   "prompt": "Why replay scenarios?",
+   "options": [
+    {
+     "id": "a",
+     "text": "To explore different paths and build instinct",
+     "correct": true,
+     "explanation": "Correct: to explore different paths and build instinct."
+    },
+    {
+     "id": "b",
+     "text": "To get the same score",
+     "correct": false,
+     "explanation": "The aim is learning."
+    },
+    {
+     "id": "c",
+     "text": "Because the first attempt doesn't count",
+     "correct": false,
+     "explanation": "It counts as practice."
+    },
+    {
+     "id": "d",
+     "text": "No reason",
+     "correct": false,
+     "explanation": "Repetition builds skill."
+    }
+   ]
+  }
+ ]
+}

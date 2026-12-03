@@ -1,0 +1,117 @@
+---
+title: "Project delivery: kickoff, build, test, handover"
+module: 13
+lesson: "13.1"
+minutes: 8
+objectives:
+  - Run every project through the same four stages with clear gates
+  - Hold a kickoff that collects everything you need in one go
+  - Test against the agreed acceptance criteria and hand over properly
+lastChecked: 2026-12-03
+quiz: l13-01
+---
+
+## Why this matters
+
+A consistent delivery process is what turns a one-off success into a reliable business. It keeps projects on time, avoids the "we're still waiting for the price list" delays, and makes the handover clean, so the client can actually use what you built and you don't get dragged into endless unpaid support.
+
+## Core explanation
+
+### Four stages, four gates
+
+Think of it like a building project's stages: you don't start the first fix until the structure is signed off.
+
+```mermaid
+flowchart TB
+  A["Stage 1: KICKOFF<br/>Gate: all inputs received,<br/>accounts set up"] --> B["Stage 2: BUILD<br/>Gate: works end to end<br/>with test data"]
+  B --> C["Stage 3: TEST<br/>Gate: acceptance criteria<br/>passed, owner sign-off"]
+  C --> D["Stage 4: HANDOVER<br/>Gate: training done,<br/>documents delivered"]
+  D --> E["30-day fix period,<br/>then support retainer"]
+```
+
+### Stage 1: kickoff (30–60 minutes)
+
+A kickoff meeting confirms scope and collects inputs. Use a checklist so nothing is missed:
+- Scope, acceptance criteria and timeline re-confirmed (from the signed proposal).
+- **Accounts:** client creates or confirms their Make/Zapier, AI provider, Google/Microsoft accounts and invites you; MFA on; spending caps set (lesson 9.3).
+- **Inputs:** information sheet, price list, tone examples, FAQs, templates, test data.
+- **Data record** and supplier register started (lessons 9.1 and 9.2).
+- **One named contact** at the client and a weekly 10-minute update slot.
+- **Dependencies** written down with dates: "If the price list arrives after the 12th, go-live moves."
+
+### Stage 2: build
+
+- Build in a **test mode** first: draft folders, a test sheet, your own phone for alerts.
+- Use your **templates** (lesson 13.4); rename and document as you go.
+- Send a short **weekly update**: done, next, waiting on.
+
+### Stage 3: test
+
+Run the **written test plan** from the relevant Module 8 lesson, plus any extra cases from the scope's acceptance criteria. Record each result (pass/fail, notes) in a test log. Then do a **user acceptance test** with the owner: they run three real-life examples themselves. Get written sign-off (an email is fine): "Tested and accepted on [date]."
+
+### Stage 4: handover
+
+The **handover pack** (template in the [Toolkit](/toolkit)) contains:
+- What each automation does, in plain English, with its diagram.
+- How to use it day to day (approve drafts, update the price list).
+- What to do if something goes wrong, and how to switch it off.
+- The access list, supplier register and data record.
+- Running costs and renewal dates.
+- Support arrangements: the 30-day fix period, then the retainer.
+
+Deliver it in a **30–45 minute handover session**, ideally recorded (with permission) so new staff can watch it later.
+
+<Callout type="tip">
+Switch from test mode to live mode **during** the handover session, with the owner watching. Seeing the first real enquiry draft appear builds confidence and avoids "it worked in testing" doubts.
+</Callout>
+
+## Worked example: delivering Enquiry Express for Fletcher & Daughter
+
+*Fictional business; all figures are an illustrative example.*
+
+| Week | Stage | What happened |
+|---|---|---|
+| 1 | Kickoff | 45-minute call; accounts created; information sheet requested by Friday; arrived Monday (go-live moved two days, as agreed in the scope) |
+| 2 | Build | Scenario built in test mode; weekly update sent |
+| 3 | Test | 8 test cases: 7 passed first time; out-of-area replies fixed; owner ran 3 real examples; email sign-off |
+| 3 | Handover | 40-minute session; switched live during the call; pack delivered |
+
+Total time: 9 hours against an estimate of 8. The two-day delay was the client's, documented in advance, so there was no friction.
+
+## Tools
+
+<Callout type="changes" title="Changes fast: checked 3 December 2026">
+Project management tool plans change regularly; free tiers are enough for a small consultancy.
+</Callout>
+
+| Tool | What it's for | Approximate UK cost 🔄 |
+|---|---|---|
+| **Trello, Asana, Notion or a shared Google Sheet** | Tracking stages and tasks | Free tiers |
+| **Loom or a recorded Zoom/Teams call** | Recording the handover session | Free tiers; paid from roughly £10–£15/month |
+| **Google Docs or Word** | Handover pack | Existing |
+| **This course's handover template** ([Toolkit](/toolkit)) | Starting point | Free |
+
+## Hands-on exercise
+
+<Exercise minutes={15} title="Create your delivery checklist">
+
+Write a one-page delivery checklist with the four stages, the gate for each, and at least five tick-box items per stage. Then fill in a test log for the auto-responder test plan from lesson 8.1 using imaginary results (including one failure and its fix).
+
+**Expected result:** a reusable checklist with 20+ items across four stages and clear gates, and a test log showing each case with pass/fail, notes, and a retest result for the failure.
+
+</Exercise>
+
+## Common mistakes
+
+1. **Starting the build before inputs arrive.** You'll build twice.
+2. **No written dependencies,** so client delays become your problem.
+3. **Skipping user acceptance testing.**
+4. **A handover that's just an email** with a link.
+5. **No end to the fix period,** so support becomes free forever.
+
+## Key takeaways
+
+- Every project runs **kickoff → build → test → handover**, with a gate at each stage.
+- The kickoff collects **accounts, inputs, data records and dependencies** in one go.
+- Test against **written criteria**, then get the owner's **sign-off**.
+- Hand over with a **pack and a live session**, then move to the **retainer** after the fix period.

@@ -1,0 +1,163 @@
+{
+ "id": "l09-05",
+ "title": "Lesson 9.5 quiz",
+ "kind": "lesson",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "A client asks for AI-written five-star reviews. What do you do?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Decline, explain fake reviews are banned, and offer a genuine review request system",
+     "correct": true,
+     "explanation": "Correct: decline, explain fake reviews are banned, and offer a genuine review request system."
+    },
+    {
+     "id": "b",
+     "text": "Write ten only",
+     "correct": false,
+     "explanation": "Still fake reviews."
+    },
+    {
+     "id": "c",
+     "text": "Do it but keep it secret",
+     "correct": false,
+     "explanation": "Still banned."
+    },
+    {
+     "id": "d",
+     "text": "Ask a friend to write them",
+     "correct": false,
+     "explanation": "Still fake."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "multi",
+   "prompt": "Which are red flags in a client? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "'Don't worry about the rules'",
+     "correct": true,
+     "explanation": "Yes: 'Don't worry about the rules' belongs here."
+    },
+    {
+     "id": "b",
+     "text": "Refusing approval steps for customer messages",
+     "correct": true,
+     "explanation": "Yes: refusing approval steps for customer messages belongs here."
+    },
+    {
+     "id": "c",
+     "text": "Wanting builds in your accounts so nothing is in their name",
+     "correct": true,
+     "explanation": "Yes: wanting builds in your accounts so nothing is in their name belongs here."
+    },
+    {
+     "id": "d",
+     "text": "Asking sensible questions about data",
+     "correct": false,
+     "explanation": "No. That's a good sign."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "single",
+   "prompt": "What are the three quick questions for any request?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Is it lawful? Could a wrong output harm someone? Would anyone be misled?",
+     "correct": true,
+     "explanation": "Correct: is it lawful? Could a wrong output harm someone? Would anyone be misled?."
+    },
+    {
+     "id": "b",
+     "text": "Is it quick? Is it cheap? Is it fun?",
+     "correct": false,
+     "explanation": "Not the right tests."
+    },
+    {
+     "id": "c",
+     "text": "Is it new? Is it popular? Is it AI?",
+     "correct": false,
+     "explanation": "Not the right tests."
+    },
+    {
+     "id": "d",
+     "text": "None needed",
+     "correct": false,
+     "explanation": "Always check."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "single",
+   "prompt": "How should you say no?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Decline the request, not the client, and offer a safe alternative",
+     "correct": true,
+     "explanation": "Correct: decline the request, not the client, and offer a safe alternative."
+    },
+    {
+     "id": "b",
+     "text": "End the relationship immediately",
+     "correct": false,
+     "explanation": "Usually unnecessary."
+    },
+    {
+     "id": "c",
+     "text": "Say nothing and not do it",
+     "correct": false,
+     "explanation": "Be clear and explain."
+    },
+    {
+     "id": "d",
+     "text": "Agree and hope for the best",
+     "correct": false,
+     "explanation": "Risky for everyone."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "scenario",
+   "scenario": "A builder wants homeowners' names from planning applications for cold calling.",
+   "prompt": "What's the best response?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Decline using homeowners' data for marketing; offer business-to-business uses such as market intelligence",
+     "correct": true,
+     "explanation": "Correct: decline using homeowners' data for marketing; offer business-to-business uses such as market intelligence."
+    },
+    {
+     "id": "b",
+     "text": "Scrape them all",
+     "correct": false,
+     "explanation": "Likely unlawful under UK GDPR and PECR."
+    },
+    {
+     "id": "c",
+     "text": "Only scrape a few",
+     "correct": false,
+     "explanation": "Still the same problem."
+    },
+    {
+     "id": "d",
+     "text": "Buy a list instead",
+     "correct": false,
+     "explanation": "Doesn't remove the legal issues."
+    }
+   ]
+  }
+ ]
+}

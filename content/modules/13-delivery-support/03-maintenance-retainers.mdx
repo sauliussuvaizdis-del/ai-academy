@@ -1,0 +1,88 @@
+---
+title: "Maintenance, monitoring and retainers"
+module: 13
+lesson: "13.3"
+minutes: 5
+objectives:
+  - Set up monitoring so you hear about problems before the client does
+  - Run a simple monthly support routine and report
+  - Keep retainers valuable so clients renew
+lastChecked: 2026-12-03
+quiz: l13-03
+---
+
+## Why this matters
+
+Automations break quietly: a password changes, a tool updates its interface, an AI model is retired, a form field is renamed. Without monitoring, the first sign is an angry customer. A retainer with a monthly routine keeps builds healthy and gives you predictable income.
+
+## Core explanation
+
+### Monitoring
+
+- **Error alerts:** both Make and Zapier can email you when a run fails. Send them to your support inbox, not the client's.
+- **Heartbeat checks:** for important builds, a weekly scheduled check that the log has new rows ("no enquiries logged in 7 days" is suspicious).
+- **Usage and cost alerts:** AI provider spending alerts and automation platform usage warnings.
+
+### The monthly routine (about 1–2 hours per client)
+
+```mermaid
+flowchart TB
+  A["Review error logs<br/>and fix issues"] --> B["Check costs and<br/>usage against caps"]
+  B --> C["Sample 10 AI outputs<br/>for quality"]
+  C --> D["Check for tool changes<br/>(models, prices, features)"]
+  D --> E["Send the monthly report:<br/>results, issues, ideas"]
+```
+
+### The monthly report (one page)
+
+- **Results:** the agreed measures against the baseline (lesson 10.1).
+- **Health:** runs, errors fixed, costs.
+- **Quality:** what the sample review found and any prompt changes.
+- **Changes in tools:** anything the client needs to know (price rises, new features).
+- **One idea:** a suggested improvement or next build.
+
+The "one idea" is how retainers grow: most new builds come from support conversations.
+
+<Callout type="money">
+Clients renew retainers when they **see** value. A short monthly report with their own figures ("47 enquiries answered, average reply 38 minutes") is far more persuasive than silence, even when nothing went wrong.
+</Callout>
+
+## Worked example: a month of support for Greenway Landscapes
+
+*Fictional business; all figures are an illustrative example.*
+
+In November the consultant found that the review-request scenario had failed for six days after Google changed a sign-in requirement. Because error alerts came to the support inbox, it was fixed the same morning and the missed requests were sent. The monthly report showed 31 enquiries answered (average reply 41 minutes), 9 new reviews, £14 of AI and platform costs, and suggested adding a winter-work email campaign. The client approved the campaign as a £300 add-on.
+
+## Tools
+
+<Callout type="changes" title="Changes fast: checked 3 December 2026">
+AI providers retire older models periodically. Check providers' deprecation notices monthly and update builds before older models stop working.
+</Callout>
+
+| Tool | What it's for | Approximate UK cost 🔄 |
+|---|---|---|
+| **Make and Zapier error notifications** | Failure alerts | Included |
+| **AI provider usage dashboards and alerts** | Cost control | Included |
+| **Google Sheets or Docs report template** | Monthly report | Free |
+
+## Hands-on exercise
+
+<Exercise minutes={10} title="Write a monthly report">
+
+Write a one-page monthly support report for a fictional client with an enquiry auto-responder and review requests, using the five sections above.
+
+**Expected result:** a one-page report with figures compared with the baseline, at least one issue found and fixed, a cost summary, one tool change, and one specific improvement idea with a price.
+
+</Exercise>
+
+## Common mistakes
+
+1. **Error alerts going to nobody,** or only to the client.
+2. **No sample review** of AI output quality.
+3. **Silent retainers** with no report, which get cancelled.
+
+## Key takeaways
+
+- **Monitor** with error alerts, heartbeat checks and cost alerts.
+- Run a **monthly routine**: errors, costs, quality sample, tool changes, report.
+- A one-page **monthly report** with the client's own figures keeps retainers renewing and creates new work.

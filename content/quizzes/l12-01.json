@@ -1,0 +1,162 @@
+{
+ "id": "l12-01",
+ "title": "Lesson 12.1 quiz",
+ "kind": "lesson",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "Where will your first clients most likely come from?",
+   "options": [
+    {
+     "id": "a",
+     "text": "People who already know and trust you, and their introductions",
+     "correct": true,
+     "explanation": "Correct: people who already know and trust you, and their introductions."
+    },
+    {
+     "id": "b",
+     "text": "Paid adverts",
+     "correct": false,
+     "explanation": "Rarely first for local trades."
+    },
+    {
+     "id": "c",
+     "text": "Mass cold emails",
+     "correct": false,
+     "explanation": "Low response and compliance risks."
+    },
+    {
+     "id": "d",
+     "text": "Waiting for enquiries",
+     "correct": false,
+     "explanation": "Clients rarely find you at first."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "Under PECR, which businesses can usually receive marketing emails without prior consent?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Limited companies and LLPs (corporate subscribers), with identification and an opt-out",
+     "correct": true,
+     "explanation": "Correct; check ICO guidance."
+    },
+    {
+     "id": "b",
+     "text": "Sole traders",
+     "correct": false,
+     "explanation": "Treated like individuals for email marketing."
+    },
+    {
+     "id": "c",
+     "text": "Everyone",
+     "correct": false,
+     "explanation": "Sole traders need consent for email marketing."
+    },
+    {
+     "id": "d",
+     "text": "Nobody",
+     "correct": false,
+     "explanation": "Corporate subscribers can be emailed with conditions."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "single",
+   "prompt": "What's a lawful use of planning-application data?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Identifying active builders and architects to approach as businesses",
+     "correct": true,
+     "explanation": "Correct: identifying active builders and architects to approach as businesses."
+    },
+    {
+     "id": "b",
+     "text": "Cold-calling homeowners named on applications",
+     "correct": false,
+     "explanation": "Risky under UK GDPR and PECR."
+    },
+    {
+     "id": "c",
+     "text": "Selling homeowners' details",
+     "correct": false,
+     "explanation": "Unlawful use of personal data."
+    },
+    {
+     "id": "d",
+     "text": "Posting applicants' names online",
+     "correct": false,
+     "explanation": "Inappropriate."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "multi",
+   "prompt": "Which make outreach effective? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Small numbers of personal, researched messages",
+     "correct": true,
+     "explanation": "Yes: small numbers of personal, researched messages belongs here."
+    },
+    {
+     "id": "b",
+     "text": "A specific observation about their business",
+     "correct": true,
+     "explanation": "Yes: a specific observation about their business belongs here."
+    },
+    {
+     "id": "c",
+     "text": "Asking for specific introductions",
+     "correct": true,
+     "explanation": "Yes: asking for specific introductions belongs here."
+    },
+    {
+     "id": "d",
+     "text": "Buying a list of 10,000 emails",
+     "correct": false,
+     "explanation": "No. Compliance and quality risks."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "single",
+   "prompt": "What are the stages of the simple pipeline?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Contacted → Call booked → Discovery sold → Proposal sent → Won/Lost",
+     "correct": true,
+     "explanation": "Correct: contacted → Call booked → Discovery sold → Proposal sent → Won/Lost."
+    },
+    {
+     "id": "b",
+     "text": "Idea → Logo → Website → Retire",
+     "correct": false,
+     "explanation": "Not a sales pipeline."
+    },
+    {
+     "id": "c",
+     "text": "Plan → Build → Test → Handover",
+     "correct": false,
+     "explanation": "That's delivery."
+    },
+    {
+     "id": "d",
+     "text": "None needed",
+     "correct": false,
+     "explanation": "Tracking prevents leads going cold."
+    }
+   ]
+  }
+ ]
+}

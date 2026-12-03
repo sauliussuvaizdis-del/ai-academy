@@ -1,0 +1,105 @@
+---
+title: "Security basics: accounts, permissions, API keys, client access"
+module: 9
+lesson: "9.3"
+minutes: 8
+objectives:
+  - Set up client builds on the client's own accounts with the least access needed
+  - Store and rotate API keys safely and set spending limits
+  - Use multi-factor authentication and a clean offboarding process
+lastChecked: 2026-12-03
+quiz: l09-03
+---
+
+## Why this matters
+
+Automations hold the keys to a business: email, accounts, customer data and payment details. A careless set-up can expose all of it, and in a small firm one compromised account can mean fraud, lost data and a lost client. Good security habits also make handover clean and show the client you can be trusted with access.
+
+## Core explanation
+
+### Five rules
+
+**1. Build on the client's accounts, not yours.** The client owns their Make or Zapier account, AI provider account, Google or Microsoft tenant and phone system. You're invited in as a user. This means they own the data and the build, costs are transparent, and when you part company, nothing breaks.
+
+**2. Least privilege.** Give each person and each connection only the access it needs. An automation that drafts emails needs to create drafts, not to delete the mailbox. Prefer shared or service mailboxes (e.g. enquiries@) over the owner's personal inbox where possible.
+
+**3. Multi-factor authentication (MFA) everywhere.** Email, automation platforms, AI provider consoles and domain registrars. Use an authenticator app rather than text messages where offered. Email accounts without MFA are the most common way small businesses get compromised.
+
+**4. Treat API keys like the keys to the client's office.**
+- Keep them in the automation platform's connection settings or a password manager, **never** in emails, chat messages, documents or spreadsheets.
+- Create **one key per build**, named clearly ("Make – enquiry auto-responder"), so you can revoke one without breaking others.
+- Set **spending limits** and usage alerts in the AI provider's console.
+- **Rotate** (replace) keys if anyone who had access leaves, or if a key may have been exposed.
+
+**5. Plan offboarding from day one.** List every account you have access to. When the project ends (or a client's staff member leaves), remove access and rotate keys.
+
+```mermaid
+flowchart TB
+  A["Client owns accounts:<br/>Google/Microsoft, Make,<br/>AI provider, phone"] --> B["You invited as user<br/>with least access needed"]
+  B --> C["MFA switched on<br/>for every account"]
+  C --> D["One named API key<br/>per build, stored in the<br/>platform or password manager"]
+  D --> E["Spending caps and<br/>usage alerts set"]
+  E --> F["Access list kept;<br/>removed and keys rotated<br/>at offboarding"]
+```
+
+### A password manager for the client
+
+Recommend a business password manager (e.g. 1Password, Bitwarden, Keeper or Dashlane) if the client doesn't have one. Shared vaults let you hand over credentials without them ever appearing in a message, and make offboarding easy.
+
+### Phishing and the new AI-flavoured fraud
+
+AI makes fraudulent emails and voice calls more convincing. Two simple controls protect small firms:
+- **Payment detail changes are confirmed by phone** on a known number, never by replying to the email.
+- **Automations never change bank details or make payments** based on email content.
+
+<Callout type="tip">
+The UK government's **Cyber Essentials** scheme sets out basic technical controls (firewalls, secure configuration, access control, malware protection and patching). You don't need to certify your clients, but its checklist is a useful benchmark, and getting certified yourself is a credibility boost.
+</Callout>
+
+## Worked example: Daniels Plumbing & Heating (continued)
+
+*Fictional business; all figures are an illustrative example.*
+
+During discovery for **Daniels Plumbing** (lesson 8.1), the consultant found the owner's Gmail had no MFA, the office manager used the same password everywhere, and an old web developer still had admin access to the website.
+
+Before building anything, they: switched on MFA for all Google accounts; set up a Bitwarden organisation for shared logins; removed the old developer's access; created the Make account in the business's name with the consultant as a team member; created one AI API key for the auto-responder with a £10 monthly limit; and recorded every account in an access list in the handover pack.
+
+Six months later, when the office manager left, offboarding took 15 minutes using the list.
+
+## Tools
+
+<Callout type="changes" title="Changes fast: checked 3 December 2026">
+Password manager and security product pricing changes regularly; most offer business plans per user per month.
+</Callout>
+
+| Tool | What it's for | Approximate UK cost 🔄 |
+|---|---|---|
+| **1Password, Bitwarden, Keeper, Dashlane (business)** | Shared password vaults | Roughly £3–£8 per user per month |
+| **Google Authenticator, Microsoft Authenticator** | MFA codes | Free |
+| **AI provider consoles** | API keys, spending limits, usage | Free to use |
+| **Cyber Essentials** | Government-backed basic security certification | Self-assessment from roughly £300 + VAT for micro organisations |
+
+## Hands-on exercise
+
+<Exercise minutes={12} title="Create a client access and security checklist">
+
+Write a one-page checklist you'll use at the start and end of every project: accounts in the client's name, your user access, MFA status, API keys created (name, build, limit), password manager in use, payment-change rule agreed, and an offboarding section.
+
+**Expected result:** a reusable checklist with at least 12 tick-box items split into "Project start" and "Project end / offboarding", ready to go into your project template.
+
+</Exercise>
+
+## Common mistakes
+
+1. **Building in your own accounts.** The client should own everything.
+2. **Pasting API keys into emails or documents.**
+3. **No spending caps** on AI provider accounts.
+4. **No MFA on email,** the most common route to compromise.
+5. **Forgetting offboarding,** leaving old users and keys active.
+
+## Key takeaways
+
+- **Client-owned accounts, least privilege and MFA** are the foundations.
+- Treat **API keys like office keys**: one per build, stored safely, capped and rotated.
+- Keep an **access list** from day one for clean offboarding.
+- Protect against fraud: **confirm payment changes by phone** and never automate bank-detail changes.

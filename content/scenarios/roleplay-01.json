@@ -1,0 +1,223 @@
+{
+ "id": "roleplay-01",
+ "title": "The sceptical builder",
+ "summary": "A first conversation with a builder who thinks AI is hype after a bad experience with a marketing agency.",
+ "persona": {
+  "name": "Dave Mercer",
+  "business": "Mercer Build Ltd, a 9-person extensions and refurbishment firm in Reading",
+  "background": "Dave has run the firm for 18 years. Two years ago a digital marketing agency charged him £3,000 for a website and adverts that produced almost nothing. He agreed to this call only because his accountant suggested it."
+ },
+ "goal": "Earn Dave's trust and agree a paid discovery session.",
+ "start": "s1",
+ "nodes": {
+  "s1": {
+   "owner": "Right, I'll be honest with you. I've had enough of people selling me computer stuff. Last lot took three grand off me and I got nothing. So what's this AI business about?",
+   "choices": [
+    {
+     "text": "That sounds like a bad experience. What happened with the agency, and what did you hope you'd get from it?",
+     "next": "s2",
+     "points": 2,
+     "reaction": "Dave relaxes a little and spends two minutes on the story: big promises, no results, nobody returning his calls.",
+     "coaching": "Acknowledging the bad experience and asking about it builds trust and tells you what he's afraid of."
+    },
+    {
+     "text": "AI is completely different from marketing. It's the biggest change in business since the internet, and firms that don't adopt it will be left behind.",
+     "next": "s2r",
+     "points": 0,
+     "reaction": "Dave folds his arms. 'That's exactly what the last bloke said about Facebook.'",
+     "coaching": "Hype confirms his fears. Avoid grand claims; ask questions first."
+    },
+    {
+     "text": "Basically, I set up tools that save you time on admin. Can I show you a quick example?",
+     "next": "s2",
+     "points": 1,
+     "reaction": "Dave shrugs. 'Go on then, but make it quick.'",
+     "coaching": "Offering a demo is good, but you skipped understanding his concern. Acknowledge it first."
+    }
+   ]
+  },
+  "s2": {
+   "owner": "So the agency promised the world. And I don't have time for another project that eats my evenings. My evenings are already gone on quotes and emails.",
+   "choices": [
+    {
+     "text": "Quotes and emails in the evenings: how many quotes do you do in a typical month, and how long does each take?",
+     "next": "s3",
+     "points": 2,
+     "reaction": "Dave thinks. 'Fifteen, twenty a month. An hour and a half each, sometimes more for the big ones.'",
+     "coaching": "Turning his complaint into numbers gives you a baseline and shows you're practical."
+    },
+    {
+     "text": "I can automate all your admin so you never have to work evenings again.",
+     "next": "s3r",
+     "points": 0,
+     "reaction": "Dave laughs, not kindly. 'Never? Come off it.'",
+     "coaching": "Overpromising destroys credibility. Be specific and modest."
+    },
+    {
+     "text": "A lot of builders I speak to say the same. AI is good at drafting quotes and emails.",
+     "next": "s3",
+     "points": 1,
+     "reaction": "Dave nods slowly. 'Maybe. Depends what it'd cost me.'",
+     "coaching": "Relevant, but generic. Ask about his numbers to make it concrete."
+    }
+   ]
+  },
+  "s2r": {
+   "owner": "Look, I've heard the big speeches before. My evenings are already gone on quotes and emails. I don't need more promises.",
+   "choices": [
+    {
+     "text": "Quotes and emails in the evenings: how many quotes do you do in a typical month, and how long does each take?",
+     "next": "s3",
+     "points": 2,
+     "reaction": "Dave thinks. 'Fifteen, twenty a month. An hour and a half each, sometimes more for the big ones.'",
+     "coaching": "Turning his complaint into numbers gives you a baseline and shows you're practical."
+    },
+    {
+     "text": "I can automate all your admin so you never have to work evenings again.",
+     "next": "s3r",
+     "points": 0,
+     "reaction": "Dave laughs, not kindly. 'Never? Come off it.'",
+     "coaching": "Overpromising destroys credibility. Be specific and modest."
+    },
+    {
+     "text": "A lot of builders I speak to say the same. AI is good at drafting quotes and emails.",
+     "next": "s3",
+     "points": 1,
+     "reaction": "Dave nods slowly. 'Maybe. Depends what it'd cost me.'",
+     "coaching": "Relevant, but generic. Ask about his numbers to make it concrete."
+    }
+   ]
+  },
+  "s3": {
+   "owner": "Twenty quotes at an hour and a half. Yeah, that's my Sundays. But how would a computer know my prices? Every job's different.",
+   "choices": [
+    {
+     "text": "It wouldn't guess them. It uses your own price list, marks anything it's unsure of for you to check, and you approve every quote. Could you describe a recent small job? I'll show you in two minutes.",
+     "next": "s4",
+     "points": 2,
+     "reaction": "Dave describes a garage conversion. The demo produces a structured scope with [CHECK] markers. 'Huh. That's most of it, to be fair.'",
+     "coaching": "Answering the control worry directly, then demoing with his own job, is the most persuasive move."
+    },
+    {
+     "text": "Modern AI has been trained on millions of documents, so it knows typical building prices.",
+     "next": "s4r",
+     "points": 0,
+     "reaction": "Dave frowns. 'Typical prices? I'm not quoting typical prices. I'd go bust.'",
+     "coaching": "Never suggest AI sets prices. It's inaccurate and alarming to an owner."
+    },
+    {
+     "text": "You'd need to give it your price list, and you'd check everything before it goes out.",
+     "next": "s4",
+     "points": 1,
+     "reaction": "Dave seems reassured, but still not convinced it'd save time.",
+     "coaching": "Correct and honest. A quick demo would have made it real."
+    }
+   ]
+  },
+  "s3r": {
+   "owner": "And anyway, a computer doesn't know my prices. Every job's different.",
+   "choices": [
+    {
+     "text": "It wouldn't guess them. It uses your own price list, marks anything it's unsure of for you to check, and you approve every quote. Could you describe a recent small job? I'll show you in two minutes.",
+     "next": "s4",
+     "points": 2,
+     "reaction": "Dave describes a garage conversion. The demo produces a structured scope with [CHECK] markers. 'Huh. That's most of it, to be fair.'",
+     "coaching": "Answering the control worry directly, then demoing with his own job, is the most persuasive move."
+    },
+    {
+     "text": "Modern AI has been trained on millions of documents, so it knows typical building prices.",
+     "next": "s4r",
+     "points": 0,
+     "reaction": "Dave frowns. 'Typical prices? I'm not quoting typical prices. I'd go bust.'",
+     "coaching": "Never suggest AI sets prices. It's inaccurate and alarming to an owner."
+    },
+    {
+     "text": "You'd need to give it your price list, and you'd check everything before it goes out.",
+     "next": "s4",
+     "points": 1,
+     "reaction": "Dave seems reassured, but still not convinced it'd save time.",
+     "coaching": "Correct and honest. A quick demo would have made it real."
+    }
+   ]
+  },
+  "s4": {
+   "owner": "Alright. Say I was interested. What happens next, and what does it cost me? I'm not signing up to some monthly thing I can't get out of.",
+   "choices": [
+    {
+     "text": "The next step is a 90-minute discovery session: I map how your quotes and enquiries work now and show you what to fix first, with costs and payback. It's £395, credited against the first build if you go ahead, with no ongoing commitment. Tuesday or Thursday next week?",
+     "next": "end_win",
+     "points": 2,
+     "reaction": "Dave pauses. 'Thursday. And if it's rubbish, I'm telling the accountant.' He's smiling.",
+     "coaching": "Clear next step, clear price, no lock-in, and a choice of dates. That's a strong close."
+    },
+    {
+     "text": "I'll send you some information and you can let me know.",
+     "next": "end_lost",
+     "points": 0,
+     "reaction": "Dave nods politely. You both know he won't read it.",
+     "coaching": "A vague next step usually means no next step. Offer a specific session, price and date."
+    },
+    {
+     "text": "I could do a free audit of your whole business to show you what's possible.",
+     "next": "end_soft",
+     "points": 1,
+     "reaction": "Dave agrees, but you've just given away your most valuable work for nothing.",
+     "coaching": "Free audits attract time-wasters and devalue your thinking. Offer a paid, credited discovery instead."
+    }
+   ]
+  },
+  "s4r": {
+   "owner": "I'm still not sure. What happens next, and what does it cost? I'm not getting tied into anything.",
+   "choices": [
+    {
+     "text": "The next step is a 90-minute discovery session: I map how your quotes and enquiries work now and show you what to fix first, with costs and payback. It's £395, credited against the first build if you go ahead, with no ongoing commitment. Tuesday or Thursday next week?",
+     "next": "end_win",
+     "points": 2,
+     "reaction": "Dave pauses. 'Thursday. And if it's rubbish, I'm telling the accountant.' He's smiling.",
+     "coaching": "Clear next step, clear price, no lock-in, and a choice of dates. That's a strong close."
+    },
+    {
+     "text": "I'll send you some information and you can let me know.",
+     "next": "end_lost",
+     "points": 0,
+     "reaction": "Dave nods politely. You both know he won't read it.",
+     "coaching": "A vague next step usually means no next step. Offer a specific session, price and date."
+    },
+    {
+     "text": "I could do a free audit of your whole business to show you what's possible.",
+     "next": "end_soft",
+     "points": 1,
+     "reaction": "Dave agrees, but you've just given away your most valuable work for nothing.",
+     "coaching": "Free audits attract time-wasters and devalue your thinking. Offer a paid, credited discovery instead."
+    }
+   ]
+  },
+  "end_win": {
+   "owner": "Thursday it is. Bring that quote thing with you. I want to see it do one of the loft jobs.",
+   "end": true
+  },
+  "end_soft": {
+   "owner": "Fine, send it over. I'll have a look when I get a minute.",
+   "end": true
+  },
+  "end_lost": {
+   "owner": "Look, I'll think about it. I've got a site to get to.",
+   "end": true
+  }
+ },
+ "debrief": [
+  {
+   "minScore": 0.75,
+   "message": "Excellent. You listened first, turned his frustration into numbers, answered the control worry with a demo of his own job, and closed with a clear, low-risk next step. That's exactly how trust is built with sceptical owners."
+  },
+  {
+   "minScore": 0.45,
+   "message": "A decent conversation. Look at where you explained instead of asking, or where the next step was vague. Owners like Dave need their concerns acknowledged and a specific, low-risk offer."
+  },
+  {
+   "minScore": 0,
+   "message": "Dave walked away unconvinced. Avoid hype and overpromising, ask about his business before explaining AI, never suggest AI sets prices, and always end with a specific next step."
+  }
+ ],
+ "practisePrompt": "Let's do a sales role-play. You are Dave Mercer, owner of Mercer Build Ltd, a 9-person extensions and refurbishment firm in Reading. You've run it for 18 years. Two years ago a digital marketing agency charged you £3,000 and delivered nothing, so you're sceptical of anyone selling 'computer stuff'. You do about 20 quotes a month at around 90 minutes each, mostly on Sunday evenings, and you hate it. You agreed to this call because your accountant suggested it. I am a consultant who helps small UK businesses use AI and automation. React realistically: be blunt, push back on hype or vague promises, warm up if I ask good questions, use your numbers and stay honest about limits. Don't make it easy. After about 10 exchanges, or if I say 'end role-play', step out of character and give me feedback: what I did well, what to improve, and a score out of 10."
+}

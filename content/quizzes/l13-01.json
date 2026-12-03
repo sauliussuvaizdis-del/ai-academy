@@ -1,0 +1,162 @@
+{
+ "id": "l13-01",
+ "title": "Lesson 13.1 quiz",
+ "kind": "lesson",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "What are the four delivery stages?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Kickoff, build, test, handover",
+     "correct": true,
+     "explanation": "Correct: kickoff, build, test, handover."
+    },
+    {
+     "id": "b",
+     "text": "Plan, sell, invoice, forget",
+     "correct": false,
+     "explanation": "Not the process."
+    },
+    {
+     "id": "c",
+     "text": "Build, launch, hope, fix",
+     "correct": false,
+     "explanation": "No testing gate."
+    },
+    {
+     "id": "d",
+     "text": "Discovery, proposal, price, close",
+     "correct": false,
+     "explanation": "Those are sales stages."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "Why write down dependencies at kickoff?",
+   "options": [
+    {
+     "id": "a",
+     "text": "So client delays are visible and don't become your problem",
+     "correct": true,
+     "explanation": "Correct: so client delays are visible and don't become your problem."
+    },
+    {
+     "id": "b",
+     "text": "To blame the client",
+     "correct": false,
+     "explanation": "Not the aim."
+    },
+    {
+     "id": "c",
+     "text": "Legal requirement",
+     "correct": false,
+     "explanation": "Good practice."
+    },
+    {
+     "id": "d",
+     "text": "No reason",
+     "correct": false,
+     "explanation": "It prevents friction."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "single",
+   "prompt": "What's user acceptance testing?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The owner runs real examples themselves and signs off",
+     "correct": true,
+     "explanation": "Correct: the owner runs real examples themselves and signs off."
+    },
+    {
+     "id": "b",
+     "text": "You test alone",
+     "correct": false,
+     "explanation": "That's your own testing."
+    },
+    {
+     "id": "c",
+     "text": "Customers test it live",
+     "correct": false,
+     "explanation": "Too risky."
+    },
+    {
+     "id": "d",
+     "text": "No testing",
+     "correct": false,
+     "explanation": "Testing is essential."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "multi",
+   "prompt": "What goes in the handover pack? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "How each automation works and how to switch it off",
+     "correct": true,
+     "explanation": "Yes: how each automation works and how to switch it off belongs here."
+    },
+    {
+     "id": "b",
+     "text": "Access list, supplier register and data record",
+     "correct": true,
+     "explanation": "Yes: access list, supplier register and data record belongs here."
+    },
+    {
+     "id": "c",
+     "text": "Running costs and support arrangements",
+     "correct": true,
+     "explanation": "Yes: running costs and support arrangements belongs here."
+    },
+    {
+     "id": "d",
+     "text": "Passwords in plain text",
+     "correct": false,
+     "explanation": "No. Never."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "single",
+   "prompt": "When is it best to switch from test to live?",
+   "options": [
+    {
+     "id": "a",
+     "text": "During the handover session with the owner watching",
+     "correct": true,
+     "explanation": "Correct: during the handover session with the owner watching."
+    },
+    {
+     "id": "b",
+     "text": "Secretly at midnight",
+     "correct": false,
+     "explanation": "No confidence-building."
+    },
+    {
+     "id": "c",
+     "text": "Before testing",
+     "correct": false,
+     "explanation": "Too risky."
+    },
+    {
+     "id": "d",
+     "text": "Never",
+     "correct": false,
+     "explanation": "It needs to go live."
+    }
+   ]
+  }
+ ]
+}

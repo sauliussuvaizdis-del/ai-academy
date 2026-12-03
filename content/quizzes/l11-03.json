@@ -1,0 +1,162 @@
+{
+ "id": "l11-03",
+ "title": "Lesson 11.3 quiz",
+ "kind": "lesson",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "How should change requests be handled?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Like site variations: written, priced and agreed before work starts",
+     "correct": true,
+     "explanation": "Correct: like site variations: written, priced and agreed before work starts."
+    },
+    {
+     "id": "b",
+     "text": "Done free to keep the client happy",
+     "correct": false,
+     "explanation": "Scope creep kills profit."
+    },
+    {
+     "id": "c",
+     "text": "Refused always",
+     "correct": false,
+     "explanation": "Extras can be good business."
+    },
+    {
+     "id": "d",
+     "text": "Done first and invoiced later without warning",
+     "correct": false,
+     "explanation": "Causes disputes."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "multi",
+   "prompt": "Which belong in a scope of work? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Deliverables",
+     "correct": true,
+     "explanation": "Yes: deliverables belongs here."
+    },
+    {
+     "id": "b",
+     "text": "Exclusions",
+     "correct": true,
+     "explanation": "Yes: exclusions belongs here."
+    },
+    {
+     "id": "c",
+     "text": "Acceptance criteria",
+     "correct": true,
+     "explanation": "Yes: acceptance criteria belongs here."
+    },
+    {
+     "id": "d",
+     "text": "Your personal hobbies",
+     "correct": false,
+     "explanation": "No. Not relevant."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "single",
+   "prompt": "Why include acceptance criteria?",
+   "options": [
+    {
+     "id": "a",
+     "text": "So everyone knows when the project is finished",
+     "correct": true,
+     "explanation": "Correct: so everyone knows when the project is finished."
+    },
+    {
+     "id": "b",
+     "text": "To make it longer",
+     "correct": false,
+     "explanation": "Not the purpose."
+    },
+    {
+     "id": "c",
+     "text": "Legal requirement",
+     "correct": false,
+     "explanation": "Good practice."
+    },
+    {
+     "id": "d",
+     "text": "They aren't useful",
+     "correct": false,
+     "explanation": "They end projects cleanly."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "single",
+   "prompt": "What's a sensible payment structure for builds?",
+   "options": [
+    {
+     "id": "a",
+     "text": "50% on acceptance, 50% on go-live (or 100% upfront for small builds)",
+     "correct": true,
+     "explanation": "Correct: 50% on acceptance, 50% on go-live (or 100% upfront for small builds)."
+    },
+    {
+     "id": "b",
+     "text": "100% after a year",
+     "correct": false,
+     "explanation": "Too risky for you."
+    },
+    {
+     "id": "c",
+     "text": "No payment until the client is delighted",
+     "correct": false,
+     "explanation": "Too vague."
+    },
+    {
+     "id": "d",
+     "text": "Payment in gift cards",
+     "correct": false,
+     "explanation": "Not professional."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "single",
+   "prompt": "What happens after the 30-day fix period?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Changes and fixes come under the retainer or a new quote",
+     "correct": true,
+     "explanation": "Correct: changes and fixes come under the retainer or a new quote."
+    },
+    {
+     "id": "b",
+     "text": "Everything is free forever",
+     "correct": false,
+     "explanation": "Unsustainable."
+    },
+    {
+     "id": "c",
+     "text": "The build is switched off",
+     "correct": false,
+     "explanation": "Not the intention."
+    },
+    {
+     "id": "d",
+     "text": "The client must rebuild it",
+     "correct": false,
+     "explanation": "Not necessary."
+    }
+   ]
+  }
+ ]
+}

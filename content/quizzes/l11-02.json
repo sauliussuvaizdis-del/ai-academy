@@ -1,0 +1,163 @@
+{
+ "id": "l11-02",
+ "title": "Lesson 11.2 quiz",
+ "kind": "lesson",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "Target income £50,000, costs £5,000, 120 billable days. Minimum day rate?",
+   "options": [
+    {
+     "id": "a",
+     "text": "About £460",
+     "correct": true,
+     "explanation": "Correct: £55,000 ÷ 120."
+    },
+    {
+     "id": "b",
+     "text": "About £217",
+     "correct": false,
+     "explanation": "That assumes 230+ billable days plus errors."
+    },
+    {
+     "id": "c",
+     "text": "About £1,000",
+     "correct": false,
+     "explanation": "Too high for these inputs."
+    },
+    {
+     "id": "d",
+     "text": "£50",
+     "correct": false,
+     "explanation": "Far too low."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "What's a realistic number of billable days for a new consultant?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Around 100–140",
+     "correct": true,
+     "explanation": "Correct: around 100–140."
+    },
+    {
+     "id": "b",
+     "text": "230",
+     "correct": false,
+     "explanation": "Ignores sales, admin and quiet periods."
+    },
+    {
+     "id": "c",
+     "text": "365",
+     "correct": false,
+     "explanation": "Impossible."
+    },
+    {
+     "id": "d",
+     "text": "20",
+     "correct": false,
+     "explanation": "Too pessimistic."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "single",
+   "prompt": "What's the value check rule of thumb?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cautious first-year benefit at least about three times the build price",
+     "correct": true,
+     "explanation": "Correct: cautious first-year benefit at least about three times the build price."
+    },
+    {
+     "id": "b",
+     "text": "Price equals benefit",
+     "correct": false,
+     "explanation": "Leaves no gain for the client."
+    },
+    {
+     "id": "c",
+     "text": "Price ten times benefit",
+     "correct": false,
+     "explanation": "Unsellable."
+    },
+    {
+     "id": "d",
+     "text": "No check needed",
+     "correct": false,
+     "explanation": "Always check value."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "single",
+   "prompt": "What's the UK VAT registration threshold (from April 2024)?",
+   "options": [
+    {
+     "id": "a",
+     "text": "£90,000 taxable turnover in a rolling 12 months",
+     "correct": true,
+     "explanation": "Correct; check gov.uk for changes."
+    },
+    {
+     "id": "b",
+     "text": "£10,000",
+     "correct": false,
+     "explanation": "Too low: the threshold is £90,000."
+    },
+    {
+     "id": "c",
+     "text": "£1 million",
+     "correct": false,
+     "explanation": "Too high: the threshold is £90,000."
+    },
+    {
+     "id": "d",
+     "text": "There's no threshold",
+     "correct": false,
+     "explanation": "There is one."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "scenario",
+   "scenario": "You've become twice as fast at a build thanks to templates.",
+   "prompt": "What should you do with the price?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Keep it: the client pays for the outcome and your effective rate rises",
+     "correct": true,
+     "explanation": "Correct: keep it: the client pays for the outcome and your effective rate rises."
+    },
+    {
+     "id": "b",
+     "text": "Halve it",
+     "correct": false,
+     "explanation": "Gives away your efficiency gains."
+    },
+    {
+     "id": "c",
+     "text": "Double it",
+     "correct": false,
+     "explanation": "Not justified by speed alone."
+    },
+    {
+     "id": "d",
+     "text": "Stop offering it",
+     "correct": false,
+     "explanation": "It's now more profitable."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,318 @@
+{
+ "id": "m10",
+ "title": "Module 10 quiz: ROI and Business Cases",
+ "kind": "module",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "What are the four kinds of value to measure?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Time, cost, errors and missed revenue",
+     "correct": true,
+     "explanation": "Correct: time, cost, errors and missed revenue."
+    },
+    {
+     "id": "b",
+     "text": "Likes, shares, views and clicks",
+     "correct": false,
+     "explanation": "Not business outcomes."
+    },
+    {
+     "id": "c",
+     "text": "Speed, colour, size and weight",
+     "correct": false,
+     "explanation": "Not relevant."
+    },
+    {
+     "id": "d",
+     "text": "Only time",
+     "correct": false,
+     "explanation": "Missed revenue often matters more."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "Why agree the baseline in writing?",
+   "options": [
+    {
+     "id": "a",
+     "text": "So the before-and-after comparison is trusted by both sides",
+     "correct": true,
+     "explanation": "Correct: so the before-and-after comparison is trusted by both sides."
+    },
+    {
+     "id": "b",
+     "text": "It's a legal requirement",
+     "correct": false,
+     "explanation": "Good practice, not law."
+    },
+    {
+     "id": "c",
+     "text": "To make the proposal longer",
+     "correct": false,
+     "explanation": "Not the purpose."
+    },
+    {
+     "id": "d",
+     "text": "It isn't needed",
+     "correct": false,
+     "explanation": "It prevents arguments later."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "scenario",
+   "scenario": "Cautious case pays back in 6 months; optimistic in 3 weeks.",
+   "prompt": "How should you present this?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Lead with the cautious case, show the range, and explain assumptions",
+     "correct": true,
+     "explanation": "Correct: lead with the cautious case, show the range, and explain assumptions."
+    },
+    {
+     "id": "b",
+     "text": "Only show 3 weeks",
+     "correct": false,
+     "explanation": "Looks like overselling."
+    },
+    {
+     "id": "c",
+     "text": "Hide the cautious case",
+     "correct": false,
+     "explanation": "Undermines trust."
+    },
+    {
+     "id": "d",
+     "text": "Don't show figures",
+     "correct": false,
+     "explanation": "Owners want numbers."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "single",
+   "prompt": "Time saved becomes real value when…",
+   "options": [
+    {
+     "id": "a",
+     "text": "You say what the time will be used for, such as more site visits or evenings back",
+     "correct": true,
+     "explanation": "Correct: you say what the time will be used for, such as more site visits or evenings back."
+    },
+    {
+     "id": "b",
+     "text": "It's multiplied by ten",
+     "correct": false,
+     "explanation": "Exaggeration."
+    },
+    {
+     "id": "c",
+     "text": "It's ignored",
+     "correct": false,
+     "explanation": "It's part of the case."
+    },
+    {
+     "id": "d",
+     "text": "The AI says so",
+     "correct": false,
+     "explanation": "Not a basis for value."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "multi",
+   "prompt": "What makes a business case persuasive to a sceptical owner? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Their own numbers",
+     "correct": true,
+     "explanation": "Yes: their own numbers belongs here."
+    },
+    {
+     "id": "b",
+     "text": "Plain language instead of jargon",
+     "correct": true,
+     "explanation": "Yes: plain language instead of jargon belongs here."
+    },
+    {
+     "id": "c",
+     "text": "A live demo with their example",
+     "correct": true,
+     "explanation": "Yes: a live demo with their example belongs here."
+    },
+    {
+     "id": "d",
+     "text": "Claims that AI never makes mistakes",
+     "correct": false,
+     "explanation": "No. Destroys credibility."
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "type": "single",
+   "prompt": "ROI (year one) is…",
+   "options": [
+    {
+     "id": "a",
+     "text": "First-year net gain ÷ (build cost + annual running costs) × 100%",
+     "correct": true,
+     "explanation": "Correct: first-year net gain ÷ (build cost + annual running costs) × 100%."
+    },
+    {
+     "id": "b",
+     "text": "Benefit × 100",
+     "correct": false,
+     "explanation": "Ignores costs."
+    },
+    {
+     "id": "c",
+     "text": "Build cost ÷ benefit",
+     "correct": false,
+     "explanation": "That isn't the ROI formula."
+    },
+    {
+     "id": "d",
+     "text": "Payback × 12",
+     "correct": false,
+     "explanation": "That isn't the ROI formula."
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "type": "single",
+   "prompt": "What should you do if only the optimistic case pays back?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Probably not recommend the project, or simplify it",
+     "correct": true,
+     "explanation": "Correct: probably not recommend the project, or simplify it."
+    },
+    {
+     "id": "b",
+     "text": "Present it as certain",
+     "correct": false,
+     "explanation": "Misleading."
+    },
+    {
+     "id": "c",
+     "text": "Raise your price",
+     "correct": false,
+     "explanation": "Makes it worse."
+    },
+    {
+     "id": "d",
+     "text": "Ignore the cautious case",
+     "correct": false,
+     "explanation": "Dishonest."
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "type": "single",
+   "prompt": "When should 'after' figures be compared with the baseline?",
+   "options": [
+    {
+     "id": "a",
+     "text": "After an agreed period, e.g. 4–8 weeks live",
+     "correct": true,
+     "explanation": "Correct: after an agreed period, e.g. 4–8 weeks live."
+    },
+    {
+     "id": "b",
+     "text": "On day one",
+     "correct": false,
+     "explanation": "Too soon to see any change."
+    },
+    {
+     "id": "c",
+     "text": "Never",
+     "correct": false,
+     "explanation": "You need the comparison."
+    },
+    {
+     "id": "d",
+     "text": "After five years",
+     "correct": false,
+     "explanation": "Too late to be useful."
+    }
+   ]
+  },
+  {
+   "id": "q9",
+   "type": "single",
+   "prompt": "What does 'conservative maths' mean for missed revenue?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Using cautious assumptions and profit, and assuming only partial recovery",
+     "correct": true,
+     "explanation": "Correct: using cautious assumptions and profit, and assuming only partial recovery."
+    },
+    {
+     "id": "b",
+     "text": "Political views",
+     "correct": false,
+     "explanation": "Not this meaning."
+    },
+    {
+     "id": "c",
+     "text": "Rounding up",
+     "correct": false,
+     "explanation": "The opposite."
+    },
+    {
+     "id": "d",
+     "text": "Using turnover",
+     "correct": false,
+     "explanation": "Overstates."
+    }
+   ]
+  },
+  {
+   "id": "q10",
+   "type": "single",
+   "prompt": "Which tool in this course calculates payback live?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The ROI calculator on the Tools page",
+     "correct": true,
+     "explanation": "Correct: the ROI calculator on the Tools page."
+    },
+    {
+     "id": "b",
+     "text": "The glossary",
+     "correct": false,
+     "explanation": "Not a calculator."
+    },
+    {
+     "id": "c",
+     "text": "The flashcards",
+     "correct": false,
+     "explanation": "Not a calculator."
+    },
+    {
+     "id": "d",
+     "text": "The exam",
+     "correct": false,
+     "explanation": "Not a calculator."
+    }
+   ]
+  }
+ ]
+}

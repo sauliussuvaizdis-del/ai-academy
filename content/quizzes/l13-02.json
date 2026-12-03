@@ -1,0 +1,162 @@
+{
+ "id": "l13-02",
+ "title": "Lesson 13.2 quiz",
+ "kind": "lesson",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "What's the most common reason builds fail in small businesses?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Staff don't use them",
+     "correct": true,
+     "explanation": "Correct. Adoption matters."
+    },
+    {
+     "id": "b",
+     "text": "The technology never works",
+     "correct": false,
+     "explanation": "Usually it does."
+    },
+    {
+     "id": "c",
+     "text": "Too much training",
+     "correct": false,
+     "explanation": "Rarely the problem."
+    },
+    {
+     "id": "d",
+     "text": "Too many reports",
+     "correct": false,
+     "explanation": "Not the main reason."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "What's the training structure?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Show, do, check, fix",
+     "correct": true,
+     "explanation": "Correct: show, do, check, fix."
+    },
+    {
+     "id": "b",
+     "text": "Lecture, test, certify",
+     "correct": false,
+     "explanation": "Too theoretical."
+    },
+    {
+     "id": "c",
+     "text": "Email a manual",
+     "correct": false,
+     "explanation": "Rarely read."
+    },
+    {
+     "id": "d",
+     "text": "No training",
+     "correct": false,
+     "explanation": "Needed for adoption."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "single",
+   "prompt": "Who makes a good champion?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A keen team member, often the office manager",
+     "correct": true,
+     "explanation": "Correct: a keen team member, often the office manager."
+    },
+    {
+     "id": "b",
+     "text": "Only the owner",
+     "correct": false,
+     "explanation": "Often too busy."
+    },
+    {
+     "id": "c",
+     "text": "A customer",
+     "correct": false,
+     "explanation": "Not part of the team."
+    },
+    {
+     "id": "d",
+     "text": "You",
+     "correct": false,
+     "explanation": "You're external."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "multi",
+   "prompt": "How can you measure adoption? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Drafts created vs approved or edited",
+     "correct": true,
+     "explanation": "Yes: drafts created vs approved or edited belongs here."
+    },
+    {
+     "id": "b",
+     "text": "Usage of the knowledge assistant",
+     "correct": true,
+     "explanation": "Yes: usage of the knowledge assistant belongs here."
+    },
+    {
+     "id": "c",
+     "text": "Signs of people bypassing the system",
+     "correct": true,
+     "explanation": "Yes: signs of people bypassing the system belongs here."
+    },
+    {
+     "id": "d",
+     "text": "The colour of the office",
+     "correct": false,
+     "explanation": "No. Not relevant."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "single",
+   "prompt": "How should you handle 'Will this replace me?'",
+   "options": [
+    {
+     "id": "a",
+     "text": "Honestly: the aim is to remove boring work; job decisions are the owner's to discuss",
+     "correct": true,
+     "explanation": "Correct: honestly: the aim is to remove boring work; job decisions are the owner's to discuss."
+    },
+    {
+     "id": "b",
+     "text": "Laugh it off",
+     "correct": false,
+     "explanation": "Dismissive."
+    },
+    {
+     "id": "c",
+     "text": "Promise nobody will ever lose a job",
+     "correct": false,
+     "explanation": "Not yours to promise."
+    },
+    {
+     "id": "d",
+     "text": "Ignore it",
+     "correct": false,
+     "explanation": "Fears block adoption."
+    }
+   ]
+  }
+ ]
+}

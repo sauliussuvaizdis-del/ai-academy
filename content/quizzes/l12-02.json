@@ -1,0 +1,162 @@
+{
+ "id": "l12-02",
+ "title": "Lesson 12.2 quiz",
+ "kind": "lesson",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "In a 20-minute first call, how long should you mainly listen?",
+   "options": [
+    {
+     "id": "a",
+     "text": "About 8 minutes, on their business and headaches",
+     "correct": true,
+     "explanation": "Correct: about 8 minutes, on their business and headaches."
+    },
+    {
+     "id": "b",
+     "text": "30 seconds",
+     "correct": false,
+     "explanation": "Too short to understand them."
+    },
+    {
+     "id": "c",
+     "text": "Not at all",
+     "correct": false,
+     "explanation": "Listening is the foundation."
+    },
+    {
+     "id": "d",
+     "text": "The whole call, with no demo or next step",
+     "correct": false,
+     "explanation": "You need a demo and next step."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "What's the most persuasive demo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Their own (anonymised) example turned into a draft in seconds",
+     "correct": true,
+     "explanation": "Correct: their own (anonymised) example turned into a draft in seconds."
+    },
+    {
+     "id": "b",
+     "text": "A generic AI video",
+     "correct": false,
+     "explanation": "Less relevant."
+    },
+    {
+     "id": "c",
+     "text": "A slide deck on AI history",
+     "correct": false,
+     "explanation": "Not persuasive."
+    },
+    {
+     "id": "d",
+     "text": "A live demo with a real customer's personal details",
+     "correct": false,
+     "explanation": "Never use real personal data."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "single",
+   "prompt": "How should the call end?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Offer the paid discovery with a date and a price",
+     "correct": true,
+     "explanation": "Correct: offer the paid discovery with a date and a price."
+    },
+    {
+     "id": "b",
+     "text": "'Let me know'",
+     "correct": false,
+     "explanation": "Vague next steps go nowhere."
+    },
+    {
+     "id": "c",
+     "text": "Send a 40-page brochure",
+     "correct": false,
+     "explanation": "Won't be read."
+    },
+    {
+     "id": "d",
+     "text": "Offer a free full audit",
+     "correct": false,
+     "explanation": "Gives away your best work."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "multi",
+   "prompt": "What should the one-minute explanation include? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "What AI is good at, in plain words",
+     "correct": true,
+     "explanation": "Yes: what AI is good at, in plain words belongs here."
+    },
+    {
+     "id": "b",
+     "text": "That it doesn't send or decide on its own",
+     "correct": true,
+     "explanation": "Yes: that it doesn't send or decide on its own belongs here."
+    },
+    {
+     "id": "c",
+     "text": "A link to their specific pain",
+     "correct": true,
+     "explanation": "Yes: a link to their specific pain belongs here."
+    },
+    {
+     "id": "d",
+     "text": "How transformers and attention work",
+     "correct": false,
+     "explanation": "No. Too technical."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "single",
+   "prompt": "What should you do right after the demo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Stop talking and let them react",
+     "correct": true,
+     "explanation": "Correct. Their questions guide the proposal."
+    },
+    {
+     "id": "b",
+     "text": "Immediately ask for payment",
+     "correct": false,
+     "explanation": "Too pushy."
+    },
+    {
+     "id": "c",
+     "text": "Start another demo",
+     "correct": false,
+     "explanation": "Let them react first."
+    },
+    {
+     "id": "d",
+     "text": "Leave the call",
+     "correct": false,
+     "explanation": "You need a next step."
+    }
+   ]
+  }
+ ]
+}

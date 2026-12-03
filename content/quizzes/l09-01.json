@@ -1,0 +1,163 @@
+{
+ "id": "l09-01",
+ "title": "Lesson 9.1 quiz",
+ "kind": "lesson",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "When did the main data protection changes in the Data (Use and Access) Act 2025 come into force?",
+   "options": [
+    {
+     "id": "a",
+     "text": "5 February 2026",
+     "correct": true,
+     "explanation": "Correct. Check ICO guidance for the latest detail."
+    },
+    {
+     "id": "b",
+     "text": "1 January 2024",
+     "correct": false,
+     "explanation": "The Act only received Royal Assent in 2025."
+    },
+    {
+     "id": "c",
+     "text": "They never came into force",
+     "correct": false,
+     "explanation": "They are now in force."
+    },
+    {
+     "id": "d",
+     "text": "April 2030",
+     "correct": false,
+     "explanation": "Much earlier than that."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "Which lawful basis usually covers replying to a customer's own enquiry?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Contract",
+     "correct": true,
+     "explanation": "Correct. It's processing needed to deal with their request."
+    },
+    {
+     "id": "b",
+     "text": "Consent",
+     "correct": false,
+     "explanation": "Not needed to respond to their own request."
+    },
+    {
+     "id": "c",
+     "text": "Vital interests",
+     "correct": false,
+     "explanation": "That's for life-or-death situations."
+    },
+    {
+     "id": "d",
+     "text": "Public task",
+     "correct": false,
+     "explanation": "That's for public authorities."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "multi",
+   "prompt": "Which are good data minimisation practices in AI builds? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sending the AI only the fields it needs",
+     "correct": true,
+     "explanation": "Yes. Less data, less risk."
+    },
+    {
+     "id": "b",
+     "text": "Truncating long email bodies",
+     "correct": true,
+     "explanation": "Yes. Also controls cost."
+    },
+    {
+     "id": "c",
+     "text": "Keeping special category data out of general builds",
+     "correct": true,
+     "explanation": "Yes. It needs extra protection."
+    },
+    {
+     "id": "d",
+     "text": "Pasting whole customer histories into prompts",
+     "correct": false,
+     "explanation": "No. That's the opposite of minimisation."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "scenario",
+   "scenario": "A client wants an AI to automatically reject job applicants with no human involvement.",
+   "prompt": "What's the issue?",
+   "options": [
+    {
+     "id": "a",
+     "text": "It's a significant solely automated decision about people, which needs safeguards; keep people deciding",
+     "correct": true,
+     "explanation": "Correct: it's a significant solely automated decision about people, which needs safeguards; keep people deciding."
+    },
+    {
+     "id": "b",
+     "text": "No issue",
+     "correct": false,
+     "explanation": "There are fairness and UK GDPR safeguards."
+    },
+    {
+     "id": "c",
+     "text": "Only that it's slow",
+     "correct": false,
+     "explanation": "Speed isn't the issue."
+    },
+    {
+     "id": "d",
+     "text": "It needs a bigger AI model",
+     "correct": false,
+     "explanation": "Model size doesn't solve the legal issue."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "single",
+   "prompt": "What should a privacy notice say when AI helps handle enquiries?",
+   "options": [
+    {
+     "id": "a",
+     "text": "In plain English, that AI tools help process enquiries, that people check replies, and how long data is kept",
+     "correct": true,
+     "explanation": "Correct. Transparency is a core principle."
+    },
+    {
+     "id": "b",
+     "text": "Nothing about AI",
+     "correct": false,
+     "explanation": "People should be told how their data is used."
+    },
+    {
+     "id": "c",
+     "text": "The AI model's technical details",
+     "correct": false,
+     "explanation": "Plain English is what matters."
+    },
+    {
+     "id": "d",
+     "text": "That AI makes all decisions",
+     "correct": false,
+     "explanation": "Untrue and alarming."
+    }
+   ]
+  }
+ ]
+}

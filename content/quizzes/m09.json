@@ -1,0 +1,380 @@
+{
+ "id": "m09",
+ "title": "Module 9 quiz: Data, Privacy and Risk",
+ "kind": "module",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "Who is the UK data protection regulator?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The Information Commissioner's Office (ICO)",
+     "correct": true,
+     "explanation": "Correct: the Information Commissioner's Office (ICO)."
+    },
+    {
+     "id": "b",
+     "text": "The CMA",
+     "correct": false,
+     "explanation": "Competition and consumer regulator."
+    },
+    {
+     "id": "c",
+     "text": "HMRC",
+     "correct": false,
+     "explanation": "Tax authority."
+    },
+    {
+     "id": "d",
+     "text": "Ofcom",
+     "correct": false,
+     "explanation": "Communications regulator."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "Which data is special category?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Health information",
+     "correct": true,
+     "explanation": "Correct. It needs extra protection."
+    },
+    {
+     "id": "b",
+     "text": "A business phone number",
+     "correct": false,
+     "explanation": "Personal data, but not special category."
+    },
+    {
+     "id": "c",
+     "text": "A job address",
+     "correct": false,
+     "explanation": "Personal data, but not special category."
+    },
+    {
+     "id": "d",
+     "text": "A quote total",
+     "correct": false,
+     "explanation": "Not personal data on its own."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "single",
+   "prompt": "What does PECR mainly affect in your work?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Electronic marketing such as emails and texts, and cookies",
+     "correct": true,
+     "explanation": "Correct: electronic marketing such as emails and texts, and cookies."
+    },
+    {
+     "id": "b",
+     "text": "Building regulations",
+     "correct": false,
+     "explanation": "Not related."
+    },
+    {
+     "id": "c",
+     "text": "VAT",
+     "correct": false,
+     "explanation": "Not related."
+    },
+    {
+     "id": "d",
+     "text": "Employment contracts",
+     "correct": false,
+     "explanation": "Not related."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "multi",
+   "prompt": "Which belong in every client project file? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "A data record (purpose, lawful basis, retention)",
+     "correct": true,
+     "explanation": "Yes: a data record (purpose, lawful basis, retention) belongs here."
+    },
+    {
+     "id": "b",
+     "text": "A supplier register with DPAs",
+     "correct": true,
+     "explanation": "Yes: a supplier register with DPAs belongs here."
+    },
+    {
+     "id": "c",
+     "text": "An access list for offboarding",
+     "correct": true,
+     "explanation": "Yes: an access list for offboarding belongs here."
+    },
+    {
+     "id": "d",
+     "text": "Copies of API keys",
+     "correct": false,
+     "explanation": "Never store keys in documents."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "scenario",
+   "scenario": "An AI phone assistant records calls.",
+   "prompt": "What must be in place?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Callers told about recording, a retention period, and checked storage terms",
+     "correct": true,
+     "explanation": "Correct: callers told about recording, a retention period, and checked storage terms."
+    },
+    {
+     "id": "b",
+     "text": "Nothing",
+     "correct": false,
+     "explanation": "Recordings are personal data."
+    },
+    {
+     "id": "c",
+     "text": "Recordings kept forever",
+     "correct": false,
+     "explanation": "Breaches storage limitation."
+    },
+    {
+     "id": "d",
+     "text": "Recordings shared publicly",
+     "correct": false,
+     "explanation": "Obviously not."
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "type": "single",
+   "prompt": "What's the traffic-light rule for red outputs such as RAMS or legal content?",
+   "options": [
+    {
+     "id": "a",
+     "text": "AI drafts only; a competent person decides and signs",
+     "correct": true,
+     "explanation": "Correct: aI drafts only; a competent person decides and signs."
+    },
+    {
+     "id": "b",
+     "text": "Automatic sending",
+     "correct": false,
+     "explanation": "Far too risky."
+    },
+    {
+     "id": "c",
+     "text": "Spot checks only",
+     "correct": false,
+     "explanation": "Not enough for red."
+    },
+    {
+     "id": "d",
+     "text": "No humans needed",
+     "correct": false,
+     "explanation": "The opposite."
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "type": "single",
+   "prompt": "What does a limitation of liability clause do?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Caps your total liability, typically to fees paid, except where the law prevents it",
+     "correct": true,
+     "explanation": "Correct: caps your total liability, typically to fees paid, except where the law prevents it."
+    },
+    {
+     "id": "b",
+     "text": "Removes all responsibility",
+     "correct": false,
+     "explanation": "It can't remove everything."
+    },
+    {
+     "id": "c",
+     "text": "Increases your fees",
+     "correct": false,
+     "explanation": "Not its purpose."
+    },
+    {
+     "id": "d",
+     "text": "Replaces insurance",
+     "correct": false,
+     "explanation": "You still need PI insurance."
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "type": "single",
+   "prompt": "What's the most common way small businesses get compromised?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Email accounts without MFA",
+     "correct": true,
+     "explanation": "Correct: email accounts without MFA."
+    },
+    {
+     "id": "b",
+     "text": "Printers",
+     "correct": false,
+     "explanation": "Less common."
+    },
+    {
+     "id": "c",
+     "text": "Mobile signal",
+     "correct": false,
+     "explanation": "Not a common route."
+    },
+    {
+     "id": "d",
+     "text": "Too many backups",
+     "correct": false,
+     "explanation": "Not a risk in that way."
+    }
+   ]
+  },
+  {
+   "id": "q9",
+   "type": "multi",
+   "prompt": "Which requests should you decline or redesign? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Fake reviews",
+     "correct": true,
+     "explanation": "Yes. Banned."
+    },
+    {
+     "id": "b",
+     "text": "Unsupervised AI decisions about tenancies",
+     "correct": true,
+     "explanation": "Yes: unsupervised AI decisions about tenancies belongs here."
+    },
+    {
+     "id": "c",
+     "text": "AI allergen advice to customers",
+     "correct": true,
+     "explanation": "Yes: aI allergen advice to customers belongs here."
+    },
+    {
+     "id": "d",
+     "text": "AI-drafted replies the owner approves",
+     "correct": false,
+     "explanation": "No. That's a good design."
+    }
+   ]
+  },
+  {
+   "id": "q10",
+   "type": "single",
+   "prompt": "Where should the consultant's error alerts go?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Your support inbox, so you can fix issues before the client notices",
+     "correct": true,
+     "explanation": "Correct (lesson 13.3)."
+    },
+    {
+     "id": "b",
+     "text": "Nowhere",
+     "correct": false,
+     "explanation": "Problems would go unnoticed."
+    },
+    {
+     "id": "c",
+     "text": "The client's customers",
+     "correct": false,
+     "explanation": "Inappropriate."
+    },
+    {
+     "id": "d",
+     "text": "A public channel",
+     "correct": false,
+     "explanation": "Exposes details."
+    }
+   ]
+  },
+  {
+   "id": "q11",
+   "type": "single",
+   "prompt": "Under the DUAA, can recognised legitimate interests be used for significant solely automated decisions?",
+   "options": [
+    {
+     "id": "a",
+     "text": "No",
+     "correct": true,
+     "explanation": "Correct, per ICO guidance."
+    },
+    {
+     "id": "b",
+     "text": "Yes, always",
+     "correct": false,
+     "explanation": "The ICO says not."
+    },
+    {
+     "id": "c",
+     "text": "Only for marketing",
+     "correct": false,
+     "explanation": "Not the rule."
+    },
+    {
+     "id": "d",
+     "text": "Only on weekends",
+     "correct": false,
+     "explanation": "Not a real rule."
+    }
+   ]
+  },
+  {
+   "id": "q12",
+   "type": "single",
+   "prompt": "What does 'data minimisation' mean for AI prompts?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Only including the personal data the task actually needs",
+     "correct": true,
+     "explanation": "Correct: only including the personal data the task actually needs."
+    },
+    {
+     "id": "b",
+     "text": "Using smaller fonts",
+     "correct": false,
+     "explanation": "Not related."
+    },
+    {
+     "id": "c",
+     "text": "Deleting the AI model",
+     "correct": false,
+     "explanation": "Not related."
+    },
+    {
+     "id": "d",
+     "text": "Using short prompts only",
+     "correct": false,
+     "explanation": "Length isn't the point; the data is."
+    }
+   ]
+  }
+ ]
+}

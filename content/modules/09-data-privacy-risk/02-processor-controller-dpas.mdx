@@ -1,0 +1,116 @@
+---
+title: "Processor vs. controller, DPAs and where data is stored"
+module: 9
+lesson: "9.2"
+minutes: 8
+objectives:
+  - Explain the roles of controller and processor for the client, you and each tool provider
+  - Check that data processing agreements are in place with every provider in a build
+  - Assess where data is stored and whether international transfers are covered
+lastChecked: 2026-12-03
+quiz: l09-02
+---
+
+## Why this matters
+
+Every build chains together several companies: your client, you, an automation platform, an AI provider, an email provider. Each one touches the client's customer data. Knowing who is responsible for what, and having the right contracts in place, is what separates a professional consultant from someone who "set up a ChatGPT thing".
+
+## Core explanation
+
+### Controller and processor in plain English
+
+- The **controller** decides why and how personal data is used. In your projects, that's almost always **the client's business**. They're responsible for complying with UK GDPR.
+- A **processor** handles personal data on the controller's behalf, following their instructions. **Tool providers** (Make, Zapier, OpenAI, Anthropic, Google, Microsoft) usually act as processors when the client uses their business services.
+- **You, the consultant**, are usually a processor too, if you access the client's data while building, testing or supporting. If you decided to use the data for your own purposes (for example, as case study material with names in it), you'd become a controller for that use, so don't.
+
+Think of it like a building project: the client owns the site and decides what's built (controller); you and your subcontractors work on it under contract (processors); and each subcontractor needs a proper contract setting out what they can and can't do.
+
+```mermaid
+flowchart TB
+  A["Client's business<br/>CONTROLLER<br/>decides purpose; responsible<br/>for compliance"] --> B["You, the consultant<br/>PROCESSOR<br/>build and support under<br/>a written contract"]
+  A --> C["Automation platform<br/>PROCESSOR<br/>DPA in its business terms"]
+  A --> D["AI provider<br/>PROCESSOR<br/>business/API terms + DPA"]
+  A --> E["Email, phone,<br/>form providers<br/>PROCESSORS<br/>DPAs in their terms"]
+```
+
+### Data processing agreements (DPAs)
+
+UK GDPR requires a written contract between a controller and each processor, covering what data is processed, for what purpose, security, confidentiality, use of sub-processors, deletion at the end, and help with individuals' rights and breaches.
+
+In practice:
+- **Tool providers:** major providers include a DPA in their business terms, often accepted online or downloadable from their trust or legal centre. Your job is to **check it exists for the plan being used** and keep a copy or link in the project file.
+- **You and the client:** include a short data processing clause (or schedule) in your contract or terms of business. Many consultants use a simple DPA template based on the ICO's guidance on controller-processor contracts.
+
+<Callout type="warning">
+Consumer AI accounts (free or personal paid plans) generally don't come with a DPA and may use conversations to improve models unless settings are changed. For client data, use **business or API plans** where the provider commits not to train on business data by default and offers a DPA.
+</Callout>
+
+### Where is the data stored?
+
+UK GDPR restricts transfers of personal data outside the UK unless there's protection in place. For most mainstream tools:
+- **EU/EEA storage:** the UK recognises the EEA as adequate, so transfers there are allowed.
+- **US storage:** transfers can be covered by the **UK Extension to the EU–US Data Privacy Framework** (if the provider is certified) or by the **International Data Transfer Agreement (IDTA)** or the UK Addendum to the EU standard contractual clauses, usually built into the provider's DPA.
+- **Data residency options:** several AI and automation providers now offer EU or UK data residency on business plans. Where a client is cautious, choose these options.
+
+Your job isn't to be a transfer lawyer. It's to **check and record**: where does each tool store data, and what does its DPA say about transfers?
+
+### The supplier register
+
+Keep a simple table for each client build:
+
+| Provider | Role | Plan | DPA in place? | Data location | Trains on data? | Checked |
+|---|---|---|---|---|---|---|
+| Make | Processor | Core | Yes, in terms | EU (by default for EU region account) | No | 03/12/2026 |
+| AI API provider | Processor | API | Yes, in terms | US, with transfer safeguards | No (API default) | 03/12/2026 |
+| Google Workspace | Processor | Business Starter | Yes, Cloud Data Processing Addendum | Global, with safeguards | No | 03/12/2026 |
+
+*Illustrative example; check each provider's current terms.*
+
+## Worked example: Marsh & Kaur Bookkeeping (continued)
+
+*Fictional business; all figures are an illustrative example.*
+
+For the chasing automation (lesson 7.3), the bookkeepers asked: "Who's responsible if something goes wrong?" The consultant explained that the practice is the controller; the consultant, Make and Microsoft are processors. They:
+- added a data processing schedule to the consultancy agreement;
+- confirmed Make and Microsoft 365 DPAs were in place and set Make up in its EU region;
+- kept client financial data out of AI steps entirely (the AI only saw the client's first name and the list of missing items);
+- recorded everything in a supplier register stored in the practice's compliance folder.
+
+The partners said this was the first IT supplier who had raised the question before they did.
+
+## Tools
+
+<Callout type="changes" title="Changes fast: checked 3 December 2026">
+Providers update their DPAs, sub-processor lists, data residency options and training policies regularly. Check each provider's trust centre at the start of every project and record the date.
+</Callout>
+
+| Resource | What it's for | Cost 🔄 |
+|---|---|---|
+| **Provider trust/legal centres** (OpenAI, Anthropic, Google, Microsoft, Make, Zapier) | DPAs, sub-processor lists, data location | Free |
+| **ICO guidance on contracts and international transfers** | What a DPA must contain; IDTA and Addendum | Free |
+| **UK Data Privacy Framework list** | Check whether a US provider is certified | Free |
+| **A simple supplier register (spreadsheet)** | Record DPAs and locations per client | Free |
+
+## Hands-on exercise
+
+<Exercise minutes={12} title="Build a supplier register">
+
+For the enquiry auto-responder (lesson 8.1), list every provider involved (form, automation platform, AI provider, email, SMS). For each, find its DPA and data location on its website and fill in the supplier register columns.
+
+**Expected result:** a five-row register with the role, plan, DPA status, data location, training policy and date checked for each provider, and a note of any provider where you couldn't confirm a DPA (which you'd resolve before building).
+
+</Exercise>
+
+## Common mistakes
+
+1. **Using personal or consumer AI accounts with client data.**
+2. **No contract between you and the client** covering data processing.
+3. **Assuming all data stays in the UK.** Check and record where it goes.
+4. **Using client data for your own case studies** without permission and anonymisation.
+
+## Key takeaways
+
+- The **client is the controller**; you and the tool providers are usually **processors**.
+- Every processor needs a **written DPA**: check providers' terms, and include a processing clause in your own contract.
+- **Check and record data location** and transfer safeguards for each tool.
+- Keep a **supplier register** for every client build.

@@ -1,0 +1,163 @@
+{
+ "id": "l09-03",
+ "title": "Lesson 9.3 quiz",
+ "kind": "lesson",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "Where should API keys be stored?",
+   "options": [
+    {
+     "id": "a",
+     "text": "In the automation platform's connection settings or a password manager",
+     "correct": true,
+     "explanation": "Correct: in the automation platform's connection settings or a password manager."
+    },
+    {
+     "id": "b",
+     "text": "In an email to the client",
+     "correct": false,
+     "explanation": "Emails can be forwarded and leaked."
+    },
+    {
+     "id": "c",
+     "text": "In the handover document",
+     "correct": false,
+     "explanation": "Documents get shared."
+    },
+    {
+     "id": "d",
+     "text": "In a WhatsApp group",
+     "correct": false,
+     "explanation": "Insecure: chats are copied to many devices."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "What's 'least privilege'?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Giving each person and connection only the access it needs",
+     "correct": true,
+     "explanation": "Correct: giving each person and connection only the access it needs."
+    },
+    {
+     "id": "b",
+     "text": "Giving everyone admin access",
+     "correct": false,
+     "explanation": "The opposite."
+    },
+    {
+     "id": "c",
+     "text": "Charging the least",
+     "correct": false,
+     "explanation": "Not a pricing term."
+    },
+    {
+     "id": "d",
+     "text": "Using the cheapest plan",
+     "correct": false,
+     "explanation": "Not related."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "multi",
+   "prompt": "Which are good security habits for builds? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "MFA on every account",
+     "correct": true,
+     "explanation": "Yes. Email especially."
+    },
+    {
+     "id": "b",
+     "text": "One named API key per build",
+     "correct": true,
+     "explanation": "Yes. Easy to revoke."
+    },
+    {
+     "id": "c",
+     "text": "Spending caps on AI accounts",
+     "correct": true,
+     "explanation": "Yes. Limits damage."
+    },
+    {
+     "id": "d",
+     "text": "Reusing one password everywhere",
+     "correct": false,
+     "explanation": "No. A single leak exposes everything."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "scenario",
+   "scenario": "An email from a 'supplier' asks to change their bank details.",
+   "prompt": "What's the safe process?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Confirm by phone on a known number before changing anything; never automate bank-detail changes",
+     "correct": true,
+     "explanation": "Correct: confirm by phone on a known number before changing anything; never automate bank-detail changes."
+    },
+    {
+     "id": "b",
+     "text": "Reply to the email to confirm",
+     "correct": false,
+     "explanation": "The fraudster controls that email."
+    },
+    {
+     "id": "c",
+     "text": "Let the AI update it automatically",
+     "correct": false,
+     "explanation": "Never automate this."
+    },
+    {
+     "id": "d",
+     "text": "Change it straight away",
+     "correct": false,
+     "explanation": "Classic invoice fraud."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "single",
+   "prompt": "Why build on the client's own accounts?",
+   "options": [
+    {
+     "id": "a",
+     "text": "They own the build and data, costs are clear, and handover is clean",
+     "correct": true,
+     "explanation": "Correct: they own the build and data, costs are clear, and handover is clean."
+    },
+    {
+     "id": "b",
+     "text": "It's required by law",
+     "correct": false,
+     "explanation": "It's good practice, not a legal requirement."
+    },
+    {
+     "id": "c",
+     "text": "So you can't access it",
+     "correct": false,
+     "explanation": "You're invited as a user."
+    },
+    {
+     "id": "d",
+     "text": "It's cheaper for you",
+     "correct": false,
+     "explanation": "Ownership is the reason."
+    }
+   ]
+  }
+ ]
+}

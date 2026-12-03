@@ -1,0 +1,318 @@
+{
+ "id": "m13",
+ "title": "Module 13 quiz: Delivery and Support",
+ "kind": "module",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "What protects you from 'free support forever'?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A defined fix period followed by a retainer",
+     "correct": true,
+     "explanation": "Correct: a defined fix period followed by a retainer."
+    },
+    {
+     "id": "b",
+     "text": "Not answering the phone",
+     "correct": false,
+     "explanation": "Unprofessional."
+    },
+    {
+     "id": "c",
+     "text": "No handover",
+     "correct": false,
+     "explanation": "Makes it worse."
+    },
+    {
+     "id": "d",
+     "text": "Free unlimited changes",
+     "correct": false,
+     "explanation": "That's the problem."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "Which stage has the gate 'acceptance criteria passed, owner sign-off'?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Test",
+     "correct": true,
+     "explanation": "Correct: test."
+    },
+    {
+     "id": "b",
+     "text": "Kickoff",
+     "correct": false,
+     "explanation": "Kickoff's gate is inputs and accounts."
+    },
+    {
+     "id": "c",
+     "text": "Build",
+     "correct": false,
+     "explanation": "Build's gate is end-to-end with test data."
+    },
+    {
+     "id": "d",
+     "text": "Handover",
+     "correct": false,
+     "explanation": "Handover's gate is training and documents."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "multi",
+   "prompt": "Which help adoption? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Short, hands-on training with real examples",
+     "correct": true,
+     "explanation": "Yes: short, hands-on training with real examples belongs here."
+    },
+    {
+     "id": "b",
+     "text": "A champion in the team",
+     "correct": true,
+     "explanation": "Yes: a champion in the team belongs here."
+    },
+    {
+     "id": "c",
+     "text": "A one-page guide",
+     "correct": true,
+     "explanation": "Yes: a one-page guide belongs here."
+    },
+    {
+     "id": "d",
+     "text": "A three-hour lecture on AI theory",
+     "correct": false,
+     "explanation": "No. Too theoretical."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "single",
+   "prompt": "How long does a typical monthly support routine take per client?",
+   "options": [
+    {
+     "id": "a",
+     "text": "About 1–2 hours",
+     "correct": true,
+     "explanation": "Correct: about 1–2 hours."
+    },
+    {
+     "id": "b",
+     "text": "A full week",
+     "correct": false,
+     "explanation": "Too much for small builds."
+    },
+    {
+     "id": "c",
+     "text": "Zero",
+     "correct": false,
+     "explanation": "Monitoring needs some time."
+    },
+    {
+     "id": "d",
+     "text": "Five minutes a year",
+     "correct": false,
+     "explanation": "Too little."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "scenario",
+   "scenario": "A review-request scenario has silently failed for six days.",
+   "prompt": "What should have caught it?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Error alerts to your support inbox, plus heartbeat checks",
+     "correct": true,
+     "explanation": "Correct: error alerts to your support inbox, plus heartbeat checks."
+    },
+    {
+     "id": "b",
+     "text": "The customers",
+     "correct": false,
+     "explanation": "They wouldn't know."
+    },
+    {
+     "id": "c",
+     "text": "Nothing could",
+     "correct": false,
+     "explanation": "Monitoring catches it."
+    },
+    {
+     "id": "d",
+     "text": "The annual review",
+     "correct": false,
+     "explanation": "Too late: problems need same-day detection."
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "type": "single",
+   "prompt": "What's the 'one idea' in the monthly report for?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Suggesting improvements that grow the retainer and create new work",
+     "correct": true,
+     "explanation": "Correct: suggesting improvements that grow the retainer and create new work."
+    },
+    {
+     "id": "b",
+     "text": "Filling space",
+     "correct": false,
+     "explanation": "It has a purpose."
+    },
+    {
+     "id": "c",
+     "text": "Selling unrelated products",
+     "correct": false,
+     "explanation": "Keep it relevant."
+    },
+    {
+     "id": "d",
+     "text": "Nothing",
+     "correct": false,
+     "explanation": "It's how retainers grow."
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "type": "single",
+   "prompt": "What must be removed from templates?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Client names, data and keys",
+     "correct": true,
+     "explanation": "Correct: client names, data and keys."
+    },
+    {
+     "id": "b",
+     "text": "Prompt instructions",
+     "correct": false,
+     "explanation": "Keep those."
+    },
+    {
+     "id": "c",
+     "text": "Test plans",
+     "correct": false,
+     "explanation": "Keep those."
+    },
+    {
+     "id": "d",
+     "text": "Handover note structure",
+     "correct": false,
+     "explanation": "Keep that."
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "type": "single",
+   "prompt": "Who keeps the client relationship when you use subcontractors?",
+   "options": [
+    {
+     "id": "a",
+     "text": "You",
+     "correct": true,
+     "explanation": "Correct: you."
+    },
+    {
+     "id": "b",
+     "text": "The subcontractor",
+     "correct": false,
+     "explanation": "You keep discovery and quality control."
+    },
+    {
+     "id": "c",
+     "text": "Nobody",
+     "correct": false,
+     "explanation": "Someone must."
+    },
+    {
+     "id": "d",
+     "text": "The tool provider",
+     "correct": false,
+     "explanation": "Not their role."
+    }
+   ]
+  },
+  {
+   "id": "q9",
+   "type": "single",
+   "prompt": "What's the best evidence for renewing a retainer?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The client's own figures against the baseline",
+     "correct": true,
+     "explanation": "Correct: the client's own figures against the baseline."
+    },
+    {
+     "id": "b",
+     "text": "A long technical log",
+     "correct": false,
+     "explanation": "Too detailed for owners."
+    },
+    {
+     "id": "c",
+     "text": "Your hours worked",
+     "correct": false,
+     "explanation": "Outcomes matter more."
+    },
+    {
+     "id": "d",
+     "text": "Nothing",
+     "correct": false,
+     "explanation": "Show value monthly."
+    }
+   ]
+  },
+  {
+   "id": "q10",
+   "type": "single",
+   "prompt": "What should a weekly project update say?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Done, next, and waiting on",
+     "correct": true,
+     "explanation": "Correct: done, next, and waiting on."
+    },
+    {
+     "id": "b",
+     "text": "Nothing until handover",
+     "correct": false,
+     "explanation": "Clients need visibility."
+    },
+    {
+     "id": "c",
+     "text": "A full technical report",
+     "correct": false,
+     "explanation": "Too much detail for a weekly update."
+    },
+    {
+     "id": "d",
+     "text": "Only problems",
+     "correct": false,
+     "explanation": "Progress matters too."
+    }
+   ]
+  }
+ ]
+}

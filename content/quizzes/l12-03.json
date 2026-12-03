@@ -1,0 +1,163 @@
+{
+ "id": "l12-03",
+ "title": "Lesson 12.3 quiz",
+ "kind": "lesson",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "What does LACE stand for?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Listen, Acknowledge, Clarify, Evidence",
+     "correct": true,
+     "explanation": "Correct: listen, Acknowledge, Clarify, Evidence."
+    },
+    {
+     "id": "b",
+     "text": "Lead, Argue, Close, Exit",
+     "correct": false,
+     "explanation": "Not the method."
+    },
+    {
+     "id": "c",
+     "text": "Learn, Ask, Charge, End",
+     "correct": false,
+     "explanation": "Not the method."
+    },
+    {
+     "id": "d",
+     "text": "List, Attach, Copy, Email",
+     "correct": false,
+     "explanation": "Not the method."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "'It's too expensive' often really means…",
+   "options": [
+    {
+     "id": "a",
+     "text": "The value isn't clear yet",
+     "correct": true,
+     "explanation": "Correct. Clarify and use their numbers."
+    },
+    {
+     "id": "b",
+     "text": "They have no money at all",
+     "correct": false,
+     "explanation": "Sometimes, but not usually."
+    },
+    {
+     "id": "c",
+     "text": "They dislike you",
+     "correct": false,
+     "explanation": "Not usually."
+    },
+    {
+     "id": "d",
+     "text": "They want a free build",
+     "correct": false,
+     "explanation": "Not usually."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "scenario",
+   "scenario": "An owner says 'We tried ChatGPT and it was rubbish.'",
+   "prompt": "Best response?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Acknowledge it, ask what they gave it to work with, then demo with their own job and your set-up",
+     "correct": true,
+     "explanation": "Correct: acknowledge it, ask what they gave it to work with, then demo with their own job and your set-up."
+    },
+    {
+     "id": "b",
+     "text": "Tell them they used it wrong",
+     "correct": false,
+     "explanation": "Argumentative."
+    },
+    {
+     "id": "c",
+     "text": "Agree and give up",
+     "correct": false,
+     "explanation": "Misses the opportunity."
+    },
+    {
+     "id": "d",
+     "text": "Say ChatGPT is bad and yours is perfect",
+     "correct": false,
+     "explanation": "Overselling."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "single",
+   "prompt": "When asked for a discount, what's best?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Offer a smaller scope rather than a lower rate",
+     "correct": true,
+     "explanation": "Correct: offer a smaller scope rather than a lower rate."
+    },
+    {
+     "id": "b",
+     "text": "Discount immediately",
+     "correct": false,
+     "explanation": "Devalues your work."
+    },
+    {
+     "id": "c",
+     "text": "Refuse to discuss it",
+     "correct": false,
+     "explanation": "Ends the conversation."
+    },
+    {
+     "id": "d",
+     "text": "Double the price",
+     "correct": false,
+     "explanation": "Unhelpful."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "multi",
+   "prompt": "When should you walk away? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "They want approval steps removed from customer messages",
+     "correct": true,
+     "explanation": "Yes: they want approval steps removed from customer messages belongs here."
+    },
+    {
+     "id": "b",
+     "text": "They want something you'd decline",
+     "correct": true,
+     "explanation": "Yes: they want something you'd decline belongs here."
+    },
+    {
+     "id": "c",
+     "text": "Every conversation is a fight about price",
+     "correct": true,
+     "explanation": "Yes: every conversation is a fight about price belongs here."
+    },
+    {
+     "id": "d",
+     "text": "They ask sensible questions about risk",
+     "correct": false,
+     "explanation": "No. That's engagement."
+    }
+   ]
+  }
+ ]
+}
