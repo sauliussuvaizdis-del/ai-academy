@@ -1,0 +1,3 @@
+import{s as r,j as t}from"./index-C5YhD3k8.js";const c={title:"Glossary",appendix:9,lessons:["1.5"]};function o(e){const n={a:"a",h1:"h1",p:"p",...r(),...e.components},{GlossaryList:s}=n;return s||i("GlossaryList"),t.jsxs(t.Fragment,{children:[t.jsx(n.h1,{children:"Glossary"}),`
+`,t.jsxs(n.p,{children:["Plain-English definitions of the terms used in the course, with an example for each. Practise them with the ",t.jsx(n.a,{href:"/glossary",children:"flashcards"}),"."]}),`
+`,t.jsx(s,{})]})}function h(e={}){const{wrapper:n}={...r(),...e.components};return n?t.jsx(n,{...e,children:t.jsx(o,{...e})}):o(e)}function i(e,n){throw new Error("Expected component `"+e+"` to be defined: you likely forgot to import, pass, or provide it.")}export{h as default,c as frontmatter};

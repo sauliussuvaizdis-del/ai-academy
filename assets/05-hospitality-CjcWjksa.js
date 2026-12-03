@@ -1,0 +1,47 @@
+import{s as l,j as e}from"./index-C5YhD3k8.js";const d={title:"Restaurants, cafés and hospitality",module:7,lesson:"7.5",minutes:6,objectives:["Describe the front-of-house and back-of-house workflows of a small hospitality business","Identify the top five AI opportunities, including allergen safety limits","Put together a simple hospitality package"],lastChecked:"2026-12-03",quiz:"l07-05"};function i(s){const n={code:"code",em:"em",h2:"h2",h3:"h3",li:"li",ol:"ol",p:"p",pre:"pre",strong:"strong",table:"table",tbody:"tbody",td:"td",th:"th",thead:"thead",tr:"tr",ul:"ul",...l(),...s.components},{Callout:r,Exercise:t}=n;return r||o("Callout"),t||o("Exercise"),e.jsxs(e.Fragment,{children:[e.jsx(n.h2,{children:"Why this matters"}),`
+`,e.jsx(n.p,{children:"Independent restaurants, cafés, pubs and caterers run on thin margins, long hours and constant interruptions. Owners rarely have time for admin, and phone calls during service are a real cost. Small, reliable automations that protect bookings and reduce admin are easy to sell, as long as you respect the one area where AI must never be trusted on its own: allergens."}),`
+`,e.jsx(n.h2,{children:"Core explanation"}),`
+`,e.jsx(n.h3,{children:"Two halves of the business"}),`
+`,e.jsxs(n.ul,{children:[`
+`,e.jsxs(n.li,{children:[e.jsx(n.strong,{children:"Front of house:"})," bookings, enquiries (functions, large groups, opening hours, dietary questions), reviews, social media."]}),`
+`,e.jsxs(n.li,{children:[e.jsx(n.strong,{children:"Back of house:"})," rotas, stock and ordering, supplier invoices, food safety records, menus and costings."]}),`
+`]}),`
+`,e.jsx(n.pre,{children:e.jsx(n.code,{className:"language-mermaid",children:`flowchart TB
+  A["Enquiries and bookings<br/>phone, web, Instagram,<br/>Google"] --> B["Service"]
+  B --> C["Reviews and<br/>social posts"]
+  C -.-> D["Back of house:<br/>supplier invoices,<br/>stock, rotas"]
+  D --> E["Weekly figures:<br/>sales, wage %, food cost %"]
+`})}),`
+`,e.jsx(n.h3,{children:"The top five opportunities"}),`
+`,e.jsxs(n.table,{children:[e.jsx(n.thead,{children:e.jsxs(n.tr,{children:[e.jsx(n.th,{children:"#"}),e.jsx(n.th,{children:"Opportunity"}),e.jsx(n.th,{children:"Difficulty (1–5)"})]})}),e.jsxs(n.tbody,{children:[e.jsxs(n.tr,{children:[e.jsx(n.td,{children:"1"}),e.jsxs(n.td,{children:[e.jsx(n.strong,{children:"Booking system and phone"}),": online booking everywhere, an answering message or AI receptionist for opening hours and booking links"]}),e.jsx(n.td,{children:"1–3"})]}),e.jsxs(n.tr,{children:[e.jsx(n.td,{children:"2"}),e.jsxs(n.td,{children:[e.jsx(n.strong,{children:"Function and group enquiries"}),": AI-drafted replies with packages and prices, for approval"]}),e.jsx(n.td,{children:"2"})]}),e.jsxs(n.tr,{children:[e.jsx(n.td,{children:"3"}),e.jsxs(n.td,{children:[e.jsx(n.strong,{children:"Review replies"})," drafted for the owner's approval"]}),e.jsx(n.td,{children:"1"})]}),e.jsxs(n.tr,{children:[e.jsx(n.td,{children:"4"}),e.jsxs(n.td,{children:[e.jsx(n.strong,{children:"Supplier invoice extraction"})," into a spreadsheet for food-cost tracking"]}),e.jsx(n.td,{children:"2–3"})]}),e.jsxs(n.tr,{children:[e.jsx(n.td,{children:"5"}),e.jsxs(n.td,{children:[e.jsx(n.strong,{children:"Weekly figures summary"}),": sales, wage percentage and food cost from the till and rota"]}),e.jsx(n.td,{children:"3"})]})]})]}),`
+`,e.jsx(n.h3,{children:"Allergens: a hard line"}),`
+`,e.jsxs(n.p,{children:[`Under UK food law, businesses must give accurate allergen information for the 14 regulated allergens, and pre-packed-for-direct-sale food needs full ingredient labelling (often called "Natasha's Law"). `,e.jsx(n.strong,{children:"Never let an AI chatbot or auto-reply answer allergen questions from its own knowledge."}),` The safe pattern is: the AI says "Please speak to our team about allergies", or links to the business's own checked allergen matrix, and staff confirm in person.`]}),`
+`,e.jsx(r,{type:"warning",children:e.jsx(n.p,{children:"A wrong allergen answer can kill someone. Build every hospitality bot so that any mention of allergies, intolerances or dietary needs is handed to a person or pointed to the official allergen information. Test this specifically."})}),`
+`,e.jsx(n.h3,{children:"Common objections"}),`
+`,e.jsxs(n.ul,{children:[`
+`,e.jsxs(n.li,{children:[e.jsx(n.strong,{children:`"We're too busy to change anything."`}),' "Everything happens outside service. The first fix takes one afternoon."']}),`
+`,e.jsxs(n.li,{children:[e.jsx(n.strong,{children:'"Our customers like ringing us."'}),` "Keep that, but stop the phone interrupting service: callers get the booking link by text if you don't answer."`]}),`
+`]}),`
+`,e.jsx(n.h2,{children:"Worked example: The Copper Kettle Café"}),`
+`,e.jsx(n.p,{children:e.jsx(n.em,{children:"Fictional business; all figures are an illustrative example."})}),`
+`,e.jsxs(n.p,{children:[e.jsx(n.strong,{children:"The Copper Kettle"})," in York is a 40-cover café with a small private room for functions. The owner, Priya Shah, answered around 25 function enquiries a month by email at night, each taking 20 minutes. Many asked the same questions."]}),`
+`,e.jsx(n.p,{children:`The consultant created a Claude Project with the café's function packages, prices, minimum numbers, deposit terms and room details. Priya pastes each enquiry in and gets a draft reply in her style, which she checks and sends. Allergen questions are always answered with "We'll go through your group's dietary needs with you directly", followed by a phone call.`}),`
+`,e.jsxs(n.p,{children:[e.jsx(n.strong,{children:"Outcome (illustrative):"})," reply time per enquiry fell from 20 to about 5 minutes, saving around 6 hours a month. Faster replies helped convert more Christmas bookings."]}),`
+`,e.jsx(n.h2,{children:"Tools"}),`
+`,e.jsx(r,{type:"changes",title:"Changes fast: checked 3 December 2026",children:e.jsx(n.p,{children:"Booking platforms use a mix of monthly fees and per-cover charges for bookings that come through their networks. Check each vendor's current UK plans."})}),`
+`,e.jsxs(n.table,{children:[e.jsx(n.thead,{children:e.jsxs(n.tr,{children:[e.jsx(n.th,{children:"Tool"}),e.jsx(n.th,{children:"What it does"}),e.jsx(n.th,{children:"Approximate UK cost 🔄"})]})}),e.jsxs(n.tbody,{children:[e.jsxs(n.tr,{children:[e.jsx(n.td,{children:e.jsx(n.strong,{children:"ResDiary, OpenTable, SevenRooms, Collins"})}),e.jsx(n.td,{children:"Table booking, reminders, deposits"}),e.jsx(n.td,{children:"From roughly £40–£200+/month; some add per-cover fees for network bookings"})]}),e.jsxs(n.tr,{children:[e.jsx(n.td,{children:e.jsx(n.strong,{children:"Square, Lightspeed, Toast, Epos Now"})}),e.jsx(n.td,{children:"Till (EPOS), sales reports"}),e.jsx(n.td,{children:"Monthly fees plus card processing"})]}),e.jsxs(n.tr,{children:[e.jsx(n.td,{children:e.jsx(n.strong,{children:"Claude Projects or custom GPTs"})}),e.jsx(n.td,{children:"Function enquiry and review reply drafting"}),e.jsx(n.td,{children:"About £18–£25 per user per month"})]}),e.jsxs(n.tr,{children:[e.jsx(n.td,{children:e.jsx(n.strong,{children:"Dext or Hubdoc"})}),e.jsx(n.td,{children:"Supplier invoice capture"}),e.jsx(n.td,{children:"About £20–£50/month, or included with some accounting plans"})]})]})]}),`
+`,e.jsx(n.h2,{children:"Hands-on exercise"}),`
+`,e.jsxs(t,{minutes:8,title:"Write a safe hospitality auto-reply",children:[e.jsx(n.p,{children:"Draft the instructions for an AI assistant that replies to a café's Instagram and website enquiries. Include opening hours, booking link, function information and the allergen rule."}),e.jsxs(n.p,{children:[e.jsx(n.strong,{children:"Expected result:"})," a short system prompt that covers the common questions, tells the AI never to answer allergen or dietary-safety questions itself, gives the exact hand-off wording, and tells it to pass anything it's unsure about to a person."]})]}),`
+`,e.jsx(n.h2,{children:"Common mistakes"}),`
+`,e.jsxs(n.ol,{children:[`
+`,e.jsxs(n.li,{children:[e.jsx(n.strong,{children:"Letting AI answer allergen questions."})," Always hand off to a person or the official allergen information."]}),`
+`,e.jsxs(n.li,{children:[e.jsx(n.strong,{children:"Adding complexity during service."})," Builds must make service quieter, not busier."]}),`
+`,e.jsxs(n.li,{children:[e.jsx(n.strong,{children:"Ignoring the till and booking system data."})," Weekly figures usually come from tools they already have."]}),`
+`]}),`
+`,e.jsx(n.h2,{children:"Key takeaways"}),`
+`,e.jsxs(n.ul,{children:[`
+`,e.jsxs(n.li,{children:["Hospitality has ",e.jsx(n.strong,{children:"front-of-house"})," (bookings, enquiries, reviews) and ",e.jsx(n.strong,{children:"back-of-house"})," (invoices, stock, figures) opportunities."]}),`
+`,e.jsxs(n.li,{children:["Top wins: ",e.jsx(n.strong,{children:"booking and phone handling, function enquiries, review replies, invoice extraction and weekly figures"}),"."]}),`
+`,e.jsxs(n.li,{children:[e.jsx(n.strong,{children:"Allergens are a hard line"}),": AI never answers them itself."]}),`
+`,e.jsxs(n.li,{children:["Keep builds simple and ",e.jsx(n.strong,{children:"outside service time"}),"."]}),`
+`]})]})}function h(s={}){const{wrapper:n}={...l(),...s.components};return n?e.jsx(n,{...s,children:e.jsx(i,{...s})}):i(s)}function o(s,n){throw new Error("Expected component `"+s+"` to be defined: you likely forgot to import, pass, or provide it.")}export{h as default,d as frontmatter};

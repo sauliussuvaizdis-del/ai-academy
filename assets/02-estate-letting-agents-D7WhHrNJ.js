@@ -1,0 +1,64 @@
+import{s as o,j as e}from"./index-C5YhD3k8.js";const d={title:"Estate and letting agents, property managers",module:7,lesson:"7.2",minutes:8,objectives:["Describe the main workflows of a small sales, lettings or property-management business","Identify the top five AI opportunities and the compliance points that come with them","Recognise what agency software already does before proposing a build","Put together a sample package for an independent agency"],lastChecked:"2026-12-03",quiz:"l07-02"};function i(t){const n={code:"code",em:"em",h2:"h2",h3:"h3",li:"li",ol:"ol",p:"p",pre:"pre",strong:"strong",table:"table",tbody:"tbody",td:"td",th:"th",thead:"thead",tr:"tr",ul:"ul",...o(),...t.components},{Callout:s,Exercise:r}=n;return s||a("Callout"),r||a("Exercise"),e.jsxs(e.Fragment,{children:[e.jsx(n.h2,{children:"Why this matters"}),`
+`,e.jsx(n.p,{children:"Independent estate and letting agents handle huge volumes of enquiries, viewings, maintenance requests and documents, and they live or die by response speed. They are used to paying for software, so the step to paying for AI help is short. They also handle a lot of personal data, so they need a consultant who takes compliance seriously."}),`
+`,e.jsx(n.h2,{children:"Core explanation"}),`
+`,e.jsx(n.h3,{children:"The three businesses inside one agency"}),`
+`,e.jsx(n.p,{children:"Most small agencies run three linked operations:"}),`
+`,e.jsxs(n.ul,{children:[`
+`,e.jsxs(n.li,{children:[e.jsx(n.strong,{children:"Sales:"})," valuations, instructions, property descriptions, portal listings (Rightmove, Zoopla, OnTheMarket), viewings, offers, and chasing the sale through to completion."]}),`
+`,e.jsxs(n.li,{children:[e.jsx(n.strong,{children:"Lettings:"})," applicant enquiries, viewings, referencing, tenancy agreements, deposit protection, right-to-rent checks, check-ins and renewals."]}),`
+`,e.jsxs(n.li,{children:[e.jsx(n.strong,{children:"Property management:"})," maintenance requests from tenants, contractor jobs, landlord updates, inspections, safety certificates (gas, electrical, EPC) and rent arrears."]}),`
+`]}),`
+`,e.jsx(n.pre,{children:e.jsx(n.code,{className:"language-mermaid",children:`flowchart TB
+  A["Portal and web enquiries<br/>(high volume, evenings)"] --> B["Qualify and book viewings"]
+  B --> C["Offer or application"]
+  C --> D["Sales progression<br/>or tenancy set-up"]
+  D --> E["Ongoing management<br/>maintenance, renewals,<br/>certificates, arrears"]
+  E --> F["Landlord and vendor<br/>updates and reports"]
+`})}),`
+`,e.jsx(n.h3,{children:"The top five opportunities"}),`
+`,e.jsxs(n.table,{children:[e.jsx(n.thead,{children:e.jsxs(n.tr,{children:[e.jsx(n.th,{children:"#"}),e.jsx(n.th,{children:"Opportunity"}),e.jsx(n.th,{children:"Difficulty (1–5)"}),e.jsx(n.th,{children:"Notes"})]})}),e.jsxs(n.tbody,{children:[e.jsxs(n.tr,{children:[e.jsx(n.td,{children:"1"}),e.jsxs(n.td,{children:[e.jsx(n.strong,{children:"Instant, personalised replies to portal enquiries"}),", with viewing-booking links"]}),e.jsx(n.td,{children:"2"}),e.jsx(n.td,{children:"Most enquiries arrive in the evening and at weekends"})]}),e.jsxs(n.tr,{children:[e.jsx(n.td,{children:"2"}),e.jsxs(n.td,{children:[e.jsx(n.strong,{children:"Maintenance request triage"}),": classify urgency, gather photos, draft contractor instructions"]}),e.jsx(n.td,{children:"2–3"}),e.jsx(n.td,{children:"Emergencies (gas smell, flooding) must always go straight to a person"})]}),e.jsxs(n.tr,{children:[e.jsx(n.td,{children:"3"}),e.jsxs(n.td,{children:[e.jsx(n.strong,{children:"Property descriptions and listing copy"})," from notes and photos"]}),e.jsx(n.td,{children:"1"}),e.jsx(n.td,{children:"Accuracy checks are essential (see below)"})]}),e.jsxs(n.tr,{children:[e.jsx(n.td,{children:"4"}),e.jsxs(n.td,{children:[e.jsx(n.strong,{children:"Sales progression updates"})," summarised from emails and chased automatically"]}),e.jsx(n.td,{children:"3"}),e.jsx(n.td,{children:'Saves negotiators hours of "any news?" calls'})]}),e.jsxs(n.tr,{children:[e.jsx(n.td,{children:"5"}),e.jsxs(n.td,{children:[e.jsx(n.strong,{children:"Certificate and renewal reminders"}),": gas safety, EICR, tenancy end dates"]}),e.jsx(n.td,{children:"1–2"}),e.jsx(n.td,{children:"Often a rule-based automation from a spreadsheet or the CRM"})]})]})]}),`
+`,e.jsx(n.h3,{children:"Check the CRM first"}),`
+`,e.jsxs(n.p,{children:["Agencies usually run on a property CRM such as ",e.jsx(n.strong,{children:"Reapit, Alto, Street, Jupix or Arthur Online"}),". Several of these now include AI features: drafting property descriptions, handling leads, answering calls out of hours or summarising activity. How mature these features are varies, and some are still being rolled out. In discovery, find out exactly which plan and features the agency has, and build around the CRM, not beside it."]}),`
+`,e.jsx(n.h3,{children:"Compliance points you must raise"}),`
+`,e.jsxs(n.ul,{children:[`
+`,e.jsxs(n.li,{children:[e.jsx(n.strong,{children:"Material information:"})," listings must include material information buyers or tenants need, and must not mislead. AI-written descriptions must be checked against the facts (tenure, council tax band, floor area, parking). Exaggeration can breach consumer protection law and Trading Standards guidance for property listings."]}),`
+`,e.jsxs(n.li,{children:[e.jsx(n.strong,{children:"Personal data:"})," tenants' references, ID and financial details are sensitive. Keep them out of general AI tools (Module 9)."]}),`
+`,e.jsxs(n.li,{children:[e.jsx(n.strong,{children:"Fair treatment:"})," automated applicant screening must not discriminate. Decisions about people stay with people."]}),`
+`]}),`
+`,e.jsx(s,{type:"warning",children:e.jsx(n.p,{children:`Never let AI invent features of a property. "Recently renovated", "south-facing garden" or "no onward chain" must come from the agent's notes, not from what the AI thinks sounds good.`})}),`
+`,e.jsx(n.h3,{children:"Common objections"}),`
+`,e.jsxs(n.ul,{children:[`
+`,e.jsxs(n.li,{children:[e.jsx(n.strong,{children:'"Our CRM already does AI."'}),` "Great: let's make sure you're getting the most from it, then connect the gaps it doesn't cover, like your inbox or WhatsApp."`]}),`
+`,e.jsxs(n.li,{children:[e.jsx(n.strong,{children:`"We can't risk compliance."`}),' "Agreed. Everything I build has a human check before anything goes out, and we keep tenant data out of general AI tools."']}),`
+`]}),`
+`,e.jsx(n.h3,{children:'Sample package: "Always-On Agency"'}),`
+`,e.jsx(n.p,{children:e.jsx(n.em,{children:"Illustrative pricing."})}),`
+`,e.jsxs(n.table,{children:[e.jsx(n.thead,{children:e.jsxs(n.tr,{children:[e.jsx(n.th,{children:"Item"}),e.jsx(n.th,{children:"Price"})]})}),e.jsxs(n.tbody,{children:[e.jsxs(n.tr,{children:[e.jsx(n.td,{children:"Discovery and CRM review"}),e.jsx(n.td,{children:"£495"})]}),e.jsxs(n.tr,{children:[e.jsx(n.td,{children:"Portal enquiry auto-reply with viewing booking"}),e.jsx(n.td,{children:"£850"})]}),e.jsxs(n.tr,{children:[e.jsx(n.td,{children:"Maintenance triage form and contractor instruction drafts"}),e.jsx(n.td,{children:"£950"})]}),e.jsxs(n.tr,{children:[e.jsx(n.td,{children:"Listing description assistant (Claude Project or custom GPT with house style)"}),e.jsx(n.td,{children:"£350"})]}),e.jsxs(n.tr,{children:[e.jsx(n.td,{children:"Support retainer"}),e.jsx(n.td,{children:"£175/month"})]})]})]}),`
+`,e.jsx(n.h2,{children:"Worked example: Fenwick Lettings"}),`
+`,e.jsx(n.p,{children:e.jsx(n.em,{children:"Fictional business; all figures are an illustrative example."})}),`
+`,e.jsxs(n.p,{children:[e.jsx(n.strong,{children:"Fenwick Lettings"})," in Reading manages 280 properties with four staff. Tenants report maintenance by phone, email and WhatsApp, and around 120 requests arrive each month. Staff spend about 15 minutes on each one: working out what's wrong, asking for photos, finding a contractor and updating the landlord."]}),`
+`,e.jsx(n.p,{children:"The consultant built a maintenance form (with photo upload) that tenants receive by text. An AI step classifies urgency and trade, drafts the contractor instruction and the landlord update, and puts both in a review queue. Anything mentioning gas, water pouring, no heating in winter or electrics triggers an immediate call to the duty manager instead."}),`
+`,e.jsxs(n.p,{children:[e.jsx(n.strong,{children:"Outcome (illustrative):"})," handling time fell from about 15 to 6 minutes per request, saving around 18 hours a month. Tenant complaints about slow responses fell noticeably over the first quarter."]}),`
+`,e.jsx(n.h2,{children:"Tools"}),`
+`,e.jsx(s,{type:"changes",title:"Changes fast: checked 3 December 2026",children:e.jsx(n.p,{children:"Property CRM pricing is usually quote-based and depends on branch numbers and modules. AI features in these CRMs are changing quickly; confirm what's live on the agency's plan."})}),`
+`,e.jsxs(n.table,{children:[e.jsx(n.thead,{children:e.jsxs(n.tr,{children:[e.jsx(n.th,{children:"Tool"}),e.jsx(n.th,{children:"What it does"}),e.jsx(n.th,{children:"Approximate UK cost 🔄"})]})}),e.jsxs(n.tbody,{children:[e.jsxs(n.tr,{children:[e.jsx(n.td,{children:e.jsx(n.strong,{children:"Reapit, Alto, Street, Jupix, Arthur Online"})}),e.jsx(n.td,{children:"Property CRMs, some with built-in AI"}),e.jsx(n.td,{children:"Quote-based; typically hundreds of pounds a month per branch"})]}),e.jsxs(n.tr,{children:[e.jsx(n.td,{children:e.jsx(n.strong,{children:"Typeform, Jotform or Microsoft Forms"})}),e.jsx(n.td,{children:"Maintenance and enquiry forms with photo upload"}),e.jsx(n.td,{children:"Free tiers; paid from about £20–£40/month"})]}),e.jsxs(n.tr,{children:[e.jsx(n.td,{children:e.jsx(n.strong,{children:"Make or Zapier"})}),e.jsx(n.td,{children:"Connecting forms, email, CRM and AI"}),e.jsx(n.td,{children:"Free tiers; paid from about £10–£30/month"})]}),e.jsxs(n.tr,{children:[e.jsx(n.td,{children:e.jsx(n.strong,{children:"ChatGPT, Claude or Gemini (business plan)"})}),e.jsx(n.td,{children:"Descriptions, drafting, summarising"}),e.jsx(n.td,{children:"About £20–£25 per user per month"})]})]})]}),`
+`,e.jsx(n.h2,{children:"Hands-on exercise"}),`
+`,e.jsxs(r,{minutes:10,title:"Design a maintenance triage rule set",children:[e.jsxs(n.ol,{children:[`
+`,e.jsx(n.li,{children:"List ten typical maintenance requests a letting agent receives (e.g. dripping tap, boiler not working, smell of gas, broken window lock)."}),`
+`,e.jsxs(n.li,{children:["Sort them into ",e.jsx(n.strong,{children:"Emergency (phone a person now)"}),", ",e.jsx(n.strong,{children:"Urgent (within 24 hours)"})," and ",e.jsx(n.strong,{children:"Routine (within 7 days)"}),"."]}),`
+`,e.jsx(n.li,{children:"Write the instruction you would give an AI classification step, including the rule that anything uncertain goes to a person."}),`
+`]}),e.jsxs(n.p,{children:[e.jsx(n.strong,{children:"Expected result:"}),' a three-level list with at least two emergencies (such as gas smell and flooding), and a short classification prompt that names the categories, the trades, and a clear "if unsure, mark as Urgent and alert a person" rule.']})]}),`
+`,e.jsx(n.h2,{children:"Common mistakes"}),`
+`,e.jsxs(n.ol,{children:[`
+`,e.jsxs(n.li,{children:[e.jsx(n.strong,{children:"Building beside the CRM instead of with it."})," Duplicate records cause errors and staff ignore them."]}),`
+`,e.jsxs(n.li,{children:[e.jsx(n.strong,{children:"Letting AI write listings unchecked."})," Misleading descriptions create legal risk."]}),`
+`,e.jsxs(n.li,{children:[e.jsx(n.strong,{children:"Automating emergencies."})," Gas, water and electrical emergencies always go straight to a person."]}),`
+`,e.jsxs(n.li,{children:[e.jsx(n.strong,{children:"Putting tenant ID or financial data into general AI tools."})," Keep sensitive data in the systems built for it."]}),`
+`]}),`
+`,e.jsx(n.h2,{children:"Key takeaways"}),`
+`,e.jsxs(n.ul,{children:[`
+`,e.jsxs(n.li,{children:["Agencies run ",e.jsx(n.strong,{children:"sales, lettings and management"})," in one business, and all three are high-volume and time-sensitive."]}),`
+`,e.jsxs(n.li,{children:["Top opportunities: ",e.jsx(n.strong,{children:"instant enquiry replies, maintenance triage, listing copy, sales progression updates and certificate reminders"}),"."]}),`
+`,e.jsxs(n.li,{children:[e.jsx(n.strong,{children:"Check the property CRM's AI features first"})," and build around it."]}),`
+`,e.jsxs(n.li,{children:["Listings must be ",e.jsx(n.strong,{children:"accurate and not misleading"}),"; emergencies and decisions about people stay with people."]}),`
+`]})]})}function c(t={}){const{wrapper:n}={...o(),...t.components};return n?e.jsx(n,{...t,children:e.jsx(i,{...t})}):i(t)}function a(t,n){throw new Error("Expected component `"+t+"` to be defined: you likely forgot to import, pass, or provide it.")}export{c as default,d as frontmatter};
