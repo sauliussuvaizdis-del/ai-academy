@@ -1,0 +1,163 @@
+{
+ "id": "l04-01",
+ "title": "Lesson 4.1 quiz",
+ "kind": "lesson",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "What is a trigger?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The event that starts an automation, such as a form being submitted",
+     "correct": true,
+     "explanation": "Correct. Everything else follows from it."
+    },
+    {
+     "id": "b",
+     "text": "The last step of an automation",
+     "correct": false,
+     "explanation": "The trigger is the first step."
+    },
+    {
+     "id": "c",
+     "text": "An error message",
+     "correct": false,
+     "explanation": "A trigger is an event, not an error."
+    },
+    {
+     "id": "d",
+     "text": "A type of AI model",
+     "correct": false,
+     "explanation": "Triggers aren't AI."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "Most automation failures are caused by...",
+   "options": [
+    {
+     "id": "a",
+     "text": "Bugs in Zapier or Make",
+     "correct": false,
+     "explanation": "Platforms are generally reliable. Data is the usual culprit."
+    },
+    {
+     "id": "b",
+     "text": "Data problems: missing, badly formatted or wrongly mapped information",
+     "correct": true,
+     "explanation": "Correct. Fix data at the source with structured form fields."
+    },
+    {
+     "id": "c",
+     "text": "Slow internet",
+     "correct": false,
+     "explanation": "These run in the cloud, so the client's broadband rarely matters."
+    },
+    {
+     "id": "d",
+     "text": "Too many automations",
+     "correct": false,
+     "explanation": "The number of automations isn't the usual cause."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "single",
+   "prompt": "Which plain-English description of an API is best?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A service hatch one piece of software offers so others can request information or actions without a person clicking",
+     "correct": true,
+     "explanation": "Correct. Connectors wrap these hatches so you don't need code."
+    },
+    {
+     "id": "b",
+     "text": "A type of virus",
+     "correct": false,
+     "explanation": "An API is a legitimate, deliberate way for software to talk, not malware."
+    },
+    {
+     "id": "c",
+     "text": "An AI chatbot",
+     "correct": false,
+     "explanation": "Chatbots may use APIs, but they're not the same thing."
+    },
+    {
+     "id": "d",
+     "text": "A spreadsheet formula",
+     "correct": false,
+     "explanation": "Formulas calculate within a sheet; an API connects separate software."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "scenario",
+   "scenario": "A client's missed-call alerts arrive 15 minutes late, and callers have already rung competitors.",
+   "prompt": "What's the likely fix?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Switch the trigger from polling to a webhook, so the phone system notifies the automation instantly",
+     "correct": true,
+     "explanation": "Correct. Webhooks are the doorbell; polling is checking the door every 15 minutes."
+    },
+    {
+     "id": "b",
+     "text": "Add more actions",
+     "correct": false,
+     "explanation": "More actions don't change when the trigger fires."
+    },
+    {
+     "id": "c",
+     "text": "Use a bigger AI model",
+     "correct": false,
+     "explanation": "The delay is in the trigger, not the AI."
+    },
+    {
+     "id": "d",
+     "text": "Nothing can be done",
+     "correct": false,
+     "explanation": "Webhooks are designed for this."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "multi",
+   "prompt": "Which questions should you answer before building an automation? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "What starts it?",
+     "correct": true,
+     "explanation": "Yes. That's the trigger."
+    },
+    {
+     "id": "b",
+     "text": "What data arrives, and in what state?",
+     "correct": true,
+     "explanation": "Yes. Data quality decides reliability."
+    },
+    {
+     "id": "c",
+     "text": "Who signs it off?",
+     "correct": true,
+     "explanation": "Yes. That's the approval step."
+    },
+    {
+     "id": "d",
+     "text": "What happens when it fails?",
+     "correct": true,
+     "explanation": "Yes. That's error handling (lesson 4.4)."
+    }
+   ]
+  }
+ ]
+}

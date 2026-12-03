@@ -1,0 +1,381 @@
+{
+ "id": "m04",
+ "title": "Module 4 quiz: Automation Foundations",
+ "kind": "module",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "What do Zapier's 'Paths' and Make's 'Routers' do?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Send items down different branches depending on a condition",
+     "correct": true,
+     "explanation": "Correct, e.g. emergency vs quote vs complaint."
+    },
+    {
+     "id": "b",
+     "text": "Delete data",
+     "correct": false,
+     "explanation": "They don't delete anything."
+    },
+    {
+     "id": "c",
+     "text": "Connect to Wi-Fi",
+     "correct": false,
+     "explanation": "These are automation terms, not networking ones."
+    },
+    {
+     "id": "d",
+     "text": "Generate AI images",
+     "correct": false,
+     "explanation": "They don't generate anything."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "What does 'mapping' mean in an automation?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Drawing a map of the business",
+     "correct": false,
+     "explanation": "That's process mapping (Module 5)."
+    },
+    {
+     "id": "b",
+     "text": "Placing data from earlier steps into the right fields of later steps",
+     "correct": true,
+     "explanation": "Correct, like labelling deliveries for the right floor."
+    },
+    {
+     "id": "c",
+     "text": "Using Google Maps",
+     "correct": false,
+     "explanation": "Mapping here means placing data into fields, nothing to do with maps."
+    },
+    {
+     "id": "d",
+     "text": "Naming the automation",
+     "correct": false,
+     "explanation": "That's documentation."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "single",
+   "prompt": "How should an API key be treated?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Like the keys to the client's office: stored securely, never emailed or shared openly",
+     "correct": true,
+     "explanation": "Correct (lesson 9.3)."
+    },
+    {
+     "id": "b",
+     "text": "Posted in the team chat for convenience",
+     "correct": false,
+     "explanation": "That's a security risk."
+    },
+    {
+     "id": "c",
+     "text": "Printed on the handover sheet",
+     "correct": false,
+     "explanation": "Handover notes describe where keys are kept, never the keys themselves."
+    },
+    {
+     "id": "d",
+     "text": "It doesn't matter",
+     "correct": false,
+     "explanation": "API keys grant access and spending."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "scenario",
+   "scenario": "You're designing an automation that reads supplier invoices and logs them. Some emails are spam.",
+   "prompt": "Where should the spam filter go?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Before the AI steps, so you don't pay to process spam",
+     "correct": true,
+     "explanation": "Correct. Filter early to control cost and risk."
+    },
+    {
+     "id": "b",
+     "text": "At the very end",
+     "correct": false,
+     "explanation": "You'd already have paid for the AI processing."
+    },
+    {
+     "id": "c",
+     "text": "Nowhere",
+     "correct": false,
+     "explanation": "Spam wastes money and pollutes the log."
+    },
+    {
+     "id": "d",
+     "text": "Inside the AI prompt only",
+     "correct": false,
+     "explanation": "A cheap rule-based filter first is better."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "multi",
+   "prompt": "Which belong in the documentation of every automation? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Purpose and trigger",
+     "correct": true,
+     "explanation": "Yes, this is one of the right answers."
+    },
+    {
+     "id": "b",
+     "text": "Accounts used and owner",
+     "correct": true,
+     "explanation": "Yes, this is one of the right answers."
+    },
+    {
+     "id": "c",
+     "text": "How to switch it off",
+     "correct": true,
+     "explanation": "Yes, which is essential in a problem."
+    },
+    {
+     "id": "d",
+     "text": "The client's passwords",
+     "correct": false,
+     "explanation": "Never store passwords in documentation."
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "type": "single",
+   "prompt": "Why use several small AI steps (classify, extract, draft) rather than one?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Each is easier to test, fix and constrain to a reliable output",
+     "correct": true,
+     "explanation": "Correct, this is the right answer."
+    },
+    {
+     "id": "b",
+     "text": "It's always cheaper",
+     "correct": false,
+     "explanation": "Not always. The benefit is reliability."
+    },
+    {
+     "id": "c",
+     "text": "Platforms require it",
+     "correct": false,
+     "explanation": "They don't."
+    },
+    {
+     "id": "d",
+     "text": "To use up credits",
+     "correct": false,
+     "explanation": "That's not a goal."
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "type": "single",
+   "prompt": "What should happen if an AI step fails on an incoming customer enquiry?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The enquiry is dropped",
+     "correct": false,
+     "explanation": "Never lose an enquiry."
+    },
+    {
+     "id": "b",
+     "text": "The original enquiry is forwarded to a person and an alert is sent",
+     "correct": true,
+     "explanation": "Correct. Fall back to a person."
+    },
+    {
+     "id": "c",
+     "text": "The automation retries forever",
+     "correct": false,
+     "explanation": "Endless retries can burn credits and still lose the enquiry."
+    },
+    {
+     "id": "d",
+     "text": "The customer receives the error message",
+     "correct": false,
+     "explanation": "That's unprofessional and confusing."
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "type": "single",
+   "prompt": "Which outputs typically need human approval before going out?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Customer-facing replies, financial, legal or safety-related content",
+     "correct": true,
+     "explanation": "Correct (the traffic-light check, lesson 1.3)."
+    },
+    {
+     "id": "b",
+     "text": "Internal log rows",
+     "correct": false,
+     "explanation": "Logs don't usually need approval."
+    },
+    {
+     "id": "c",
+     "text": "Nothing",
+     "correct": false,
+     "explanation": "Customer-facing AI output needs a check."
+    },
+    {
+     "id": "d",
+     "text": "Only images",
+     "correct": false,
+     "explanation": "Text replies need checks too."
+    }
+   ]
+  },
+  {
+   "id": "q9",
+   "type": "scenario",
+   "scenario": "An owner says approving drafts takes longer than writing replies used to.",
+   "prompt": "What should you do?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Remove approval entirely straight away",
+     "correct": false,
+     "explanation": "Fix the friction first. Any relaxation should be evidence-based and the client's decision."
+    },
+    {
+     "id": "b",
+     "text": "Make approval faster, e.g. one tap from the phone or drafts in their email, and review the log to see if low-risk messages could go automatically",
+     "correct": true,
+     "explanation": "Correct, this is the right answer."
+    },
+    {
+     "id": "c",
+     "text": "Tell them to try harder",
+     "correct": false,
+     "explanation": "If it's slow, they'll stop using it."
+    },
+    {
+     "id": "d",
+     "text": "Add more approval steps",
+     "correct": false,
+     "explanation": "That's more friction."
+    }
+   ]
+  },
+  {
+   "id": "q10",
+   "type": "multi",
+   "prompt": "Which are cost-control measures for AI automations? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Spending caps in the AI provider account",
+     "correct": true,
+     "explanation": "Yes, this is one of the right answers."
+    },
+    {
+     "id": "b",
+     "text": "Cheaper models for simple classification",
+     "correct": true,
+     "explanation": "Yes, this is one of the right answers."
+    },
+    {
+     "id": "c",
+     "text": "Filtering spam and loops before AI steps",
+     "correct": true,
+     "explanation": "Yes, this is one of the right answers."
+    },
+    {
+     "id": "d",
+     "text": "A monthly usage review",
+     "correct": true,
+     "explanation": "Yes, as part of the retainer."
+    }
+   ]
+  },
+  {
+   "id": "q11",
+   "type": "single",
+   "prompt": "In Make, how do you watch data pass between steps while testing?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Use Run once and click the bubbles on each module",
+     "correct": true,
+     "explanation": "Correct. That's one of Make's best features for learning."
+    },
+    {
+     "id": "b",
+     "text": "Read the source code",
+     "correct": false,
+     "explanation": "No-code platforms show data visually; there's no source code to read."
+    },
+    {
+     "id": "c",
+     "text": "Phone Make support",
+     "correct": false,
+     "explanation": "Not necessary."
+    },
+    {
+     "id": "d",
+     "text": "You can't",
+     "correct": false,
+     "explanation": "You can: Run once and the module bubbles show it."
+    }
+   ]
+  },
+  {
+   "id": "q12",
+   "type": "single",
+   "prompt": "Why put automations on the client's own platform account?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The client owns their systems and data, costs are transparent, and handover is clean",
+     "correct": true,
+     "explanation": "Correct (lessons 2.3 and 9.3)."
+    },
+    {
+     "id": "b",
+     "text": "It's cheaper for you",
+     "correct": false,
+     "explanation": "The reasons are ownership and transparency."
+    },
+    {
+     "id": "c",
+     "text": "Platforms forbid consultant accounts",
+     "correct": false,
+     "explanation": "They don't. It's good practice, not a rule."
+    },
+    {
+     "id": "d",
+     "text": "So you can't access it",
+     "correct": false,
+     "explanation": "You're invited as a user."
+    }
+   ]
+  }
+ ]
+}

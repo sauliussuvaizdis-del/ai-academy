@@ -1,0 +1,137 @@
+---
+title: "Adding AI steps into automations (summarise, classify, draft)"
+module: 4
+lesson: "4.3"
+minutes: 10
+objectives:
+  - Add an AI step to an automation and map its output into later steps
+  - Write AI-step prompts that produce reliable, structured output
+  - Choose between built-in AI steps and connecting your own AI provider
+  - Estimate the running cost of AI steps
+lastChecked: 2026-12-03
+quiz: l04-03
+---
+
+## Why this matters
+
+A plain automation moves information around. An automation with an **AI step** can *understand* it: read a messy email and work out what it's about, pull the details out of a delivery note, or draft a reply in the owner's tone. That's what turns a handy shortcut into something that saves hours, and it's the core of what clients will pay you for.
+
+## Core explanation
+
+### Where the AI step sits
+
+An AI step is just another action. It takes data from earlier steps, runs a prompt (the patterns from lesson 3.3), and passes its answer to later steps.
+
+```mermaid
+flowchart TB
+  T["TRIGGER<br/>New email in enquiries inbox"] --> AI1["AI STEP: classify<br/>NEW_ENQUIRY / EXISTING_JOB /<br/>SUPPLIER / SPAM / UNSURE"]
+  AI1 --> F{"FILTER<br/>NEW_ENQUIRY only"}
+  F --> AI2["AI STEP: extract<br/>name, phone, postcode, job type<br/>as JSON"]
+  AI2 --> S["ACTION<br/>Add row to Enquiries sheet"]
+  S --> AI3["AI STEP: draft reply<br/>in the firm's tone"]
+  AI3 --> H["ACTION<br/>Send draft to owner<br/>for approval (lesson 4.4)"]
+```
+
+Notice the pattern from lesson 3.3: several **small, focused AI steps** rather than one big one. Each is easier to test and fix.
+
+### Two ways to add AI
+
+**1. Built-in AI steps** offered by the platform:
+- **Zapier:** "AI by Zapier" steps and Zapier Agents. They're simple to set up, and usage is counted within Zapier's own plans.
+- **Make:** AI apps and modules, plus **Make AI Agents** (a new version launched in February 2026, in open beta), which can decide between several tools within a scenario.
+- **Power Automate:** AI Builder and Copilot actions.
+
+**2. Connect your own AI provider** with an API key: the **OpenAI**, **Anthropic (Claude)** or **Google Gemini** modules in Make, Zapier or n8n. You pay the AI provider directly, per use. This gives more control over which model is used and how the data is handled, and it's often cheaper at volume.
+
+<Callout type="tip">
+For your first client builds, the built-in options are fastest. Move to connecting the client's own AI provider account when volumes grow, when the client needs a specific provider for data reasons (Module 9), or when you want a particular model.
+</Callout>
+
+### Writing prompts for AI steps
+
+An AI step's prompt is a lesson 3.1 prompt with three extra rules, because **a machine reads the output, not a person**:
+
+1. **Demand a fixed format.** For classification: "Reply with exactly one of these words: …". For extraction: "Return only valid JSON with these keys: …". Many AI modules offer a **structured output** or "JSON" option. Use it when available.
+2. **Say what to do with missing or odd input:** "If no phone number is given, use null"; "If the email isn't about building work, classify as UNSURE".
+3. **Insert the data clearly.** Map the email body or form fields into a clearly marked section of the prompt:
+
+<PromptBox text={"You classify emails for a small building firm. Reply with exactly one word from this list: NEW_ENQUIRY, EXISTING_JOB, SUPPLIER, ADMIN, SPAM, UNSURE. No other text.\n\nEmail subject: {{subject}}\nEmail from: {{from}}\nEmail body:\n---\n{{body}}\n---"} />
+
+The `{{subject}}`, `{{from}}` and `{{body}}` markers show where you map data from the trigger step in the platform's editor.
+
+### Settings that matter
+
+- **Model choice:** smaller, cheaper, faster models handle classification and simple extraction well. Use more capable models for drafting customer replies or reading complex documents.
+- **Temperature** (where offered): a "creativity" setting. Keep it **low** (around 0–0.3) for classification and extraction, so the same input gets the same answer, and moderate for drafting.
+- **Maximum length:** cap the output so a confused model can't produce pages of text and costs.
+
+### What it costs
+
+AI steps have two costs: the **platform usage** (tasks or credits for the step) and the **AI usage** (charged by tokens, lesson 1.2: roughly the amount of text in and out).
+
+*Illustrative example:* 300 enquiries a month, each running classify + extract + draft. With a small model for classification and extraction and a mid-range model for drafting, AI provider usage is often **a few pounds a month** at this volume, because each email is short. Long documents, images and top-tier models cost more. Check current per-token prices and set a monthly **spending limit** in the AI provider's account (lesson 4.4).
+
+<Callout type="warning">
+Whatever you map into an AI step goes to the AI provider. Don't send more personal data than the task needs (data minimisation, lesson 9.1), and use providers and account settings that don't train on business data. Customer emails often contain addresses, phone numbers and sometimes health or financial details.
+</Callout>
+
+## Worked example: Shah Facilities Maintenance
+
+*Fictional business; figures are an illustrative example.*
+
+**Shah Facilities Maintenance** in Leicester services commercial clients and receives about 450 emails a month into a shared "jobs@" inbox. Operations manager Leanne spent about an hour every morning reading and sorting.
+
+**The build (in Make):**
+1. **Trigger:** new email in jobs@ (Microsoft 365).
+2. **AI classify** (small model, temperature 0): NEW_JOB / UPDATE / QUOTE_REQUEST / INVOICE / OTHER / UNSURE.
+3. **Router:** NEW_JOB → **AI extract** (site, contact, fault, priority as JSON) → new row in the jobs tracker, plus a Teams message to the scheduler. INVOICE → forward to accounts. UNSURE and OTHER → leave in the inbox for Leanne.
+4. **Log:** every email's classification is written to a "Log" sheet, so Leanne can spot-check accuracy.
+
+**Testing:** 50 past emails were run through first. 46 were classified correctly; the 4 errors were all UPDATE vs NEW_JOB, fixed by adding "If the email mentions an existing job number, it is UPDATE" to the prompt. Re-testing gave 49 out of 50.
+
+**Outcome (illustrative):** Leanne's morning sorting fell from about an hour to about 15 minutes (checking the UNSURE pile and spot-checking the log). AI usage came to roughly £3–£5 a month, plus a Make Core plan.
+
+## Tools
+
+<Callout type="changes" title="Changes fast: checked 3 December 2026">
+AI features in automation platforms are changing monthly: Make's new AI Agents launched in February 2026 and are in open beta; Zapier's AI steps and Agents are evolving. AI provider per-token prices change often, usually downwards. Check current details.
+</Callout>
+
+| Option | What it is | Approximate UK cost 🔄 |
+|---|---|---|
+| **AI by Zapier / Zapier Agents** | Built-in AI steps in Zaps | Counted in Zapier plan usage; limits vary by plan |
+| **Make AI modules and Make AI Agents** | Built-in AI in scenarios | Credits per run; agents in open beta, pricing may change |
+| **OpenAI, Anthropic (Claude) or Google Gemini modules** | Your own AI provider account, connected by API key | Pay per use (per token); small-business text volumes often cost a few pounds a month |
+| **Power Automate AI Builder / Copilot actions** | AI in Microsoft flows | Depends on Microsoft licences and credits |
+
+## Hands-on exercise
+
+<Exercise minutes={12} title="Add an AI classify step to your first automation">
+
+1. **Copy your lesson 4.2 automation** (duplicate the Zap or scenario) and call it "(v2 with AI)". On Zapier's free plan, which only allows two steps, use Make for this exercise, or test the prompt directly in an AI assistant instead.
+2. **Insert an AI step** between the trigger and the email. Use the platform's built-in AI step, or an OpenAI, Claude or Gemini module if you have an API key. Prompt:
+
+<PromptBox text={"Classify this building enquiry by urgency. Reply with exactly one word: URGENT (water, leak, roof, structural danger, no heating, security), SOON (wants work within a month), or ROUTINE. No other text.\n\nJob type: {{job_type}}\nDetails: {{details}}"} />
+
+3. **Map the output** into the email subject: "[URGENT] New enquiry: [Name]".
+4. **Test with three responses:** a burst pipe, a kitchen in the spring, and something vague.
+
+**Expected result:** three alert emails with URGENT, ROUTINE and (probably) SOON or ROUTINE in the subject, and only one word in each, with no extra sentences. If the AI adds extra text, tighten the "exactly one word, no other text" rule or use the module's structured-output option, then re-test. That's the core skill of AI steps: make the output predictable enough for the next step to use.
+
+</Exercise>
+
+## Common mistakes
+
+1. **One giant AI step doing everything.** Split it into classify, extract and draft. Smaller steps are more reliable.
+2. **Free-text output feeding a machine step.** Demand exact words or JSON, and use structured-output options.
+3. **High temperature for classification.** The same email should get the same label every time; keep it low.
+4. **Sending unnecessary personal data to the AI.** Map only the fields the step needs.
+5. **No spending limit.** Set a monthly cap with the AI provider before going live.
+
+## Key takeaways
+
+- An **AI step** is just another action: data in, prompt, answer out, mapped into the next step.
+- Use **small, focused AI steps** (classify, extract, draft), each with a **fixed output format**.
+- Choose **built-in AI** for speed, or **your own AI provider** for control and cost at volume.
+- Keep **temperature low** for classification and extraction, and choose cheaper models where they're good enough.
+- Map only the data needed, use non-training business settings, and **cap spending**.

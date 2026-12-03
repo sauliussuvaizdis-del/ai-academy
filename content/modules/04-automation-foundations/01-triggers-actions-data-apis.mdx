@@ -1,0 +1,138 @@
+---
+title: "Triggers, actions, data and APIs, explained simply"
+module: 4
+lesson: "4.1"
+minutes: 10
+objectives:
+  - Explain triggers, actions, filters and branches using everyday examples
+  - Describe how data moves between steps ("mapping") and why clean data matters
+  - Explain APIs and webhooks in plain English, without code
+  - Sketch any small-business workflow as a trigger-and-actions diagram
+lastChecked: 2026-12-03
+quiz: l04-01
+---
+
+## Why this matters
+
+Every automation you'll build, whether in Zapier, Make, n8n or Power Automate, uses the same handful of ideas. Once you understand triggers, actions, data and APIs, you can design a workflow on a napkin in a client meeting, judge whether it's feasible, and estimate the effort, before touching any software. These are also the words you'll translate for clients ("a trigger is just the thing that starts it").
+
+## Core explanation
+
+### The programme-of-works analogy
+
+An automation is a **sequence on a programme of works**. Something happens (the slab is poured), which starts a chain of activities (book the frame, order the roof trusses, tell the client), each passing information to the next, with decisions along the way (if the weather's bad, push the roofer back). The software just does the booking and telling for you.
+
+```mermaid
+flowchart TB
+  T["TRIGGER<br/>New enquiry form submitted"] --> F{"FILTER<br/>Postcode in our area?"}
+  F -->|"No"| N["ACTION<br/>Send polite<br/>'not our area' reply"]
+  F -->|"Yes"| R{"ROUTER<br/>Job type?"}
+  R -->|"Emergency"| E["ACTION<br/>Text the owner now"]
+  R -->|"Quote"| Q["ACTION<br/>Add to quotes sheet<br/>and draft a reply"]
+```
+
+### The building blocks
+
+**Trigger:** the event that starts the automation. Common triggers:
+- a form is submitted (website enquiry, Google Form, Typeform)
+- a new email arrives (optionally only those matching a rule, such as subject contains "quote")
+- a new row is added to a spreadsheet
+- a job is marked complete in the job-management system
+- a schedule: every weekday at 7am, or the first Monday of the month
+
+**Action:** something the automation does: send an email or text, create a row, create a calendar event, create a contact in the CRM, upload a file, or ask an AI to draft or extract something (lesson 4.3).
+
+**Filter:** a gate that only lets certain items continue, such as "only if the postcode starts with SE, SW or CR", or "only if the invoice is over £500".
+
+**Router or path:** a fork that sends items down different branches depending on a condition, such as emergency vs quote vs complaint. Zapier calls these **Paths**; Make calls them **Routers**.
+
+**Delay or schedule:** wait before the next step, such as "two days after job completion, send a review request".
+
+### Data and "mapping"
+
+Each step produces **data**: little labelled pieces of information. A form submission might produce *Name: Dan Price*, *Phone: 07700 900123*, *Postcode: BS6 5AB*, *Message: "Leaking roof…"*. In later steps you **map** those pieces into the right places: Name into the email greeting, Phone into the spreadsheet's Phone column, Message into the AI prompt.
+
+Mapping is like labelling deliveries on site: if the bags of plaster are labelled clearly and go to the right floor, everything flows. If labels are missing or wrong, someone spends an hour sorting it out. **Most automation failures are data problems, not software problems:** a missing phone number, a date written as "next Tues", a name field containing the whole message.
+
+<Callout type="tip">
+Clean data at the **start** of the workflow. Use form fields with set options (drop-downs for job type, a proper date picker, a required phone field) rather than one big free-text box. It makes every later step simpler and more reliable.
+</Callout>
+
+### APIs in plain English
+
+An **API** (application programming interface) is a **service hatch** that one piece of software offers to others: a standard way to ask it for information or tell it to do something, without a person clicking buttons. When Make "creates a contact in HubSpot", it's using HubSpot's API behind the scenes.
+
+Automation platforms wrap thousands of APIs into ready-made **connectors** (also called apps or integrations), so you pick "Xero → Create invoice" from a menu instead of writing code. When a connector doesn't offer the action you need, most platforms have an **HTTP** step for calling an API directly. That's more technical, and worth learning later.
+
+To use an API, the platform needs permission. You'll usually **connect an account** by signing in (called OAuth: the platform gets a limited key, never your password) or by pasting an **API key**, which is a long secret code that works like a password. Treat API keys like the keys to the client's office (lesson 9.3).
+
+### Webhooks: instant notifications
+
+There are two ways a trigger can notice something:
+- **Polling:** the platform checks every few minutes, "Anything new?" It's simple, but there's a delay, and on some plans checking happens less often.
+- **Webhook:** the other app sends a message the moment something happens, like a doorbell instead of checking the door every 15 minutes. It's instant, which matters for enquiries and missed calls.
+
+When a client's tool offers webhooks (many forms, phone systems and payment tools do), use them for anything time-sensitive.
+
+<Callout type="trades">
+When scoping an automation, ask the same questions as a site survey: **What starts it? What information arrives, and in what state? Where does it need to go? Who signs it off? What happens when it goes wrong?** If you can answer those, you can build it.
+</Callout>
+
+## Worked example: Greenway Landscapes
+
+*Fictional business; figures are an illustrative example.*
+
+**Greenway Landscapes** in Cheltenham (six staff) received about 40 enquiries a month through a website form. The owner, Rob Greenway, copied each one into a spreadsheet, then texted a reply, then later forgot to follow up on about a third of them.
+
+**The napkin design (drawn in the first meeting):**
+- **Trigger:** website form submitted (via webhook, so it's instant).
+- **Filter:** postcode within their area (GL, WR11 and WR12 postcodes). Out-of-area enquiries get a polite automated reply.
+- **Router:** job type from a drop-down: Design / Maintenance / Fencing / Other.
+- **Actions:** add a row to the "Enquiries" sheet with all fields mapped; send the customer a confirmation email; text Rob the name, job type and phone number; after 3 days with no "Contacted" tick in the sheet, remind Rob.
+
+**Data fixes first:** the form's single "Message" box was replaced with Name, Phone, Email, Postcode, a Job type drop-down, and a Message box.
+
+**Outcome (illustrative):** Rob stopped copying enquiries by hand (about 2 hours a month), and every enquiry got a reply within minutes and a reminder if not followed up. In the three months after, follow-up was missed on almost none, against roughly a third before.
+
+## Tools
+
+<Callout type="changes" title="Changes fast: checked 3 December 2026">
+Platform terms differ: Zapier uses Zaps, Paths and Filters; Make uses scenarios, Routers and Filters; Power Automate uses flows and Conditions. Free plans may check polling triggers less often than paid plans.
+</Callout>
+
+| Tool | Use for | Approximate UK cost 🔄 |
+|---|---|---|
+| **Zapier** | Triggers, actions, Filters, Paths, Delays | Free: 100 tasks/month, two-step Zaps; paid from about US$20/month |
+| **Make** | Triggers, actions, Filters, Routers, webhooks | Free: 1,000 credits/month; Core about US$9–12/month |
+| **Google Forms, Microsoft Forms, Tally, Jotform** | Clean form data with required fields and drop-downs | Free tiers available |
+| **A whiteboard, paper or a Mermaid or draw.io diagram** | Sketching the flow before you build | Free |
+
+## Hands-on exercise
+
+<Exercise minutes={10} title="Napkin-design three automations">
+
+1. **Pick three small-business jobs (2 minutes)** that repeat weekly, such as new enquiry, job completed and supplier invoice received.
+2. **Design each one (6 minutes)** using this structure: *Trigger → Filter (if any) → Router branches (if any) → Actions (in order) → Who approves → What happens if it fails.* For each action, list the **data** it needs and where that data comes from.
+3. **Check with AI (2 minutes):**
+
+<PromptBox text={"Here's a small-business automation design: [paste]. Act as an experienced automation builder. List: (1) any missing data the later steps need, (2) where the design could fail and what should happen then, (3) whether a webhook or a schedule trigger fits better, and (4) how you'd build it in Make and in Zapier in one line each."} />
+
+**Expected result:** three short designs, each with one trigger, at least two actions, and every action's data source identified, plus at least one gap the AI spotted (usually a missing field, such as no phone number, or no plan for when a step fails). You'll build one of these in lesson 4.2.
+
+</Exercise>
+
+## Common mistakes
+
+1. **Building before designing.** Sketch trigger → actions → data on paper first.
+2. **Ignoring data quality.** Free-text forms create unreliable automations; use structured fields.
+3. **Polling for urgent things.** Use webhooks for enquiries and missed calls.
+4. **No plan for failure.** Decide what happens when a step fails before you build (lesson 4.4).
+5. **Sharing passwords or API keys by email.** Connect accounts properly and store keys securely.
+
+## Key takeaways
+
+- An automation is a **trigger** followed by **actions**, with **filters**, **routers** and **delays** as needed: a programme of works for data.
+- **Mapping** passes data between steps, and most failures are data problems, so fix data at the source.
+- An **API** is a service hatch between apps; **connectors** wrap APIs so you don't need code.
+- **Webhooks** are instant; **polling** checks periodically. Use webhooks for time-sensitive work.
+- Design on paper first by asking: what starts it, what data, where it goes, who approves, what if it fails.

@@ -1,0 +1,163 @@
+{
+ "id": "l04-04",
+ "title": "Lesson 4.4 quiz",
+ "kind": "lesson",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "What is the simplest approval method for a trades owner who lives in their phone's email?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A custom approval app",
+     "correct": false,
+     "explanation": "That's extra software to learn."
+    },
+    {
+     "id": "b",
+     "text": "The automation creates a draft reply in their email, ready to check, edit and send",
+     "correct": true,
+     "explanation": "Correct. No new tools and no training needed."
+    },
+    {
+     "id": "c",
+     "text": "Printing each reply for signature",
+     "correct": false,
+     "explanation": "Far too slow."
+    },
+    {
+     "id": "d",
+     "text": "No approval at all",
+     "correct": false,
+     "explanation": "Customer-facing AI output needs approval, at least at the start."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "In Make, which error handler stores a failed run so it can be retried later?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ignore",
+     "correct": false,
+     "explanation": "Ignore drops the failed item."
+    },
+    {
+     "id": "b",
+     "text": "Break (failed runs go to Incomplete executions)",
+     "correct": true,
+     "explanation": "Correct, this is the right answer."
+    },
+    {
+     "id": "c",
+     "text": "Commit",
+     "correct": false,
+     "explanation": "Commit stops the run and keeps the changes made so far."
+    },
+    {
+     "id": "d",
+     "text": "Resume",
+     "correct": false,
+     "explanation": "Resume continues with substitute values."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "scenario",
+   "scenario": "A password change disconnected a client's automation for nine days and nobody noticed.",
+   "prompt": "What would have prevented the damage?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Failure alerts going to someone who acts (you on retainer, plus the client), and a fallback that forwards unprocessed items to a person",
+     "correct": true,
+     "explanation": "Correct. Never let an error mean an enquiry disappears."
+    },
+    {
+     "id": "b",
+     "text": "A bigger AI model",
+     "correct": false,
+     "explanation": "The problem was the connection, not the model."
+    },
+    {
+     "id": "c",
+     "text": "Turning off the automation",
+     "correct": false,
+     "explanation": "That doesn't solve monitoring."
+    },
+    {
+     "id": "d",
+     "text": "Never changing passwords",
+     "correct": false,
+     "explanation": "Passwords should change when needed. Plan for disconnections."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "multi",
+   "prompt": "What can an automation log be used for? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Spot-checking AI accuracy",
+     "correct": true,
+     "explanation": "Yes, this is one of the right answers."
+    },
+    {
+     "id": "b",
+     "text": "Proving value in a monthly retainer report",
+     "correct": true,
+     "explanation": "Yes, for example '142 enquiries handled, average reply 11 minutes'."
+    },
+    {
+     "id": "c",
+     "text": "Investigating a 'never got a reply' complaint",
+     "correct": true,
+     "explanation": "Yes, this is one of the right answers."
+    },
+    {
+     "id": "d",
+     "text": "Storing personal data forever",
+     "correct": false,
+     "explanation": "No. Set a retention period."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "single",
+   "prompt": "What's the main protection against an auto-reply loop that burns through a month's credits?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Filter out emails from your own address, 'noreply' senders and auto-replies before any reply step, and set spending caps",
+     "correct": true,
+     "explanation": "Correct, this is the right answer."
+    },
+    {
+     "id": "b",
+     "text": "Use more AI steps",
+     "correct": false,
+     "explanation": "That makes it worse."
+    },
+    {
+     "id": "c",
+     "text": "Run the automation less often",
+     "correct": false,
+     "explanation": "That slows the loop, but doesn't stop it."
+    },
+    {
+     "id": "d",
+     "text": "Nothing can stop loops",
+     "correct": false,
+     "explanation": "Filters and caps do."
+    }
+   ]
+  }
+ ]
+}

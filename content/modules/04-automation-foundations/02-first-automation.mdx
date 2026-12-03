@@ -1,0 +1,161 @@
+---
+title: "Your first Zapier or Make automation, step by step"
+module: 4
+lesson: "4.2"
+minutes: 15
+objectives:
+  - Build a working two-step automation from a form to an email notification
+  - Map data between steps, test with sample data and switch the automation on
+  - Rebuild the same automation in the other platform and compare
+  - Name, document and safely turn off an automation
+lastChecked: 2026-12-03
+quiz: l04-02
+---
+
+## Why this matters
+
+Nothing builds confidence like a working automation, and nothing convinces a client like watching one run in front of them. This lesson takes you from a blank screen to a live automation in about 20 minutes, using free accounts. The steps (connect, trigger, map, test, switch on, document) are the same for every build in Module 8.
+
+## Core explanation
+
+### What we're building
+
+**"New enquiry alert":** when someone fills in an enquiry form, the owner gets an email straight away with the details laid out clearly. It's simple, but it's the first half of the enquiry auto-responder you'll build in lesson 8.1.
+
+```mermaid
+flowchart TB
+  A["Customer fills in<br/>Google Form"] --> B["Form saves the answers<br/>to a Google Sheet"]
+  B --> C["TRIGGER<br/>Zapier or Make spots<br/>the new response"]
+  C --> D["ACTION<br/>Email to the owner:<br/>name, phone, postcode,<br/>job type, message"]
+```
+
+**You'll need:** a free Google account (for Google Forms, Sheets and Gmail), and a free Zapier or Make account (lesson 2.3). Use your consultancy email.
+
+<Callout type="changes">
+Button names and menu positions in Zapier and Make change regularly. If a label below doesn't match exactly, look for the nearest equivalent: the underlying steps stay the same.
+</Callout>
+
+### Step 1: Build the form (5 minutes)
+
+In Google Forms, create a form called **"Enquiry form (test)"** with these questions:
+1. Your name (short answer, required)
+2. Phone number (short answer, required)
+3. Postcode (short answer, required)
+4. What do you need help with? (drop-down: Extension / Refurbishment / Repair / Other, required)
+5. Tell us about the job (paragraph)
+
+Open the **Responses** tab and choose **Link to Sheets** to create a new linked spreadsheet. Submit **one test response** yourself, so the platform has sample data to work with.
+
+### Step 2a: Build it in Zapier
+
+Zapier's free plan allows two-step Zaps, which is exactly this.
+
+<Checklist id="l4-2-zapier" title="Zapier build steps" items={["Click Create, then Zaps, to open the Zap editor", "Trigger: choose the app Google Forms and the event New Form Response; click Continue", "Connect your Google account when asked (sign in; Zapier gets limited access, never your password)", "Choose the form 'Enquiry form (test)'", "Click Test trigger; you should see your test response with name, phone and so on", "Action: choose Gmail and the event Send Email; connect the same Google account", "To: your own email address. Subject: type 'New enquiry: ' then insert the Name field from step 1", "Body: type labels and insert fields, e.g. 'Name:' [Name], 'Phone:' [Phone], 'Postcode:' [Postcode], 'Job type:' [What do you need help with?], 'Details:' [Tell us about the job]", "Click Test step; check the email arrives and the details look right", "Rename the Zap 'Enquiries: new enquiry alert to owner (v1)' and click Publish"]} />
+
+### Step 2b: Build it in Make
+
+<Checklist id="l4-2-make" title="Make build steps" items={["Click Create a new scenario", "Click the big plus and add Google Sheets with the trigger Watch New Rows", "Create a connection to your Google account", "Choose the linked responses spreadsheet and the Form responses 1 sheet; confirm the sheet has headers; set the limit to 10", "When asked where to start, choose to process only new rows from now on (or select your test row to use as sample data)", "Add the next module: for the email, use Gmail > Send an email, or Microsoft 365 Email (Outlook) > Send an email if you use a Microsoft account", "Map the fields into the subject and body, as in the Zapier version", "Click Run once, then submit a new form response, and watch the bubbles on each module show the data passing through", "Check the email arrived; click each module's bubble to inspect the data", "Set the schedule (e.g. every 15 minutes), switch the scenario ON, and name it 'Enquiries: new enquiry alert to owner (v1)'"]} />
+
+<Callout type="warning">
+Make's Gmail connection can need extra Google set-up for personal @gmail.com addresses, because of Google's security rules. If it won't connect, use a Google Workspace or Microsoft 365 account for the email step, or build this first one in Zapier. Check Make's current help page for the Gmail app.
+</Callout>
+
+### Step 3: Test like a snagging inspection
+
+Don't stop at one happy test. Submit three more responses:
+- a normal one
+- one with the optional "Tell us about the job" left blank (does the email still make sense?)
+- one with an unusual name, such as "Siobhán O'Neill-Ahmed" (do accents and apostrophes come through?)
+
+Check each email arrives within the expected time. Zapier on free plans checks for new form responses every few minutes, and Make runs on the schedule you set.
+
+### If it doesn't work
+
+Most first-build problems are one of four things:
+- **No sample data:** the trigger can't find a response. Submit a fresh test form, then test the trigger again.
+- **Wrong sheet or form selected:** check the name; Google often creates "Copy of…" versions.
+- **Fields mapped from the wrong step or row:** the email shows the same old test name every time. Re-map from the trigger's live fields, not typed-in text.
+- **Not switched on:** the build works when tested but never runs by itself. Check the Zap is published or the Make scenario is set to ON, with a schedule.
+
+Read the run history (Zapier's Zap history, Make's scenario history). It shows exactly which step failed and why, usually in plain enough English.
+
+### Step 4: Document it
+
+Every automation, even a test one, gets a short record. For clients, this goes in the handover pack (lesson 13.1):
+
+| Field | Example |
+|---|---|
+| **Name** | Enquiries: new enquiry alert to owner (v1) |
+| **Purpose** | Emails the owner the details of every new web enquiry |
+| **Trigger** | New Google Form response ("Enquiry form") |
+| **Steps** | Send email to owner@… |
+| **Accounts used** | Google (owner@…), Zapier (owner@…) |
+| **Owner** | Sanjay Patel |
+| **How to switch it off** | Zapier → Zaps → toggle off |
+| **Built / changed** | 03/12/2026, v1 |
+
+<Callout type="tip">
+Use a consistent naming pattern: **Area: what it does (version)**. With 15 automations in a client's account, "Zap 7" and "Untitled scenario" become a nightmare to maintain.
+</Callout>
+
+### Zapier vs Make: what you'll notice
+
+- **Zapier** reads like a checklist: easy to follow, quick to build simple things.
+- **Make** shows a visual map with data "bubbles" you can click: brilliant for seeing exactly what passed between steps, and better for branching flows.
+- **Both** need the same thinking: trigger, data, mapping, testing, documentation.
+
+## Worked example: Patel & Rowe Builders (continued)
+
+*Fictional business; figures are an illustrative example.*
+
+You met **Patel & Rowe Builders** in lesson 0.2. Their very first automation was exactly this one. Website enquiries came through a basic contact form that emailed a shared inbox nobody checked during the day. The consultant built a Google Form-based enquiry page and this two-step alert, sending Sanjay a clearly laid-out email on his phone.
+
+It took 25 minutes during the discovery follow-up meeting, with Sanjay watching. Because he saw a test enquiry arrive on his phone seconds later, he was immediately willing to go ahead with the full AI auto-responder build (lesson 8.1).
+
+**Outcome (illustrative):** average time to first contact fell from about 26 hours to under 2 hours within the first fortnight, before any AI was involved. Sometimes the simplest automation is the most persuasive demo.
+
+## Tools
+
+<Callout type="changes" title="Changes fast: checked 3 December 2026">
+Free-plan limits and how often free plans check for new data change from time to time. Check the current details on each platform's pricing page.
+</Callout>
+
+| Tool | Role in this build | Approximate UK cost 🔄 |
+|---|---|---|
+| **Google Forms + Google Sheets** | The enquiry form and its response sheet | Free |
+| **Zapier** | Two-step Zap (Google Forms → Gmail) | Free: 100 tasks/month, two-step Zaps |
+| **Make** | Scenario (Google Sheets → email) | Free: 1,000 credits/month, two active scenarios |
+| **Gmail or Outlook** | Sends the alert | Free personal accounts work for testing |
+
+## Hands-on exercise
+
+<Exercise minutes={20} title="Build, test and document your first automation">
+
+1. **Build the form** as in Step 1 and submit one test response (5 minutes).
+2. **Build the automation** in Zapier *or* Make using the checklist above (10 minutes).
+3. **Run the three snagging tests** from Step 3 (3 minutes).
+4. **Document it** using the table format (2 minutes).
+
+If you get stuck, describe the problem to an AI assistant:
+
+<PromptBox text={"I'm building a [Zapier Zap / Make scenario]: Google Forms (or Google Sheets) trigger, then send an email. The problem is: [describe what happens, and paste any error message]. Explain in plain English what's likely wrong and the exact steps to fix it."} />
+
+**Expected result:** an email in your inbox for each test response, with name, phone, postcode, job type and details clearly laid out, and a subject line like "New enquiry: Dan Price". The blank-details test should still produce a sensible email. You should also have a one-table record of the automation. If you built it in Zapier, try rebuilding it in Make (or the other way round) when you have time. The comparison is worth it.
+
+</Exercise>
+
+## Common mistakes
+
+1. **Testing once with perfect data.** Test blanks, odd characters and duplicates, like a snagging list.
+2. **Forgetting to switch it on.** In Make especially, a scenario built but left OFF does nothing.
+3. **Leaving default names.** "My Zap" and "Integration Webhooks, Gmail" are unmaintainable. Name everything.
+4. **Connecting the wrong account.** Use the client's account (or your test account), never a mix of personal accounts.
+5. **No record of what you built.** Without documentation, nobody can maintain or switch it off.
+
+## Key takeaways
+
+- Every build follows the same steps: **connect accounts → set the trigger → map data into actions → test → switch on → document**.
+- **Zapier** is a step list, good for simple flows; **Make** is a visual map that shows data passing between steps.
+- Test like a snagging inspection: **normal, blank and unusual** inputs.
+- Name and **document every automation**: purpose, trigger, steps, accounts, owner and how to switch it off.
+- A simple, live automation is often the most persuasive demo you can give a client.
