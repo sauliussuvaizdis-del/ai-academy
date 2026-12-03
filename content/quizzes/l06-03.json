@@ -10,15 +10,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Plain automation or built-in job-software features",
-     "correct": true,
-     "explanation": "Correct: fixed rules, no AI needed."
-    },
-    {
-     "id": "b",
      "text": "An AI agent",
      "correct": false,
      "explanation": "Overkill for fixed-rule messages."
+    },
+    {
+     "id": "b",
+     "text": "Nothing",
+     "correct": false,
+     "explanation": "Reminders reduce no-shows."
     },
     {
      "id": "c",
@@ -28,9 +28,9 @@
     },
     {
      "id": "d",
-     "text": "Nothing",
-     "correct": false,
-     "explanation": "Reminders reduce no-shows."
+     "text": "Plain automation or built-in job-software features",
+     "correct": true,
+     "explanation": "Correct: fixed rules, no AI needed."
     }
    ]
   },
@@ -53,15 +53,15 @@
     },
     {
      "id": "c",
-     "text": "Day-before reminders",
-     "correct": false,
-     "explanation": "Low risk; these can be automatic."
-    },
-    {
-     "id": "d",
      "text": "None of them",
      "correct": false,
      "explanation": "Delay messages need a human check."
+    },
+    {
+     "id": "d",
+     "text": "Day-before reminders",
+     "correct": false,
+     "explanation": "Low risk; these can be automatic."
     }
    ]
   },
@@ -72,9 +72,9 @@
    "options": [
     {
      "id": "a",
-     "text": "Where language is involved: voice notes to job records, summarising job histories, drafting delay messages",
-     "correct": true,
-     "explanation": "Correct. Messy language is where AI adds value; fixed messages are plain automation."
+     "text": "Choosing the van colour",
+     "correct": false,
+     "explanation": "That's not a scheduling task."
     },
     {
      "id": "b",
@@ -84,15 +84,15 @@
     },
     {
      "id": "c",
-     "text": "Choosing the van colour",
-     "correct": false,
-     "explanation": "That's not a scheduling task."
-    },
-    {
-     "id": "d",
      "text": "Nowhere",
      "correct": false,
      "explanation": "Language tasks are a strong fit."
+    },
+    {
+     "id": "d",
+     "text": "Where language is involved: voice notes to job records, summarising job histories, drafting delay messages",
+     "correct": true,
+     "explanation": "Correct. Messy language is where AI adds value; fixed messages are plain automation."
     }
    ]
   },
@@ -104,15 +104,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Switch on and set up the existing feature as a quick win",
-     "correct": true,
-     "explanation": "Correct. Use what they already pay for."
-    },
-    {
-     "id": "b",
      "text": "Build a custom Make scenario instead",
      "correct": false,
      "explanation": "That's unnecessary duplication."
+    },
+    {
+     "id": "b",
+     "text": "Ignore it",
+     "correct": false,
+     "explanation": "It's an easy win."
     },
     {
      "id": "c",
@@ -122,9 +122,9 @@
     },
     {
      "id": "d",
-     "text": "Ignore it",
-     "correct": false,
-     "explanation": "It's an easy win."
+     "text": "Switch on and set up the existing feature as a quick win",
+     "correct": true,
+     "explanation": "Correct. Use what they already pay for."
     }
    ]
   },
@@ -135,9 +135,9 @@
    "options": [
     {
      "id": "a",
-     "text": "Promising times that then slip",
+     "text": "Customer data on staff's personal phones",
      "correct": true,
-     "explanation": "Yes. Keep messages honest."
+     "explanation": "Yes. Use business tools."
     },
     {
      "id": "b",
@@ -147,15 +147,15 @@
     },
     {
      "id": "c",
-     "text": "Customer data on staff's personal phones",
-     "correct": true,
-     "explanation": "Yes. Use business tools."
-    },
-    {
-     "id": "d",
      "text": "Customers being better informed",
      "correct": false,
      "explanation": "That's the benefit, not a risk."
+    },
+    {
+     "id": "d",
+     "text": "Promising times that then slip",
+     "correct": true,
+     "explanation": "Yes. Keep messages honest."
     }
    ]
   }

@@ -1,0 +1,63 @@
+---
+title: "Data processing and AI use checklist (UK GDPR)"
+appendix: 6
+lessons: ["9.1", "9.2", "9.3", "9.4", "9.5"]
+lastChecked: 2026-12-03
+---
+
+# Data processing and AI use checklist (UK GDPR)
+
+Complete for every build, keep a copy with the handover pack, and update when anything changes. This is practical guidance, not legal advice. Check current ICO guidance (🔄 checked 3 December 2026).
+
+## 1. Purpose and lawful basis
+
+- [ ] The purpose of the build is written in one sentence.
+- [ ] A lawful basis is chosen for each purpose (usually **contract** for replying to a customer's own enquiry; **legitimate interests** for things like follow-ups and internal efficiency, with a short balancing test).
+- [ ] Marketing messages respect **PECR** (consent or the soft opt-in for existing customers; easy opt-out).
+- [ ] No **special category data** (health, ethnicity, religion and so on) or criminal-offence data is processed, or, if it is, a specific condition applies and a DPIA has been done.
+
+## 2. Data minimisation
+
+- [ ] Only the fields the AI step needs are sent to it (e.g. the enquiry text and first name, not the full customer record).
+- [ ] Sensitive details are kept out of prompts and knowledge files.
+- [ ] Logs keep only what's needed and are deleted on a schedule ([e.g. 12 months]).
+
+## 3. Controllers, processors and contracts
+
+- [ ] The client is recorded as the **controller**.
+- [ ] You (the consultant) have a **written data processing agreement** with the client if you can access personal data.
+- [ ] Every tool in the build is on a **business plan** with a DPA (AI provider, automation platform, SMS provider, etc.).
+- [ ] Business plans are set so customer data is **not used for training**.
+- [ ] Where data leaves the UK, the transfer mechanism is noted (e.g. UK–US data bridge certification, or the IDTA/addendum in the supplier's DPA).
+- [ ] The **supplier register** lists each tool, what data it holds, where, and its DPA link.
+
+## 4. Transparency and rights
+
+- [ ] The client's **privacy notice** mentions the use of AI tools and the suppliers involved.
+- [ ] Customers dealing with a chatbot or AI receptionist are told it's automated.
+- [ ] There is a way to find and delete a person's data if they ask.
+- [ ] No **solely automated decisions with significant effects** on people (e.g. rejecting tenants or job applicants) without the safeguards the law requires; keep a human decision-maker.
+
+## 5. Security
+
+- [ ] MFA on every account in the build.
+- [ ] Built in the **client's own accounts**; your access is via your own login, removed after handover or the retainer.
+- [ ] One named **API key per build**, stored in the platform's connection settings, with a **spending cap**.
+- [ ] Shared logins stored in a password manager, never emailed.
+
+## 6. Accuracy and oversight
+
+- [ ] Each output is rated **green** (low risk, automatic OK), **amber** (human approval before it goes out) or **red** (AI drafts only; a competent person decides and signs).
+- [ ] Customer-facing outputs are amber or red.
+- [ ] The AI is grounded in the client's own information sheet or documents and told to say "I don't know" rather than guess.
+- [ ] A monthly sample review of outputs is in the support plan.
+
+## 7. Red flags: stop and reconsider
+
+- Fully automated decisions about people (hiring, tenancy, credit).
+- Fake reviews or impersonation.
+- Health or medical advice to customers.
+- Covert monitoring of staff.
+- The client refuses any human review of customer-facing output.
+
+**Signed off by (client):** __________________ **Date:** __________

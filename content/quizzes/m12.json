@@ -22,15 +22,15 @@
     },
     {
      "id": "c",
-     "text": "Mass cold emails",
-     "correct": false,
-     "explanation": "Compliance and quality risks."
-    },
-    {
-     "id": "d",
      "text": "Waiting",
      "correct": false,
      "explanation": "Clients rarely come unprompted."
+    },
+    {
+     "id": "d",
+     "text": "Mass cold emails",
+     "correct": false,
+     "explanation": "Compliance and quality risks."
     }
    ]
   },
@@ -47,9 +47,9 @@
     },
     {
      "id": "b",
-     "text": "Sell the biggest package",
+     "text": "Do the whole project for free",
      "correct": false,
-     "explanation": "Too early."
+     "explanation": "Unsustainable."
     },
     {
      "id": "c",
@@ -59,9 +59,9 @@
     },
     {
      "id": "d",
-     "text": "Do the whole project for free",
+     "text": "Sell the biggest package",
      "correct": false,
-     "explanation": "Unsustainable."
+     "explanation": "Too early."
     }
    ]
   },
@@ -72,27 +72,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Acknowledges the concern",
-     "correct": true,
-     "explanation": "Yes: acknowledges the concern belongs here."
-    },
-    {
-     "id": "b",
-     "text": "Clarifies what's behind it",
-     "correct": true,
-     "explanation": "Yes: clarifies what's behind it belongs here."
-    },
-    {
-     "id": "c",
      "text": "Uses their numbers or a demo",
      "correct": true,
      "explanation": "Yes: uses their numbers or a demo belongs here."
     },
     {
-     "id": "d",
+     "id": "b",
      "text": "Pressures them to decide today",
      "correct": false,
      "explanation": "No. Pressure loses trust."
+    },
+    {
+     "id": "c",
+     "text": "Acknowledges the concern",
+     "correct": true,
+     "explanation": "Yes: acknowledges the concern belongs here."
+    },
+    {
+     "id": "d",
+     "text": "Clarifies what's behind it",
+     "correct": true,
+     "explanation": "Yes: clarifies what's behind it belongs here."
     }
    ]
   },
@@ -104,15 +104,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Explain business accounts with DPAs, data minimisation and a one-page data record",
-     "correct": true,
-     "explanation": "Correct: explain business accounts with DPAs, data minimisation and a one-page data record."
-    },
-    {
-     "id": "b",
      "text": "'Don't worry about it'",
      "correct": false,
      "explanation": "Dismissive."
+    },
+    {
+     "id": "b",
+     "text": "Explain business accounts with DPAs, data minimisation and a one-page data record",
+     "correct": true,
+     "explanation": "Correct: explain business accounts with DPAs, data minimisation and a one-page data record."
     },
     {
      "id": "c",
@@ -135,27 +135,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Real customers' personal data",
-     "correct": true,
-     "explanation": "Correct: real customers' personal data."
+     "text": "Showing [CHECK] markers",
+     "correct": false,
+     "explanation": "They show honesty."
     },
     {
      "id": "b",
-     "text": "Their trade terminology",
-     "correct": false,
-     "explanation": "That helps."
-    },
-    {
-     "id": "c",
      "text": "Short examples",
      "correct": false,
      "explanation": "Short is good."
     },
     {
-     "id": "d",
-     "text": "Showing [CHECK] markers",
+     "id": "c",
+     "text": "Their trade terminology",
      "correct": false,
-     "explanation": "They show honesty."
+     "explanation": "That helps."
+    },
+    {
+     "id": "d",
+     "text": "Real customers' personal data",
+     "correct": true,
+     "explanation": "Correct: real customers' personal data."
     }
    ]
   },
@@ -172,21 +172,21 @@
     },
     {
      "id": "b",
-     "text": "Saying they can't",
-     "correct": false,
-     "explanation": "Disrespectful."
-    },
-    {
-     "id": "c",
      "text": "Discounting heavily",
      "correct": false,
      "explanation": "Not the issue."
     },
     {
-     "id": "d",
+     "id": "c",
      "text": "Ending the call",
      "correct": false,
      "explanation": "Too abrupt."
+    },
+    {
+     "id": "d",
+     "text": "Saying they can't",
+     "correct": false,
+     "explanation": "Disrespectful."
     }
    ]
   },
@@ -203,21 +203,21 @@
     },
     {
      "id": "b",
+     "text": "Nobody",
+     "correct": false,
+     "explanation": "Business-to-business use is fine."
+    },
+    {
+     "id": "c",
      "text": "Homeowners",
      "correct": false,
      "explanation": "Personal data risks."
     },
     {
-     "id": "c",
+     "id": "d",
      "text": "Planning officers",
      "correct": false,
      "explanation": "Not prospects."
-    },
-    {
-     "id": "d",
-     "text": "Nobody",
-     "correct": false,
-     "explanation": "Business-to-business use is fine."
     }
    ]
   },
@@ -228,27 +228,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Around ten well-researched messages",
-     "correct": true,
-     "explanation": "Correct: around ten well-researched messages."
-    },
-    {
-     "id": "b",
-     "text": "Thousands",
-     "correct": false,
-     "explanation": "Low quality and compliance risk."
-    },
-    {
-     "id": "c",
      "text": "None",
      "correct": false,
      "explanation": "You need some outreach."
     },
     {
-     "id": "d",
+     "id": "b",
      "text": "One a year",
      "correct": false,
      "explanation": "Far too few."
+    },
+    {
+     "id": "c",
+     "text": "Around ten well-researched messages",
+     "correct": true,
+     "explanation": "Correct: around ten well-researched messages."
+    },
+    {
+     "id": "d",
+     "text": "Thousands",
+     "correct": false,
+     "explanation": "Low quality and compliance risk."
     }
    ]
   },
@@ -259,15 +259,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Showing a short demo with the prospect's own example before talking at length",
-     "correct": true,
-     "explanation": "Correct: showing a short demo with the prospect's own example before talking at length."
-    },
-    {
-     "id": "b",
      "text": "Demanding payment first",
      "correct": false,
      "explanation": "Not what it means."
+    },
+    {
+     "id": "b",
+     "text": "A demolition business",
+     "correct": false,
+     "explanation": "Not this meaning."
     },
     {
      "id": "c",
@@ -277,9 +277,9 @@
     },
     {
      "id": "d",
-     "text": "A demolition business",
-     "correct": false,
-     "explanation": "Not this meaning."
+     "text": "Showing a short demo with the prospect's own example before talking at length",
+     "correct": true,
+     "explanation": "Correct: showing a short demo with the prospect's own example before talking at length."
     }
    ]
   },
@@ -290,9 +290,9 @@
    "options": [
     {
      "id": "a",
-     "text": "Ask what they'd want to be sure of, answer it, and agree a follow-up date",
-     "correct": true,
-     "explanation": "Correct: ask what they'd want to be sure of, answer it, and agree a follow-up date."
+     "text": "Never contact them again",
+     "correct": false,
+     "explanation": "Misses the opportunity."
     },
     {
      "id": "b",
@@ -302,9 +302,9 @@
     },
     {
      "id": "c",
-     "text": "Never contact them again",
-     "correct": false,
-     "explanation": "Misses the opportunity."
+     "text": "Ask what they'd want to be sure of, answer it, and agree a follow-up date",
+     "correct": true,
+     "explanation": "Correct: ask what they'd want to be sure of, answer it, and agree a follow-up date."
     },
     {
      "id": "d",

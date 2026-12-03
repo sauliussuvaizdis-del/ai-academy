@@ -10,27 +10,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Missed-call text-back with a link to an enquiry form or booking page",
-     "correct": true,
-     "explanation": "Correct. Cheap and quick."
-    },
-    {
-     "id": "b",
-     "text": "A full AI receptionist",
-     "correct": false,
-     "explanation": "Try the simple step first."
-    },
-    {
-     "id": "c",
      "text": "Hiring a receptionist",
      "correct": false,
      "explanation": "Expensive as a first step."
     },
     {
-     "id": "d",
+     "id": "b",
      "text": "Nothing",
      "correct": false,
      "explanation": "Missed calls lose work."
+    },
+    {
+     "id": "c",
+     "text": "A full AI receptionist",
+     "correct": false,
+     "explanation": "Try the simple step first."
+    },
+    {
+     "id": "d",
+     "text": "Missed-call text-back with a link to an enquiry form or booking page",
+     "correct": true,
+     "explanation": "Correct. Cheap and quick."
     }
    ]
   },
@@ -78,21 +78,21 @@
     },
     {
      "id": "b",
-     "text": "Offer to pass the caller to a person",
-     "correct": true,
-     "explanation": "Yes: offer to pass the caller to a person belongs here."
-    },
-    {
-     "id": "c",
      "text": "Answer only from an agreed script",
      "correct": true,
      "explanation": "Yes. No improvising."
     },
     {
-     "id": "d",
+     "id": "c",
      "text": "Give price estimates",
      "correct": false,
      "explanation": "No. Prices come from the firm."
+    },
+    {
+     "id": "d",
+     "text": "Offer to pass the caller to a person",
+     "correct": true,
+     "explanation": "Yes: offer to pass the caller to a person belongs here."
     }
    ]
   },
@@ -103,15 +103,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Recordings and transcripts are personal data with retention and storage obligations",
-     "correct": true,
-     "explanation": "Correct: recordings and transcripts are personal data with retention and storage obligations."
+     "text": "They aren't personal data",
+     "correct": false,
+     "explanation": "They are: recordings identify the caller."
     },
     {
      "id": "b",
-     "text": "Recordings use too much battery",
-     "correct": false,
-     "explanation": "Not the issue."
+     "text": "Recordings and transcripts are personal data with retention and storage obligations",
+     "correct": true,
+     "explanation": "Correct: recordings and transcripts are personal data with retention and storage obligations."
     },
     {
      "id": "c",
@@ -121,9 +121,9 @@
     },
     {
      "id": "d",
-     "text": "They aren't personal data",
+     "text": "Recordings use too much battery",
      "correct": false,
-     "explanation": "They are: recordings identify the caller."
+     "explanation": "Not the issue."
     }
    ]
   },
@@ -135,27 +135,27 @@
    "options": [
     {
      "id": "a",
-     "text": "An AI receptionist with a short FAQ script",
-     "correct": true,
-     "explanation": "Correct. The call pattern fits."
-    },
-    {
-     "id": "b",
      "text": "A human answering service for complex legal calls",
      "correct": false,
      "explanation": "The calls are simple."
     },
     {
-     "id": "c",
-     "text": "Turning the phone off",
-     "correct": false,
-     "explanation": "Obviously not."
+     "id": "b",
+     "text": "An AI receptionist with a short FAQ script",
+     "correct": true,
+     "explanation": "Correct. The call pattern fits."
     },
     {
-     "id": "d",
+     "id": "c",
      "text": "A website redesign",
      "correct": false,
      "explanation": "Doesn't address calls."
+    },
+    {
+     "id": "d",
+     "text": "Turning the phone off",
+     "correct": false,
+     "explanation": "Obviously not."
     }
    ]
   }

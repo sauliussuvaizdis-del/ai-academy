@@ -10,27 +10,27 @@
    "options": [
     {
      "id": "a",
-     "text": "A custom approval app",
+     "text": "No approval at all",
      "correct": false,
-     "explanation": "That's extra software to learn."
+     "explanation": "Customer-facing AI output needs approval, at least at the start."
     },
     {
      "id": "b",
-     "text": "The automation creates a draft reply in their email, ready to check, edit and send",
-     "correct": true,
-     "explanation": "Correct. No new tools and no training needed."
-    },
-    {
-     "id": "c",
      "text": "Printing each reply for signature",
      "correct": false,
      "explanation": "Far too slow."
     },
     {
+     "id": "c",
+     "text": "The automation creates a draft reply in their email, ready to check, edit and send",
+     "correct": true,
+     "explanation": "Correct. No new tools and no training needed."
+    },
+    {
      "id": "d",
-     "text": "No approval at all",
+     "text": "A custom approval app",
      "correct": false,
-     "explanation": "Customer-facing AI output needs approval, at least at the start."
+     "explanation": "That's extra software to learn."
     }
    ]
   },
@@ -41,27 +41,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Ignore",
+     "text": "Resume",
      "correct": false,
-     "explanation": "Ignore drops the failed item."
+     "explanation": "Resume continues with substitute values."
     },
     {
      "id": "b",
-     "text": "Break (failed runs go to Incomplete executions)",
-     "correct": true,
-     "explanation": "Correct, this is the right answer."
-    },
-    {
-     "id": "c",
      "text": "Commit",
      "correct": false,
      "explanation": "Commit stops the run and keeps the changes made so far."
     },
     {
+     "id": "c",
+     "text": "Break (failed runs go to Incomplete executions)",
+     "correct": true,
+     "explanation": "Correct, this is the right answer."
+    },
+    {
      "id": "d",
-     "text": "Resume",
+     "text": "Ignore",
      "correct": false,
-     "explanation": "Resume continues with substitute values."
+     "explanation": "Ignore drops the failed item."
     }
    ]
   },
@@ -73,27 +73,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Failure alerts going to someone who acts (you on retainer, plus the client), and a fallback that forwards unprocessed items to a person",
-     "correct": true,
-     "explanation": "Correct. Never let an error mean an enquiry disappears."
+     "text": "Never changing passwords",
+     "correct": false,
+     "explanation": "Passwords should change when needed. Plan for disconnections."
     },
     {
      "id": "b",
-     "text": "A bigger AI model",
-     "correct": false,
-     "explanation": "The problem was the connection, not the model."
-    },
-    {
-     "id": "c",
      "text": "Turning off the automation",
      "correct": false,
      "explanation": "That doesn't solve monitoring."
     },
     {
+     "id": "c",
+     "text": "Failure alerts going to someone who acts (you on retainer, plus the client), and a fallback that forwards unprocessed items to a person",
+     "correct": true,
+     "explanation": "Correct. Never let an error mean an enquiry disappears."
+    },
+    {
      "id": "d",
-     "text": "Never changing passwords",
+     "text": "A bigger AI model",
      "correct": false,
-     "explanation": "Passwords should change when needed. Plan for disconnections."
+     "explanation": "The problem was the connection, not the model."
     }
    ]
   },
@@ -104,27 +104,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Spot-checking AI accuracy",
-     "correct": true,
-     "explanation": "Yes, this is one of the right answers."
-    },
-    {
-     "id": "b",
-     "text": "Proving value in a monthly retainer report",
-     "correct": true,
-     "explanation": "Yes, for example '142 enquiries handled, average reply 11 minutes'."
-    },
-    {
-     "id": "c",
      "text": "Investigating a 'never got a reply' complaint",
      "correct": true,
      "explanation": "Yes, this is one of the right answers."
     },
     {
-     "id": "d",
+     "id": "b",
      "text": "Storing personal data forever",
      "correct": false,
      "explanation": "No. Set a retention period."
+    },
+    {
+     "id": "c",
+     "text": "Proving value in a monthly retainer report",
+     "correct": true,
+     "explanation": "Yes, for example '142 enquiries handled, average reply 11 minutes'."
+    },
+    {
+     "id": "d",
+     "text": "Spot-checking AI accuracy",
+     "correct": true,
+     "explanation": "Yes, this is one of the right answers."
     }
    ]
   },
@@ -135,9 +135,9 @@
    "options": [
     {
      "id": "a",
-     "text": "Filter out emails from your own address, 'noreply' senders and auto-replies before any reply step, and set spending caps",
-     "correct": true,
-     "explanation": "Correct, this is the right answer."
+     "text": "Nothing can stop loops",
+     "correct": false,
+     "explanation": "Filters and caps do."
     },
     {
      "id": "b",
@@ -153,9 +153,9 @@
     },
     {
      "id": "d",
-     "text": "Nothing can stop loops",
-     "correct": false,
-     "explanation": "Filters and caps do."
+     "text": "Filter out emails from your own address, 'noreply' senders and auto-replies before any reply step, and set spending caps",
+     "correct": true,
+     "explanation": "Correct, this is the right answer."
     }
    ]
   }

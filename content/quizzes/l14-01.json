@@ -10,9 +10,9 @@
    "options": [
     {
      "id": "a",
-     "text": "They're the owner's biggest pain, so solving them first builds trust for later phases",
-     "correct": true,
-     "explanation": "Correct: they're the owner's biggest pain, so solving them first builds trust for later phases."
+     "text": "Priya doesn't matter",
+     "correct": false,
+     "explanation": "Her time matters; phase 2 addresses it."
     },
     {
      "id": "b",
@@ -22,15 +22,15 @@
     },
     {
      "id": "c",
-     "text": "Quotes are cheaper to build",
-     "correct": false,
-     "explanation": "Cost isn't the main reason."
+     "text": "They're the owner's biggest pain, so solving them first builds trust for later phases",
+     "correct": true,
+     "explanation": "Correct: they're the owner's biggest pain, so solving them first builds trust for later phases."
     },
     {
      "id": "d",
-     "text": "Priya doesn't matter",
+     "text": "Quotes are cheaper to build",
      "correct": false,
-     "explanation": "Her time matters; phase 2 addresses it."
+     "explanation": "Cost isn't the main reason."
     }
    ]
   },
@@ -41,27 +41,27 @@
    "options": [
     {
      "id": "a",
-     "text": "By design: every customer message is a draft a person approves, and prices come only from his list",
-     "correct": true,
-     "explanation": "Correct: by design: every customer message is a draft a person approves, and prices come only from his list."
+     "text": "By removing all AI",
+     "correct": false,
+     "explanation": "AI still drafts; people approve."
     },
     {
      "id": "b",
-     "text": "By arguing that robots are better",
-     "correct": false,
-     "explanation": "Arguing doesn't build trust."
-    },
-    {
-     "id": "c",
      "text": "By ignoring it",
      "correct": false,
      "explanation": "It must be addressed."
     },
     {
-     "id": "d",
-     "text": "By removing all AI",
+     "id": "c",
+     "text": "By arguing that robots are better",
      "correct": false,
-     "explanation": "AI still drafts; people approve."
+     "explanation": "Arguing doesn't build trust."
+    },
+    {
+     "id": "d",
+     "text": "By design: every customer message is a draft a person approves, and prices come only from his list",
+     "correct": true,
+     "explanation": "Correct: by design: every customer message is a draft a person approves, and prices come only from his list."
     }
    ]
   },
@@ -73,9 +73,9 @@
    "options": [
     {
      "id": "a",
-     "text": "You used turnover instead of profit and may have left out running costs",
-     "correct": true,
-     "explanation": "Correct. Recheck with profit and all costs."
+     "text": "The ROI calculator is broken",
+     "correct": false,
+     "explanation": "Check your inputs."
     },
     {
      "id": "b",
@@ -85,15 +85,15 @@
     },
     {
      "id": "c",
-     "text": "The build cost is too high",
-     "correct": false,
-     "explanation": "Check the benefit side first."
+     "text": "You used turnover instead of profit and may have left out running costs",
+     "correct": true,
+     "explanation": "Correct. Recheck with profit and all costs."
     },
     {
      "id": "d",
-     "text": "The ROI calculator is broken",
+     "text": "The build cost is too high",
      "correct": false,
-     "explanation": "Check your inputs."
+     "explanation": "Check the benefit side first."
     }
    ]
   },
@@ -104,27 +104,27 @@
    "options": [
     {
      "id": "a",
-     "text": "WhatsApp automation",
-     "correct": true,
-     "explanation": "Yes. Not in phase 1."
+     "text": "Approval of customer drafts",
+     "correct": false,
+     "explanation": "No. That's a client responsibility, not an exclusion."
     },
     {
      "id": "b",
-     "text": "Invoice extraction",
-     "correct": true,
-     "explanation": "Yes. Phase 2."
-    },
-    {
-     "id": "c",
      "text": "Website redesign",
      "correct": true,
      "explanation": "Yes. Not included."
     },
     {
+     "id": "c",
+     "text": "Invoice extraction",
+     "correct": true,
+     "explanation": "Yes. Phase 2."
+    },
+    {
      "id": "d",
-     "text": "Approval of customer drafts",
-     "correct": false,
-     "explanation": "No. That's a client responsibility, not an exclusion."
+     "text": "WhatsApp automation",
+     "correct": true,
+     "explanation": "Yes. Not in phase 1."
     }
    ]
   },
@@ -135,9 +135,9 @@
    "options": [
     {
      "id": "a",
-     "text": "Write your own answer first",
-     "correct": true,
-     "explanation": "Correct. That's how you learn."
+     "text": "Copy the model answer",
+     "correct": false,
+     "explanation": "Defeats the purpose."
     },
     {
      "id": "b",
@@ -147,9 +147,9 @@
     },
     {
      "id": "c",
-     "text": "Copy the model answer",
-     "correct": false,
-     "explanation": "Defeats the purpose."
+     "text": "Write your own answer first",
+     "correct": true,
+     "explanation": "Correct. That's how you learn."
     },
     {
      "id": "d",

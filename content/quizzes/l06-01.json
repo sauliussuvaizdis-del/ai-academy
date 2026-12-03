@@ -10,27 +10,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Phone calls missed while on site or after hours",
-     "correct": true,
-     "explanation": "Correct. Most callers don't leave a voicemail and ring the next firm."
+     "text": "Fax",
+     "correct": false,
+     "explanation": "Fax is essentially obsolete for enquiries."
     },
     {
      "id": "b",
-     "text": "Printed letters",
-     "correct": false,
-     "explanation": "Very few enquiries arrive this way now."
-    },
-    {
-     "id": "c",
      "text": "Website chatbots",
      "correct": false,
      "explanation": "Most small trades sites have low traffic and no chatbot."
     },
     {
-     "id": "d",
-     "text": "Fax",
+     "id": "c",
+     "text": "Printed letters",
      "correct": false,
-     "explanation": "Fax is essentially obsolete for enquiries."
+     "explanation": "Very few enquiries arrive this way now."
+    },
+    {
+     "id": "d",
+     "text": "Phone calls missed while on site or after hours",
+     "correct": true,
+     "explanation": "Correct. Most callers don't leave a voicemail and ring the next firm."
     }
    ]
   },
@@ -41,27 +41,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Jobs won that would otherwise be lost",
-     "correct": true,
-     "explanation": "Correct. Time saved is real, but won work is usually worth more."
+     "text": "Impressing competitors",
+     "correct": false,
+     "explanation": "That's not a business outcome."
     },
     {
      "id": "b",
-     "text": "Saving on stationery",
-     "correct": false,
-     "explanation": "That's negligible."
-    },
-    {
-     "id": "c",
      "text": "Fewer emails overall",
      "correct": false,
      "explanation": "Volume stays the same; speed and quality improve."
     },
     {
+     "id": "c",
+     "text": "Jobs won that would otherwise be lost",
+     "correct": true,
+     "explanation": "Correct. Time saved is real, but won work is usually worth more."
+    },
+    {
      "id": "d",
-     "text": "Impressing competitors",
+     "text": "Saving on stationery",
      "correct": false,
-     "explanation": "That's not a business outcome."
+     "explanation": "That's negligible."
     }
    ]
   },
@@ -73,27 +73,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Missed-call text-back",
-     "correct": true,
-     "explanation": "Correct. Match the fix to the biggest leak; it's simple and fast to set up."
-    },
-    {
-     "id": "b",
      "text": "A website chatbot",
      "correct": false,
      "explanation": "It doesn't address the phone leak."
     },
     {
-     "id": "c",
-     "text": "An AI-generated blog",
-     "correct": false,
-     "explanation": "It doesn't address enquiries at all."
+     "id": "b",
+     "text": "Missed-call text-back",
+     "correct": true,
+     "explanation": "Correct. Match the fix to the biggest leak; it's simple and fast to set up."
     },
     {
-     "id": "d",
+     "id": "c",
      "text": "Nothing: calls can't be helped",
      "correct": false,
      "explanation": "Text-back recovers a share of missed callers."
+    },
+    {
+     "id": "d",
+     "text": "An AI-generated blog",
+     "correct": false,
+     "explanation": "It doesn't address enquiries at all."
     }
    ]
   },
@@ -104,27 +104,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Speed: replying before other firms",
-     "correct": true,
-     "explanation": "Yes. Several firms usually see the same lead."
-    },
-    {
-     "id": "b",
-     "text": "Being specific to their job",
-     "correct": true,
-     "explanation": "Yes. It shows you've read and understood the enquiry."
-    },
-    {
-     "id": "c",
      "text": "Asking one or two useful qualifying questions",
      "correct": true,
      "explanation": "Yes, such as photos or access."
     },
     {
-     "id": "d",
+     "id": "b",
      "text": "Quoting a guessed price straight away",
      "correct": false,
      "explanation": "No. Guessed prices cause problems later."
+    },
+    {
+     "id": "c",
+     "text": "Being specific to their job",
+     "correct": true,
+     "explanation": "Yes. It shows you've read and understood the enquiry."
+    },
+    {
+     "id": "d",
+     "text": "Speed: replying before other firms",
+     "correct": true,
+     "explanation": "Yes. Several firms usually see the same lead."
     }
    ]
   },
@@ -135,27 +135,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Unfair or inconsistent rules turning away good work, so a human should be able to override",
-     "correct": true,
-     "explanation": "Correct. Keep the rules simple and fair, and let a person override them."
-    },
-    {
-     "id": "b",
      "text": "It's too slow",
      "correct": false,
      "explanation": "It's usually fast; fairness and accuracy are the risks."
     },
     {
-     "id": "c",
-     "text": "It costs thousands per lead",
-     "correct": false,
-     "explanation": "Running costs are small."
-    },
-    {
-     "id": "d",
+     "id": "b",
      "text": "There's no risk",
      "correct": false,
      "explanation": "Rules can be wrong or unfair."
+    },
+    {
+     "id": "c",
+     "text": "Unfair or inconsistent rules turning away good work, so a human should be able to override",
+     "correct": true,
+     "explanation": "Correct. Keep the rules simple and fair, and let a person override them."
+    },
+    {
+     "id": "d",
+     "text": "It costs thousands per lead",
+     "correct": false,
+     "explanation": "Running costs are small."
     }
    ]
   }

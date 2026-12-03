@@ -10,9 +10,9 @@
    "options": [
     {
      "id": "a",
-     "text": "People who already know and trust you, and their introductions",
-     "correct": true,
-     "explanation": "Correct: people who already know and trust you, and their introductions."
+     "text": "Waiting for enquiries",
+     "correct": false,
+     "explanation": "Clients rarely find you at first."
     },
     {
      "id": "b",
@@ -22,15 +22,15 @@
     },
     {
      "id": "c",
-     "text": "Mass cold emails",
-     "correct": false,
-     "explanation": "Low response and compliance risks."
+     "text": "People who already know and trust you, and their introductions",
+     "correct": true,
+     "explanation": "Correct: people who already know and trust you, and their introductions."
     },
     {
      "id": "d",
-     "text": "Waiting for enquiries",
+     "text": "Mass cold emails",
      "correct": false,
-     "explanation": "Clients rarely find you at first."
+     "explanation": "Low response and compliance risks."
     }
    ]
   },
@@ -41,9 +41,9 @@
    "options": [
     {
      "id": "a",
-     "text": "Limited companies and LLPs (corporate subscribers), with identification and an opt-out",
-     "correct": true,
-     "explanation": "Correct; check ICO guidance."
+     "text": "Nobody",
+     "correct": false,
+     "explanation": "Corporate subscribers can be emailed with conditions."
     },
     {
      "id": "b",
@@ -53,15 +53,15 @@
     },
     {
      "id": "c",
-     "text": "Everyone",
-     "correct": false,
-     "explanation": "Sole traders need consent for email marketing."
+     "text": "Limited companies and LLPs (corporate subscribers), with identification and an opt-out",
+     "correct": true,
+     "explanation": "Correct; check ICO guidance."
     },
     {
      "id": "d",
-     "text": "Nobody",
+     "text": "Everyone",
      "correct": false,
-     "explanation": "Corporate subscribers can be emailed with conditions."
+     "explanation": "Sole traders need consent for email marketing."
     }
    ]
   },
@@ -72,9 +72,9 @@
    "options": [
     {
      "id": "a",
-     "text": "Identifying active builders and architects to approach as businesses",
-     "correct": true,
-     "explanation": "Correct: identifying active builders and architects to approach as businesses."
+     "text": "Posting applicants' names online",
+     "correct": false,
+     "explanation": "Inappropriate."
     },
     {
      "id": "b",
@@ -84,15 +84,15 @@
     },
     {
      "id": "c",
-     "text": "Selling homeowners' details",
-     "correct": false,
-     "explanation": "Unlawful use of personal data."
+     "text": "Identifying active builders and architects to approach as businesses",
+     "correct": true,
+     "explanation": "Correct: identifying active builders and architects to approach as businesses."
     },
     {
      "id": "d",
-     "text": "Posting applicants' names online",
+     "text": "Selling homeowners' details",
      "correct": false,
-     "explanation": "Inappropriate."
+     "explanation": "Unlawful use of personal data."
     }
    ]
   },
@@ -103,9 +103,9 @@
    "options": [
     {
      "id": "a",
-     "text": "Small numbers of personal, researched messages",
-     "correct": true,
-     "explanation": "Yes: small numbers of personal, researched messages belongs here."
+     "text": "Buying a list of 10,000 emails",
+     "correct": false,
+     "explanation": "No. Compliance and quality risks."
     },
     {
      "id": "b",
@@ -115,15 +115,15 @@
     },
     {
      "id": "c",
-     "text": "Asking for specific introductions",
+     "text": "Small numbers of personal, researched messages",
      "correct": true,
-     "explanation": "Yes: asking for specific introductions belongs here."
+     "explanation": "Yes: small numbers of personal, researched messages belongs here."
     },
     {
      "id": "d",
-     "text": "Buying a list of 10,000 emails",
-     "correct": false,
-     "explanation": "No. Compliance and quality risks."
+     "text": "Asking for specific introductions",
+     "correct": true,
+     "explanation": "Yes: asking for specific introductions belongs here."
     }
    ]
   },
@@ -134,9 +134,9 @@
    "options": [
     {
      "id": "a",
-     "text": "Contacted → Call booked → Discovery sold → Proposal sent → Won/Lost",
-     "correct": true,
-     "explanation": "Correct: contacted → Call booked → Discovery sold → Proposal sent → Won/Lost."
+     "text": "Plan → Build → Test → Handover",
+     "correct": false,
+     "explanation": "That's delivery."
     },
     {
      "id": "b",
@@ -146,15 +146,15 @@
     },
     {
      "id": "c",
-     "text": "Plan → Build → Test → Handover",
-     "correct": false,
-     "explanation": "That's delivery."
-    },
-    {
-     "id": "d",
      "text": "None needed",
      "correct": false,
      "explanation": "Tracking prevents leads going cold."
+    },
+    {
+     "id": "d",
+     "text": "Contacted → Call booked → Discovery sold → Proposal sent → Won/Lost",
+     "correct": true,
+     "explanation": "Correct: contacted → Call booked → Discovery sold → Proposal sent → Won/Lost."
     }
    ]
   }

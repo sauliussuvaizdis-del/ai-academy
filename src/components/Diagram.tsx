@@ -1,5 +1,6 @@
 import { useEffect, useId, useState } from 'react'
 import { useIsDark } from '../lib/theme'
+import { useInBook } from '../lib/book'
 
 let mermaidPromise: Promise<typeof import('mermaid').default> | null = null
 function getMermaid() {
@@ -9,7 +10,9 @@ function getMermaid() {
 
 /** Renders a Mermaid diagram. Mermaid is only downloaded on pages that use one. */
 export function Diagram({ chart, caption }: { chart: string; caption?: string }) {
-  const dark = useIsDark()
+  const inBook = useInBook()
+  const siteDark = useIsDark()
+  const dark = siteDark && !inBook
   const id = 'mmd' + useId().replace(/[^a-zA-Z0-9]/g, '')
   const [svg, setSvg] = useState<string>('')
   const [naturalWidth, setNaturalWidth] = useState(0)

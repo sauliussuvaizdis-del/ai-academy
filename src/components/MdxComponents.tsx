@@ -4,6 +4,9 @@ import { Callout } from './Callout'
 import { Checklist } from './Checklist'
 import { Diagram } from './Diagram'
 import { Exercise } from './Exercise'
+import { GlossaryList } from './GlossaryList'
+import { OpportunityScorer } from './OpportunityScorer'
+import { ProcessMapper } from './ProcessMapper'
 import { AINestingFigure } from './figures/AINestingFigure'
 import { ContextWindowFigure } from './figures/ContextWindowFigure'
 import { PriceCalculator } from './PriceCalculator'
@@ -45,6 +48,9 @@ export const mdxComponents = {
   Checklist,
   Diagram,
   Exercise,
+  GlossaryList,
+  OpportunityScorer,
+  ProcessMapper,
   AINestingFigure,
   ContextWindowFigure,
   ROICalculator,

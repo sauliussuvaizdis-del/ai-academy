@@ -10,21 +10,21 @@
    "options": [
     {
      "id": "a",
+     "text": "HMRC",
+     "correct": false,
+     "explanation": "Tax authority."
+    },
+    {
+     "id": "b",
      "text": "The Information Commissioner's Office (ICO)",
      "correct": true,
      "explanation": "Correct: the Information Commissioner's Office (ICO)."
     },
     {
-     "id": "b",
+     "id": "c",
      "text": "The CMA",
      "correct": false,
      "explanation": "Competition and consumer regulator."
-    },
-    {
-     "id": "c",
-     "text": "HMRC",
-     "correct": false,
-     "explanation": "Tax authority."
     },
     {
      "id": "d",
@@ -41,27 +41,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Health information",
-     "correct": true,
-     "explanation": "Correct. It needs extra protection."
-    },
-    {
-     "id": "b",
-     "text": "A business phone number",
-     "correct": false,
-     "explanation": "Personal data, but not special category."
-    },
-    {
-     "id": "c",
      "text": "A job address",
      "correct": false,
      "explanation": "Personal data, but not special category."
     },
     {
-     "id": "d",
+     "id": "b",
      "text": "A quote total",
      "correct": false,
      "explanation": "Not personal data on its own."
+    },
+    {
+     "id": "c",
+     "text": "A business phone number",
+     "correct": false,
+     "explanation": "Personal data, but not special category."
+    },
+    {
+     "id": "d",
+     "text": "Health information",
+     "correct": true,
+     "explanation": "Correct. It needs extra protection."
     }
    ]
   },
@@ -72,9 +72,9 @@
    "options": [
     {
      "id": "a",
-     "text": "Electronic marketing such as emails and texts, and cookies",
-     "correct": true,
-     "explanation": "Correct: electronic marketing such as emails and texts, and cookies."
+     "text": "Employment contracts",
+     "correct": false,
+     "explanation": "Not related."
     },
     {
      "id": "b",
@@ -90,9 +90,9 @@
     },
     {
      "id": "d",
-     "text": "Employment contracts",
-     "correct": false,
-     "explanation": "Not related."
+     "text": "Electronic marketing such as emails and texts, and cookies",
+     "correct": true,
+     "explanation": "Correct: electronic marketing such as emails and texts, and cookies."
     }
    ]
   },
@@ -103,27 +103,27 @@
    "options": [
     {
      "id": "a",
-     "text": "A data record (purpose, lawful basis, retention)",
-     "correct": true,
-     "explanation": "Yes: a data record (purpose, lawful basis, retention) belongs here."
-    },
-    {
-     "id": "b",
-     "text": "A supplier register with DPAs",
-     "correct": true,
-     "explanation": "Yes: a supplier register with DPAs belongs here."
-    },
-    {
-     "id": "c",
      "text": "An access list for offboarding",
      "correct": true,
      "explanation": "Yes: an access list for offboarding belongs here."
     },
     {
-     "id": "d",
+     "id": "b",
      "text": "Copies of API keys",
      "correct": false,
      "explanation": "Never store keys in documents."
+    },
+    {
+     "id": "c",
+     "text": "A supplier register with DPAs",
+     "correct": true,
+     "explanation": "Yes: a supplier register with DPAs belongs here."
+    },
+    {
+     "id": "d",
+     "text": "A data record (purpose, lawful basis, retention)",
+     "correct": true,
+     "explanation": "Yes: a data record (purpose, lawful basis, retention) belongs here."
     }
    ]
   },
@@ -141,9 +141,9 @@
     },
     {
      "id": "b",
-     "text": "Nothing",
+     "text": "Recordings shared publicly",
      "correct": false,
-     "explanation": "Recordings are personal data."
+     "explanation": "Obviously not."
     },
     {
      "id": "c",
@@ -153,9 +153,9 @@
     },
     {
      "id": "d",
-     "text": "Recordings shared publicly",
+     "text": "Nothing",
      "correct": false,
-     "explanation": "Obviously not."
+     "explanation": "Recordings are personal data."
     }
    ]
   },
@@ -166,27 +166,27 @@
    "options": [
     {
      "id": "a",
-     "text": "AI drafts only; a competent person decides and signs",
-     "correct": true,
-     "explanation": "Correct: aI drafts only; a competent person decides and signs."
-    },
-    {
-     "id": "b",
-     "text": "Automatic sending",
-     "correct": false,
-     "explanation": "Far too risky."
-    },
-    {
-     "id": "c",
      "text": "Spot checks only",
      "correct": false,
      "explanation": "Not enough for red."
     },
     {
-     "id": "d",
+     "id": "b",
+     "text": "AI drafts only; a competent person decides and signs",
+     "correct": true,
+     "explanation": "Correct: aI drafts only; a competent person decides and signs."
+    },
+    {
+     "id": "c",
      "text": "No humans needed",
      "correct": false,
      "explanation": "The opposite."
+    },
+    {
+     "id": "d",
+     "text": "Automatic sending",
+     "correct": false,
+     "explanation": "Far too risky."
     }
    ]
   },
@@ -197,9 +197,9 @@
    "options": [
     {
      "id": "a",
-     "text": "Caps your total liability, typically to fees paid, except where the law prevents it",
-     "correct": true,
-     "explanation": "Correct: caps your total liability, typically to fees paid, except where the law prevents it."
+     "text": "Increases your fees",
+     "correct": false,
+     "explanation": "Not its purpose."
     },
     {
      "id": "b",
@@ -209,9 +209,9 @@
     },
     {
      "id": "c",
-     "text": "Increases your fees",
-     "correct": false,
-     "explanation": "Not its purpose."
+     "text": "Caps your total liability, typically to fees paid, except where the law prevents it",
+     "correct": true,
+     "explanation": "Correct: caps your total liability, typically to fees paid, except where the law prevents it."
     },
     {
      "id": "d",
@@ -228,27 +228,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Email accounts without MFA",
-     "correct": true,
-     "explanation": "Correct: email accounts without MFA."
-    },
-    {
-     "id": "b",
-     "text": "Printers",
-     "correct": false,
-     "explanation": "Less common."
-    },
-    {
-     "id": "c",
      "text": "Mobile signal",
      "correct": false,
      "explanation": "Not a common route."
     },
     {
-     "id": "d",
+     "id": "b",
+     "text": "Email accounts without MFA",
+     "correct": true,
+     "explanation": "Correct: email accounts without MFA."
+    },
+    {
+     "id": "c",
      "text": "Too many backups",
      "correct": false,
      "explanation": "Not a risk in that way."
+    },
+    {
+     "id": "d",
+     "text": "Printers",
+     "correct": false,
+     "explanation": "Less common."
     }
    ]
   },
@@ -259,27 +259,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Fake reviews",
-     "correct": true,
-     "explanation": "Yes. Banned."
-    },
-    {
-     "id": "b",
      "text": "Unsupervised AI decisions about tenancies",
      "correct": true,
      "explanation": "Yes: unsupervised AI decisions about tenancies belongs here."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "AI allergen advice to customers",
      "correct": true,
      "explanation": "Yes: aI allergen advice to customers belongs here."
     },
     {
-     "id": "d",
+     "id": "c",
      "text": "AI-drafted replies the owner approves",
      "correct": false,
      "explanation": "No. That's a good design."
+    },
+    {
+     "id": "d",
+     "text": "Fake reviews",
+     "correct": true,
+     "explanation": "Yes. Banned."
     }
    ]
   },
@@ -290,27 +290,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Your support inbox, so you can fix issues before the client notices",
-     "correct": true,
-     "explanation": "Correct (lesson 13.3)."
-    },
-    {
-     "id": "b",
-     "text": "Nowhere",
-     "correct": false,
-     "explanation": "Problems would go unnoticed."
-    },
-    {
-     "id": "c",
      "text": "The client's customers",
      "correct": false,
      "explanation": "Inappropriate."
     },
     {
-     "id": "d",
+     "id": "b",
      "text": "A public channel",
      "correct": false,
      "explanation": "Exposes details."
+    },
+    {
+     "id": "c",
+     "text": "Nowhere",
+     "correct": false,
+     "explanation": "Problems would go unnoticed."
+    },
+    {
+     "id": "d",
+     "text": "Your support inbox, so you can fix issues before the client notices",
+     "correct": true,
+     "explanation": "Correct (lesson 13.3)."
     }
    ]
   },
@@ -327,15 +327,15 @@
     },
     {
      "id": "b",
-     "text": "Yes, always",
-     "correct": false,
-     "explanation": "The ICO says not."
-    },
-    {
-     "id": "c",
      "text": "Only for marketing",
      "correct": false,
      "explanation": "Not the rule."
+    },
+    {
+     "id": "c",
+     "text": "Yes, always",
+     "correct": false,
+     "explanation": "The ICO says not."
     },
     {
      "id": "d",
@@ -352,27 +352,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Only including the personal data the task actually needs",
-     "correct": true,
-     "explanation": "Correct: only including the personal data the task actually needs."
-    },
-    {
-     "id": "b",
      "text": "Using smaller fonts",
      "correct": false,
      "explanation": "Not related."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Deleting the AI model",
      "correct": false,
      "explanation": "Not related."
     },
     {
-     "id": "d",
+     "id": "c",
      "text": "Using short prompts only",
      "correct": false,
      "explanation": "Length isn't the point; the data is."
+    },
+    {
+     "id": "d",
+     "text": "Only including the personal data the task actually needs",
+     "correct": true,
+     "explanation": "Correct: only including the personal data the task actually needs."
     }
    ]
   }

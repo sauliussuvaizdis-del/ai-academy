@@ -10,21 +10,21 @@
    "options": [
     {
      "id": "a",
-     "text": "Switch on → test → build",
-     "correct": false,
-     "explanation": "Never switch on before testing."
-    },
-    {
-     "id": "b",
      "text": "Connect accounts → trigger → map data into actions → test → switch on → document",
      "correct": true,
      "explanation": "Correct. It's the same for every build."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Document → switch on → hope",
      "correct": false,
      "explanation": "Testing is essential."
+    },
+    {
+     "id": "c",
+     "text": "Switch on → test → build",
+     "correct": false,
+     "explanation": "Never switch on before testing."
     },
     {
      "id": "d",
@@ -41,15 +41,15 @@
    "options": [
     {
      "id": "a",
-     "text": "So the platform has sample data to show you and map from",
-     "correct": true,
-     "explanation": "Correct. Without sample data, mapping is guesswork."
+     "text": "It isn't useful",
+     "correct": false,
+     "explanation": "It's very useful."
     },
     {
      "id": "b",
-     "text": "It's required to create the form",
-     "correct": false,
-     "explanation": "The form exists without responses."
+     "text": "So the platform has sample data to show you and map from",
+     "correct": true,
+     "explanation": "Correct. Without sample data, mapping is guesswork."
     },
     {
      "id": "c",
@@ -59,9 +59,9 @@
     },
     {
      "id": "d",
-     "text": "It isn't useful",
+     "text": "It's required to create the form",
      "correct": false,
-     "explanation": "It's very useful."
+     "explanation": "The form exists without responses."
     }
    ]
   },
@@ -72,9 +72,9 @@
    "options": [
     {
      "id": "a",
-     "text": "The name was typed in as text, rather than mapped from the trigger's live field",
-     "correct": true,
-     "explanation": "Correct. Re-map from the trigger's field."
+     "text": "The AI changed it",
+     "correct": false,
+     "explanation": "There's no AI step in this build."
     },
     {
      "id": "b",
@@ -90,9 +90,9 @@
     },
     {
      "id": "d",
-     "text": "The AI changed it",
-     "correct": false,
-     "explanation": "There's no AI step in this build."
+     "text": "The name was typed in as text, rather than mapped from the trigger's live field",
+     "correct": true,
+     "explanation": "Correct. Re-map from the trigger's field."
     }
    ]
   },
@@ -103,27 +103,27 @@
    "options": [
     {
      "id": "a",
-     "text": "A normal, complete submission",
-     "correct": true,
-     "explanation": "Yes, the happy path."
-    },
-    {
-     "id": "b",
      "text": "A submission with optional fields left blank",
      "correct": true,
      "explanation": "Yes. Does the output still make sense?"
     },
     {
-     "id": "c",
-     "text": "Unusual characters, such as accents and apostrophes",
+     "id": "b",
+     "text": "A normal, complete submission",
      "correct": true,
-     "explanation": "Yes. These sometimes break formatting."
+     "explanation": "Yes, the happy path."
     },
     {
-     "id": "d",
+     "id": "c",
      "text": "No tests: if it saved, it works",
      "correct": false,
      "explanation": "Saving isn't testing."
+    },
+    {
+     "id": "d",
+     "text": "Unusual characters, such as accents and apostrophes",
+     "correct": true,
+     "explanation": "Yes. These sometimes break formatting."
     }
    ]
   },
@@ -134,27 +134,27 @@
    "options": [
     {
      "id": "a",
-     "text": "My Zap 3",
-     "correct": false,
-     "explanation": "Meaningless to anyone maintaining it."
-    },
-    {
-     "id": "b",
-     "text": "Enquiries: new enquiry alert to owner (v1)",
-     "correct": true,
-     "explanation": "Correct: area, what it does, and version."
-    },
-    {
-     "id": "c",
      "text": "Untitled scenario",
      "correct": false,
      "explanation": "Never leave default names."
     },
     {
-     "id": "d",
+     "id": "b",
      "text": "Test",
      "correct": false,
      "explanation": "Confusing once it's live."
+    },
+    {
+     "id": "c",
+     "text": "Enquiries: new enquiry alert to owner (v1)",
+     "correct": true,
+     "explanation": "Correct: area, what it does, and version."
+    },
+    {
+     "id": "d",
+     "text": "My Zap 3",
+     "correct": false,
+     "explanation": "Meaningless to anyone maintaining it."
     }
    ]
   }

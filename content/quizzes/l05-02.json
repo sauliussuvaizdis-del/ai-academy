@@ -10,21 +10,21 @@
    "options": [
     {
      "id": "a",
+     "text": "An AI step",
+     "correct": false,
+     "explanation": "AI steps aren't shown by lane crossings."
+    },
+    {
+     "id": "b",
      "text": "A handoff, where work often waits, gets lost or is retyped",
      "correct": true,
      "explanation": "Correct. Handoffs are prime opportunities."
     },
     {
-     "id": "b",
+     "id": "c",
      "text": "A mistake in the drawing",
      "correct": false,
      "explanation": "Lane crossings are expected; they show handoffs."
-    },
-    {
-     "id": "c",
-     "text": "An AI step",
-     "correct": false,
-     "explanation": "AI steps aren't shown by lane crossings."
     },
     {
      "id": "d",
@@ -41,27 +41,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Wait time dwarfs touch time, so removing waits may matter more than speeding up the writing",
-     "correct": true,
-     "explanation": "Correct. Customers feel the wait, not the work."
+     "text": "The customer is slow",
+     "correct": false,
+     "explanation": "The delay is on the business side."
     },
     {
      "id": "b",
-     "text": "The quote is too long",
-     "correct": false,
-     "explanation": "Length isn't the main issue."
-    },
-    {
-     "id": "c",
      "text": "Nothing useful",
      "correct": false,
      "explanation": "It's one of the most useful insights a map gives."
     },
     {
-     "id": "d",
-     "text": "The customer is slow",
+     "id": "c",
+     "text": "The quote is too long",
      "correct": false,
-     "explanation": "The delay is on the business side."
+     "explanation": "Length isn't the main issue."
+    },
+    {
+     "id": "d",
+     "text": "Wait time dwarfs touch time, so removing waits may matter more than speeding up the writing",
+     "correct": true,
+     "explanation": "Correct. Customers feel the wait, not the work."
     }
    ]
   },
@@ -72,27 +72,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Touch time",
-     "correct": true,
-     "explanation": "Yes, active working time."
-    },
-    {
-     "id": "b",
-     "text": "Wait time",
-     "correct": true,
-     "explanation": "Yes, time sitting idle."
-    },
-    {
-     "id": "c",
      "text": "Volume per week or month",
      "correct": true,
      "explanation": "Yes, so time savings can be totalled."
     },
     {
-     "id": "d",
+     "id": "b",
      "text": "Who does it",
      "correct": true,
      "explanation": "Yes, because different people's hours cost different amounts."
+    },
+    {
+     "id": "c",
+     "text": "Touch time",
+     "correct": true,
+     "explanation": "Yes, active working time."
+    },
+    {
+     "id": "d",
+     "text": "Wait time",
+     "correct": true,
+     "explanation": "Yes, time sitting idle."
     }
    ]
   },
@@ -103,27 +103,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Capturing reality first, workarounds included, avoids redesigning around a process that doesn't exist, and makes the comparison persuasive",
-     "correct": true,
-     "explanation": "Correct, this is the right answer."
+     "text": "Clients prefer long meetings",
+     "correct": false,
+     "explanation": "They don't."
     },
     {
      "id": "b",
-     "text": "It's quicker",
-     "correct": false,
-     "explanation": "Speed isn't the reason; accuracy and persuasion are."
-    },
-    {
-     "id": "c",
      "text": "The to-be isn't needed",
      "correct": false,
      "explanation": "The to-be goes in the report."
     },
     {
-     "id": "d",
-     "text": "Clients prefer long meetings",
+     "id": "c",
+     "text": "It's quicker",
      "correct": false,
-     "explanation": "They don't."
+     "explanation": "Speed isn't the reason; accuracy and persuasion are."
+    },
+    {
+     "id": "d",
+     "text": "Capturing reality first, workarounds included, avoids redesigning around a process that doesn't exist, and makes the comparison persuasive",
+     "correct": true,
+     "explanation": "Correct, this is the right answer."
     }
    ]
   },
@@ -134,21 +134,21 @@
    "options": [
     {
      "id": "a",
-     "text": "Data being typed in twice, which wastes time and causes errors",
-     "correct": true,
-     "explanation": "Correct. Retyping is a classic automation opportunity."
-    },
-    {
-     "id": "b",
      "text": "A signature is needed",
      "correct": false,
      "explanation": "In this course's markers it means retyping."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "A long wait",
      "correct": false,
      "explanation": "A long wait is marked ⏱, not ✍️."
+    },
+    {
+     "id": "c",
+     "text": "Data being typed in twice, which wastes time and causes errors",
+     "correct": true,
+     "explanation": "Correct. Retyping is a classic automation opportunity."
     },
     {
      "id": "d",

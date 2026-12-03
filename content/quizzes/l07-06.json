@@ -22,15 +22,15 @@
     },
     {
      "id": "c",
-     "text": "A description that can't be edited",
-     "correct": false,
-     "explanation": "Not what it means."
-    },
-    {
-     "id": "d",
      "text": "A prompt in capital letters",
      "correct": false,
      "explanation": "Formatting doesn't lock facts."
+    },
+    {
+     "id": "d",
+     "text": "A description that can't be edited",
+     "correct": false,
+     "explanation": "Not what it means."
     }
    ]
   },
@@ -41,27 +41,27 @@
    "options": [
     {
      "id": "a",
+     "text": "No right exists",
+     "correct": false,
+     "explanation": "The right does exist for most online purchases."
+    },
+    {
+     "id": "b",
      "text": "14 days",
      "correct": true,
      "explanation": "Correct. Feed bots the shop's actual policy."
     },
     {
-     "id": "b",
+     "id": "c",
      "text": "24 hours",
      "correct": false,
      "explanation": "Too short."
     },
     {
-     "id": "c",
+     "id": "d",
      "text": "1 year",
      "correct": false,
      "explanation": "Too long for the cancellation right."
-    },
-    {
-     "id": "d",
-     "text": "No right exists",
-     "correct": false,
-     "explanation": "The right does exist for most online purchases."
     }
    ]
   },
@@ -72,19 +72,19 @@
    "options": [
     {
      "id": "a",
+     "text": "Their delivery van",
+     "correct": false,
+     "explanation": "Not relevant."
+    },
+    {
+     "id": "b",
      "text": "Which AI writing features the plan already includes",
      "correct": true,
      "explanation": "Correct. Use what they pay for."
     },
     {
-     "id": "b",
-     "text": "Their logo colours",
-     "correct": false,
-     "explanation": "Not relevant."
-    },
-    {
      "id": "c",
-     "text": "Their delivery van",
+     "text": "Their logo colours",
      "correct": false,
      "explanation": "Not relevant."
     },
@@ -109,15 +109,15 @@
     },
     {
      "id": "b",
-     "text": "Drafted customer-service replies using the shop's policies",
-     "correct": true,
-     "explanation": "Yes. Repetitive questions."
-    },
-    {
-     "id": "c",
      "text": "Email marketing drafts",
      "correct": true,
      "explanation": "Yes. Saves time."
+    },
+    {
+     "id": "c",
+     "text": "Drafted customer-service replies using the shop's policies",
+     "correct": true,
+     "explanation": "Yes. Repetitive questions."
     },
     {
      "id": "d",
@@ -135,21 +135,21 @@
    "options": [
     {
      "id": "a",
-     "text": "The bot wasn't given (or ignored) the shop's real returns policy and consumer rights, and should hand disputes to a person",
-     "correct": true,
-     "explanation": "Correct. Feed policies and route disputes."
-    },
-    {
-     "id": "b",
      "text": "Nothing",
      "correct": false,
      "explanation": "It likely misled the customer."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "The customer was wrong",
      "correct": false,
      "explanation": "Most online buyers can cancel within 14 days."
+    },
+    {
+     "id": "c",
+     "text": "The bot wasn't given (or ignored) the shop's real returns policy and consumer rights, and should hand disputes to a person",
+     "correct": true,
+     "explanation": "Correct. Feed policies and route disputes."
     },
     {
      "id": "d",

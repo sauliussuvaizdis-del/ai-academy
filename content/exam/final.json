@@ -1,0 +1,1930 @@
+{
+ "id": "final",
+ "title": "Final exam",
+ "kind": "exam",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "What do small-business owners actually buy?",
+   "options": [
+    {
+     "id": "a",
+     "text": "'AI' as a product",
+     "correct": false,
+     "explanation": "Owners rarely want technology for its own sake."
+    },
+    {
+     "id": "b",
+     "text": "The most advanced model",
+     "correct": false,
+     "explanation": "Model choice matters less than outcomes."
+    },
+    {
+     "id": "c",
+     "text": "Long technical reports",
+     "correct": false,
+     "explanation": "Owners want results, not reports."
+    },
+    {
+     "id": "d",
+     "text": "Outcomes such as time back, more jobs won and fewer errors",
+     "correct": true,
+     "explanation": "Correct. AI is how you deliver them."
+    }
+   ],
+   "module": 0
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "According to official UK research, what are the most common barriers to AI adoption in smaller firms?",
+   "options": [
+    {
+     "id": "a",
+     "text": "AI being illegal in the UK",
+     "correct": false,
+     "explanation": "It isn't illegal; it is widely used."
+    },
+    {
+     "id": "b",
+     "text": "Too much spare time",
+     "correct": false,
+     "explanation": "The opposite."
+    },
+    {
+     "id": "c",
+     "text": "Fast broadband",
+     "correct": false,
+     "explanation": "Not a barrier."
+    },
+    {
+     "id": "d",
+     "text": "Not having identified a need, and limited AI skills",
+     "correct": true,
+     "explanation": "Correct. These are exactly what a consultant solves."
+    }
+   ],
+   "module": 0
+  },
+  {
+   "id": "q3",
+   "type": "single",
+   "prompt": "What is a large language model (LLM)?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A model trained on huge amounts of text that predicts likely next words to generate language",
+     "correct": true,
+     "explanation": "Correct: a model trained on huge amounts of text that predicts likely next words to generate language."
+    },
+    {
+     "id": "b",
+     "text": "A type of spreadsheet",
+     "correct": false,
+     "explanation": "Not related."
+    },
+    {
+     "id": "c",
+     "text": "A database of facts that is always right",
+     "correct": false,
+     "explanation": "LLMs can be wrong; they predict text."
+    },
+    {
+     "id": "d",
+     "text": "A human call centre",
+     "correct": false,
+     "explanation": "Not related."
+    }
+   ],
+   "module": 1
+  },
+  {
+   "id": "q4",
+   "type": "single",
+   "prompt": "What's a hallucination?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A visual effect",
+     "correct": false,
+     "explanation": "Not in this context."
+    },
+    {
+     "id": "b",
+     "text": "A security breach",
+     "correct": false,
+     "explanation": "Different problem."
+    },
+    {
+     "id": "c",
+     "text": "A confident but false or made-up output",
+     "correct": true,
+     "explanation": "Correct. That's why human review matters."
+    },
+    {
+     "id": "d",
+     "text": "A slow response",
+     "correct": false,
+     "explanation": "Speed isn't the issue."
+    }
+   ],
+   "module": 1
+  },
+  {
+   "id": "q5",
+   "type": "single",
+   "prompt": "What's a context window?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A pop-up on a website",
+     "correct": false,
+     "explanation": "Not this meaning."
+    },
+    {
+     "id": "b",
+     "text": "A window in a building",
+     "correct": false,
+     "explanation": "Not this meaning."
+    },
+    {
+     "id": "c",
+     "text": "The time of day the AI works",
+     "correct": false,
+     "explanation": "Not this meaning."
+    },
+    {
+     "id": "d",
+     "text": "The amount of text a model can consider at once, including your prompt and documents",
+     "correct": true,
+     "explanation": "Correct: the amount of text a model can consider at once, including your prompt and documents."
+    }
+   ],
+   "module": 1
+  },
+  {
+   "id": "q6",
+   "type": "scenario",
+   "scenario": "A builder asks if ChatGPT 'learns' from his chats and remembers his prices for everyone.",
+   "prompt": "What's the accurate answer?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Yes, everyone can see his prices",
+     "correct": false,
+     "explanation": "Not how it works on business plans."
+    },
+    {
+     "id": "b",
+     "text": "AI can't read prices",
+     "correct": false,
+     "explanation": "It can read text."
+    },
+    {
+     "id": "c",
+     "text": "It memorises everything forever",
+     "correct": false,
+     "explanation": "Inaccurate."
+    },
+    {
+     "id": "d",
+     "text": "Models aren't retrained live from each chat; business plans typically don't train on your data, and your files are only used in your conversations or projects",
+     "correct": true,
+     "explanation": "Correct, with settings checked per plan."
+    }
+   ],
+   "module": 1
+  },
+  {
+   "id": "q7",
+   "type": "multi",
+   "prompt": "Which tasks is AI generally good at? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Extracting information into a structure",
+     "correct": true,
+     "explanation": "Yes: extracting information into a structure belongs here."
+    },
+    {
+     "id": "b",
+     "text": "Drafting and rewriting text",
+     "correct": true,
+     "explanation": "Yes: drafting and rewriting text belongs here."
+    },
+    {
+     "id": "c",
+     "text": "Guaranteeing accurate arithmetic every time",
+     "correct": false,
+     "explanation": "No. Use spreadsheets for calculations."
+    },
+    {
+     "id": "d",
+     "text": "Summarising long documents",
+     "correct": true,
+     "explanation": "Yes: summarising long documents belongs here."
+    }
+   ],
+   "module": 1
+  },
+  {
+   "id": "q8",
+   "type": "single",
+   "prompt": "Why use business plans of AI assistants for client work?",
+   "options": [
+    {
+     "id": "a",
+     "text": "They're always free",
+     "correct": false,
+     "explanation": "They cost money."
+    },
+    {
+     "id": "b",
+     "text": "Better data terms: no training on business data by default, admin controls and DPAs",
+     "correct": true,
+     "explanation": "Correct: better data terms: no training on business data by default, admin controls and DPAs."
+    },
+    {
+     "id": "c",
+     "text": "They're faster",
+     "correct": false,
+     "explanation": "Speed isn't the main reason."
+    },
+    {
+     "id": "d",
+     "text": "Consumer plans are illegal",
+     "correct": false,
+     "explanation": "They're legal but unsuitable for client data."
+    }
+   ],
+   "module": 2
+  },
+  {
+   "id": "q9",
+   "type": "single",
+   "prompt": "What should you check before recommending a new AI tool?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Its logo",
+     "correct": false,
+     "explanation": "Not relevant."
+    },
+    {
+     "id": "b",
+     "text": "Nothing",
+     "correct": false,
+     "explanation": "Always check existing tools first."
+    },
+    {
+     "id": "c",
+     "text": "How many adverts it runs",
+     "correct": false,
+     "explanation": "Not relevant."
+    },
+    {
+     "id": "d",
+     "text": "Whether the client's existing software already includes the feature",
+     "correct": true,
+     "explanation": "Correct: whether the client's existing software already includes the feature."
+    }
+   ],
+   "module": 2
+  },
+  {
+   "id": "q10",
+   "type": "single",
+   "prompt": "In Make, what generally uses credits?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Nothing",
+     "correct": false,
+     "explanation": "Credits are consumed."
+    },
+    {
+     "id": "b",
+     "text": "Each module that runs, including the trigger",
+     "correct": true,
+     "explanation": "Correct, as covered in lesson 2.3."
+    },
+    {
+     "id": "c",
+     "text": "Only the trigger",
+     "correct": false,
+     "explanation": "Every module counts."
+    },
+    {
+     "id": "d",
+     "text": "Only failed runs",
+     "correct": false,
+     "explanation": "Successful runs use credits too."
+    }
+   ],
+   "module": 2
+  },
+  {
+   "id": "q11",
+   "type": "single",
+   "prompt": "What did the Air Canada chatbot case show?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A business can be held responsible for what its chatbot tells customers",
+     "correct": true,
+     "explanation": "Correct: a business can be held responsible for what its chatbot tells customers."
+    },
+    {
+     "id": "b",
+     "text": "Chatbots are illegal",
+     "correct": false,
+     "explanation": "Not the lesson."
+    },
+    {
+     "id": "c",
+     "text": "Chatbots are always right",
+     "correct": false,
+     "explanation": "The opposite."
+    },
+    {
+     "id": "d",
+     "text": "Customers can't rely on websites",
+     "correct": false,
+     "explanation": "The tribunal found they could."
+    }
+   ],
+   "module": 2
+  },
+  {
+   "id": "q12",
+   "type": "single",
+   "prompt": "What's the order of the tool decision tree?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Custom build first",
+     "correct": false,
+     "explanation": "The most expensive option should come last."
+    },
+    {
+     "id": "b",
+     "text": "Assistant → built-in feature → specialist tool → custom build",
+     "correct": true,
+     "explanation": "Correct: assistant → built-in feature → specialist tool → custom build."
+    },
+    {
+     "id": "c",
+     "text": "Always the newest tool",
+     "correct": false,
+     "explanation": "Newness isn't a criterion."
+    },
+    {
+     "id": "d",
+     "text": "Random choice",
+     "correct": false,
+     "explanation": "Use the tree."
+    }
+   ],
+   "module": 2
+  },
+  {
+   "id": "q13",
+   "type": "single",
+   "prompt": "What are the parts of a strong prompt?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Role, context, task, format and examples",
+     "correct": true,
+     "explanation": "Correct: role, context, task, format and examples."
+    },
+    {
+     "id": "b",
+     "text": "The longest possible text",
+     "correct": false,
+     "explanation": "Length isn't quality."
+    },
+    {
+     "id": "c",
+     "text": "Just the question",
+     "correct": false,
+     "explanation": "Missing context and format."
+    },
+    {
+     "id": "d",
+     "text": "Capital letters and exclamation marks",
+     "correct": false,
+     "explanation": "Not effective."
+    }
+   ],
+   "module": 3
+  },
+  {
+   "id": "q14",
+   "type": "single",
+   "prompt": "What's a system prompt in a reusable assistant?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Standing instructions that shape every conversation",
+     "correct": true,
+     "explanation": "Correct: standing instructions that shape every conversation."
+    },
+    {
+     "id": "b",
+     "text": "A single user question",
+     "correct": false,
+     "explanation": "That's a user prompt."
+    },
+    {
+     "id": "c",
+     "text": "A password",
+     "correct": false,
+     "explanation": "Not this meaning."
+    },
+    {
+     "id": "d",
+     "text": "A computer error",
+     "correct": false,
+     "explanation": "Not this meaning."
+    }
+   ],
+   "module": 3
+  },
+  {
+   "id": "q15",
+   "type": "single",
+   "prompt": "Why include examples in a prompt?",
+   "options": [
+    {
+     "id": "a",
+     "text": "They make it slower",
+     "correct": false,
+     "explanation": "Not the purpose."
+    },
+    {
+     "id": "b",
+     "text": "They show the AI the style and structure you want",
+     "correct": true,
+     "explanation": "Correct: they show the AI the style and structure you want."
+    },
+    {
+     "id": "c",
+     "text": "They replace the task",
+     "correct": false,
+     "explanation": "The task is still needed."
+    },
+    {
+     "id": "d",
+     "text": "They're required",
+     "correct": false,
+     "explanation": "Optional but powerful."
+    }
+   ],
+   "module": 3
+  },
+  {
+   "id": "q16",
+   "type": "multi",
+   "prompt": "Which are core business prompt patterns? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Guessing prices",
+     "correct": false,
+     "explanation": "No. Prices come from data."
+    },
+    {
+     "id": "b",
+     "text": "Drafting",
+     "correct": true,
+     "explanation": "Yes: drafting belongs here."
+    },
+    {
+     "id": "c",
+     "text": "Classifying",
+     "correct": true,
+     "explanation": "Yes: classifying belongs here."
+    },
+    {
+     "id": "d",
+     "text": "Summarising",
+     "correct": true,
+     "explanation": "Yes: summarising belongs here."
+    }
+   ],
+   "module": 3
+  },
+  {
+   "id": "q17",
+   "type": "single",
+   "prompt": "What makes a client prompt library useful?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Only prompts in technical language",
+     "correct": false,
+     "explanation": "Staff need plain English."
+    },
+    {
+     "id": "b",
+     "text": "One giant prompt for everything",
+     "correct": false,
+     "explanation": "Hard to use and test."
+    },
+    {
+     "id": "c",
+     "text": "Tested templates with [fields] for common tasks in the firm's voice",
+     "correct": true,
+     "explanation": "Correct: tested templates with [fields] for common tasks in the firm's voice."
+    },
+    {
+     "id": "d",
+     "text": "Prompts nobody has tested",
+     "correct": false,
+     "explanation": "Untested prompts are unreliable."
+    }
+   ],
+   "module": 3
+  },
+  {
+   "id": "q18",
+   "type": "single",
+   "prompt": "What's a trigger?",
+   "options": [
+    {
+     "id": "a",
+     "text": "An error",
+     "correct": false,
+     "explanation": "Not this meaning."
+    },
+    {
+     "id": "b",
+     "text": "The event that starts an automation",
+     "correct": true,
+     "explanation": "Correct: the event that starts an automation."
+    },
+    {
+     "id": "c",
+     "text": "A type of AI model",
+     "correct": false,
+     "explanation": "Not this meaning."
+    },
+    {
+     "id": "d",
+     "text": "The last step",
+     "correct": false,
+     "explanation": "That's an action."
+    }
+   ],
+   "module": 4
+  },
+  {
+   "id": "q19",
+   "type": "single",
+   "prompt": "What's a webhook?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A password manager",
+     "correct": false,
+     "explanation": "Not this meaning."
+    },
+    {
+     "id": "b",
+     "text": "A type of spam",
+     "correct": false,
+     "explanation": "Not this meaning."
+    },
+    {
+     "id": "c",
+     "text": "A web address that receives data instantly when something happens",
+     "correct": true,
+     "explanation": "Correct: a web address that receives data instantly when something happens."
+    },
+    {
+     "id": "d",
+     "text": "A fishing tool",
+     "correct": false,
+     "explanation": "Not this meaning."
+    }
+   ],
+   "module": 4
+  },
+  {
+   "id": "q20",
+   "type": "single",
+   "prompt": "Why use low temperature for classification steps?",
+   "options": [
+    {
+     "id": "a",
+     "text": "To save electricity",
+     "correct": false,
+     "explanation": "Not related."
+    },
+    {
+     "id": "b",
+     "text": "To make it creative",
+     "correct": false,
+     "explanation": "That's higher temperature."
+    },
+    {
+     "id": "c",
+     "text": "It doesn't matter",
+     "correct": false,
+     "explanation": "It affects consistency."
+    },
+    {
+     "id": "d",
+     "text": "For consistent, predictable outputs",
+     "correct": true,
+     "explanation": "Correct: for consistent, predictable outputs."
+    }
+   ],
+   "module": 4
+  },
+  {
+   "id": "q21",
+   "type": "scenario",
+   "scenario": "An AI step fails while processing a customer enquiry.",
+   "prompt": "What should the automation do?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Retry forever",
+     "correct": false,
+     "explanation": "Burns credits and still loses time."
+    },
+    {
+     "id": "b",
+     "text": "Forward the original enquiry to a person and alert them",
+     "correct": true,
+     "explanation": "Correct. Never lose an enquiry."
+    },
+    {
+     "id": "c",
+     "text": "Send the error to the customer",
+     "correct": false,
+     "explanation": "Unprofessional."
+    },
+    {
+     "id": "d",
+     "text": "Drop it silently",
+     "correct": false,
+     "explanation": "Lost enquiries lose work."
+    }
+   ],
+   "module": 4
+  },
+  {
+   "id": "q22",
+   "type": "multi",
+   "prompt": "Which are reliability features? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Error handlers",
+     "correct": true,
+     "explanation": "Yes: error handlers belongs here."
+    },
+    {
+     "id": "b",
+     "text": "Removing all testing",
+     "correct": false,
+     "explanation": "No. Testing is essential."
+    },
+    {
+     "id": "c",
+     "text": "Human approval steps",
+     "correct": true,
+     "explanation": "Yes: human approval steps belongs here."
+    },
+    {
+     "id": "d",
+     "text": "Logging",
+     "correct": true,
+     "explanation": "Yes: logging belongs here."
+    }
+   ],
+   "module": 4
+  },
+  {
+   "id": "q23",
+   "type": "single",
+   "prompt": "What should you mostly do in a discovery meeting?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Build automations live",
+     "correct": false,
+     "explanation": "That comes later."
+    },
+    {
+     "id": "b",
+     "text": "Listen and ask open questions about how work flows and where it hurts",
+     "correct": true,
+     "explanation": "Correct: listen and ask open questions about how work flows and where it hurts."
+    },
+    {
+     "id": "c",
+     "text": "Pitch your products",
+     "correct": false,
+     "explanation": "Too early."
+    },
+    {
+     "id": "d",
+     "text": "Explain how AI works",
+     "correct": false,
+     "explanation": "Not the focus."
+    }
+   ],
+   "module": 5
+  },
+  {
+   "id": "q24",
+   "type": "single",
+   "prompt": "In a swimlane map, what do lane crossings show?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Errors in the drawing",
+     "correct": false,
+     "explanation": "They're expected."
+    },
+    {
+     "id": "b",
+     "text": "The end",
+     "correct": false,
+     "explanation": "Not what they show."
+    },
+    {
+     "id": "c",
+     "text": "Handoffs, where work often waits or is retyped",
+     "correct": true,
+     "explanation": "Correct: handoffs, where work often waits or is retyped."
+    },
+    {
+     "id": "d",
+     "text": "AI steps",
+     "correct": false,
+     "explanation": "Not what they show."
+    }
+   ],
+   "module": 5
+  },
+  {
+   "id": "q25",
+   "type": "multi",
+   "prompt": "Which are the five AI-shaped criteria? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Requiring a licensed professional's judgement",
+     "correct": false,
+     "explanation": "No. That's a reason for caution."
+    },
+    {
+     "id": "b",
+     "text": "Repetitive and high-volume",
+     "correct": true,
+     "explanation": "Yes: repetitive and high-volume belongs here."
+    },
+    {
+     "id": "c",
+     "text": "Rule-based and delay-sensitive",
+     "correct": true,
+     "explanation": "Yes: rule-based and delay-sensitive belongs here."
+    },
+    {
+     "id": "d",
+     "text": "Text-heavy",
+     "correct": true,
+     "explanation": "Yes: text-heavy belongs here."
+    }
+   ],
+   "module": 5
+  },
+  {
+   "id": "q26",
+   "type": "single",
+   "prompt": "Which quadrant should usually be tackled first?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Big bets first",
+     "correct": false,
+     "explanation": "Build trust with quick wins first."
+    },
+    {
+     "id": "b",
+     "text": "Low impact, hard",
+     "correct": false,
+     "explanation": "Usually avoid."
+    },
+    {
+     "id": "c",
+     "text": "Whatever is newest",
+     "correct": false,
+     "explanation": "Not a prioritisation method."
+    },
+    {
+     "id": "d",
+     "text": "Quick wins: high impact, high ease",
+     "correct": true,
+     "explanation": "Correct: quick wins: high impact, high ease."
+    }
+   ],
+   "module": 5
+  },
+  {
+   "id": "q27",
+   "type": "single",
+   "prompt": "What makes a discovery report get read?",
+   "options": [
+    {
+     "id": "a",
+     "text": "No recommendations",
+     "correct": false,
+     "explanation": "Owners want a clear next step."
+    },
+    {
+     "id": "b",
+     "text": "Full of jargon",
+     "correct": false,
+     "explanation": "Confuses owners."
+    },
+    {
+     "id": "c",
+     "text": "Long and technical",
+     "correct": false,
+     "explanation": "Won't be read."
+    },
+    {
+     "id": "d",
+     "text": "Short, in the client's words, with the top few opportunities, costs and payback",
+     "correct": true,
+     "explanation": "Correct: short, in the client's words, with the top few opportunities, costs and payback."
+    }
+   ],
+   "module": 5
+  },
+  {
+   "id": "q28",
+   "type": "single",
+   "prompt": "Where should quote prices come from?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Competitors",
+     "correct": false,
+     "explanation": "Not this firm's costs."
+    },
+    {
+     "id": "b",
+     "text": "The customer",
+     "correct": false,
+     "explanation": "Not how quoting works."
+    },
+    {
+     "id": "c",
+     "text": "The client's own price list or estimating tool, checked by the owner",
+     "correct": true,
+     "explanation": "Correct: the client's own price list or estimating tool, checked by the owner."
+    },
+    {
+     "id": "d",
+     "text": "The AI's general knowledge",
+     "correct": false,
+     "explanation": "Unreliable."
+    }
+   ],
+   "module": 6
+  },
+  {
+   "id": "q29",
+   "type": "single",
+   "prompt": "What's review gating?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Deleting reviews",
+     "correct": false,
+     "explanation": "Different issue."
+    },
+    {
+     "id": "b",
+     "text": "A garden feature",
+     "correct": false,
+     "explanation": "Not this meaning."
+    },
+    {
+     "id": "c",
+     "text": "Only asking customers you expect to be happy for reviews",
+     "correct": true,
+     "explanation": "Correct. Avoid it."
+    },
+    {
+     "id": "d",
+     "text": "Replying to reviews",
+     "correct": false,
+     "explanation": "That's good practice."
+    }
+   ],
+   "module": 6
+  },
+  {
+   "id": "q30",
+   "type": "single",
+   "prompt": "Who decides VAT treatment and tax questions for a client?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The client's accountant or bookkeeper",
+     "correct": true,
+     "explanation": "Correct: the client's accountant or bookkeeper."
+    },
+    {
+     "id": "b",
+     "text": "The customer",
+     "correct": false,
+     "explanation": "Not their role."
+    },
+    {
+     "id": "c",
+     "text": "The consultant",
+     "correct": false,
+     "explanation": "Outside your role."
+    },
+    {
+     "id": "d",
+     "text": "The AI",
+     "correct": false,
+     "explanation": "Not reliable or responsible."
+    }
+   ],
+   "module": 6
+  },
+  {
+   "id": "q31",
+   "type": "single",
+   "prompt": "What's AI's role in RAMS?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Replacing site visits",
+     "correct": false,
+     "explanation": "Site knowledge is essential."
+    },
+    {
+     "id": "b",
+     "text": "Producing signed final documents",
+     "correct": false,
+     "explanation": "Unsafe: a competent person must sign."
+    },
+    {
+     "id": "c",
+     "text": "Nothing",
+     "correct": false,
+     "explanation": "It's a useful drafting aid."
+    },
+    {
+     "id": "d",
+     "text": "Drafting from templates for a competent person to assess and sign off",
+     "correct": true,
+     "explanation": "Correct: drafting from templates for a competent person to assess and sign off."
+    }
+   ],
+   "module": 6
+  },
+  {
+   "id": "q32",
+   "type": "single",
+   "prompt": "Which email automation action is never acceptable?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Auto-deleting emails",
+     "correct": true,
+     "explanation": "Correct. Label or move instead."
+    },
+    {
+     "id": "b",
+     "text": "Creating drafts",
+     "correct": false,
+     "explanation": "That's safe with review."
+    },
+    {
+     "id": "c",
+     "text": "Applying labels",
+     "correct": false,
+     "explanation": "That's safe."
+    },
+    {
+     "id": "d",
+     "text": "Logging subjects",
+     "correct": false,
+     "explanation": "That's safe."
+    }
+   ],
+   "module": 6
+  },
+  {
+   "id": "q33",
+   "type": "single",
+   "prompt": "What's the first thing to check for most sector clients?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The sector software they already pay for and its unused features",
+     "correct": true,
+     "explanation": "Correct: the sector software they already pay for and its unused features."
+    },
+    {
+     "id": "b",
+     "text": "Their competitors' logos",
+     "correct": false,
+     "explanation": "Not relevant."
+    },
+    {
+     "id": "c",
+     "text": "Nothing",
+     "correct": false,
+     "explanation": "Always check existing tools."
+    },
+    {
+     "id": "d",
+     "text": "Their office layout",
+     "correct": false,
+     "explanation": "Not relevant."
+    }
+   ],
+   "module": 7
+  },
+  {
+   "id": "q34",
+   "type": "single",
+   "prompt": "Which sector has a hard line on AI answering allergen questions?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Accountancy",
+     "correct": false,
+     "explanation": "Not relevant."
+    },
+    {
+     "id": "b",
+     "text": "Roofing",
+     "correct": false,
+     "explanation": "Not relevant."
+    },
+    {
+     "id": "c",
+     "text": "Hospitality",
+     "correct": true,
+     "explanation": "Correct: hospitality."
+    },
+    {
+     "id": "d",
+     "text": "Retail clothing",
+     "correct": false,
+     "explanation": "Not the main concern."
+    }
+   ],
+   "module": 7
+  },
+  {
+   "id": "q35",
+   "type": "single",
+   "prompt": "What must AI never do in property listings?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Invent features not in the agent's notes",
+     "correct": true,
+     "explanation": "Correct: invent features not in the agent's notes."
+    },
+    {
+     "id": "b",
+     "text": "Suggest headlines",
+     "correct": false,
+     "explanation": "Fine with checks."
+    },
+    {
+     "id": "c",
+     "text": "Fix grammar",
+     "correct": false,
+     "explanation": "That's fine."
+    },
+    {
+     "id": "d",
+     "text": "Format text",
+     "correct": false,
+     "explanation": "Formatting is fine."
+    }
+   ],
+   "module": 7
+  },
+  {
+   "id": "q36",
+   "type": "scenario",
+   "scenario": "A salon has 12 no-shows a month at £55 each.",
+   "prompt": "What's the monthly loss?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Nothing",
+     "correct": false,
+     "explanation": "Empty slots are lost income."
+    },
+    {
+     "id": "b",
+     "text": "£6,600",
+     "correct": false,
+     "explanation": "Ten times too high."
+    },
+    {
+     "id": "c",
+     "text": "£55",
+     "correct": false,
+     "explanation": "That's one appointment."
+    },
+    {
+     "id": "d",
+     "text": "£660",
+     "correct": true,
+     "explanation": "Correct: 12 × £55."
+    }
+   ],
+   "module": 7
+  },
+  {
+   "id": "q37",
+   "type": "single",
+   "prompt": "What grounds the enquiry auto-responder's replies?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Competitors' websites",
+     "correct": false,
+     "explanation": "Not this firm's facts."
+    },
+    {
+     "id": "b",
+     "text": "A one-page information sheet from the client",
+     "correct": true,
+     "explanation": "Correct: a one-page information sheet from the client."
+    },
+    {
+     "id": "c",
+     "text": "Nothing",
+     "correct": false,
+     "explanation": "Grounding is essential."
+    },
+    {
+     "id": "d",
+     "text": "The AI's imagination",
+     "correct": false,
+     "explanation": "Leads to invented offers."
+    }
+   ],
+   "module": 8
+  },
+  {
+   "id": "q38",
+   "type": "single",
+   "prompt": "What does the quote assistant write when a price is missing?",
+   "options": [
+    {
+     "id": "a",
+     "text": "£0",
+     "correct": false,
+     "explanation": "Misleading."
+    },
+    {
+     "id": "b",
+     "text": "[PRICE NEEDED]",
+     "correct": true,
+     "explanation": "Correct: [PRICE NEEDED]."
+    },
+    {
+     "id": "c",
+     "text": "Nothing",
+     "correct": false,
+     "explanation": "It must flag the gap."
+    },
+    {
+     "id": "d",
+     "text": "A guessed price",
+     "correct": false,
+     "explanation": "Never guess."
+    }
+   ],
+   "module": 8
+  },
+  {
+   "id": "q39",
+   "type": "single",
+   "prompt": "What's the most important part of a follow-up sequence?",
+   "options": [
+    {
+     "id": "a",
+     "text": "AI in every message",
+     "correct": false,
+     "explanation": "Templates are fine."
+    },
+    {
+     "id": "b",
+     "text": "Maximum number of messages",
+     "correct": false,
+     "explanation": "Annoys customers."
+    },
+    {
+     "id": "c",
+     "text": "Midnight sending",
+     "correct": false,
+     "explanation": "Poor timing."
+    },
+    {
+     "id": "d",
+     "text": "Stop conditions",
+     "correct": true,
+     "explanation": "Correct: stop conditions."
+    }
+   ],
+   "module": 8
+  },
+  {
+   "id": "q40",
+   "type": "single",
+   "prompt": "What must a knowledge assistant do when the answer isn't in the documents?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Make up a procedure",
+     "correct": false,
+     "explanation": "Dangerous."
+    },
+    {
+     "id": "b",
+     "text": "Say it can't find it and point to a person",
+     "correct": true,
+     "explanation": "Correct: say it can't find it and point to a person."
+    },
+    {
+     "id": "c",
+     "text": "Guess",
+     "correct": false,
+     "explanation": "Undermines trust and safety."
+    },
+    {
+     "id": "d",
+     "text": "Crash",
+     "correct": false,
+     "explanation": "Not acceptable."
+    }
+   ],
+   "module": 8
+  },
+  {
+   "id": "q41",
+   "type": "single",
+   "prompt": "In the weekly report, who does the maths?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Nobody",
+     "correct": false,
+     "explanation": "Figures must be calculated."
+    },
+    {
+     "id": "b",
+     "text": "The customer",
+     "correct": false,
+     "explanation": "Not involved."
+    },
+    {
+     "id": "c",
+     "text": "The spreadsheet; AI only explains",
+     "correct": true,
+     "explanation": "Correct: the spreadsheet; AI only explains."
+    },
+    {
+     "id": "d",
+     "text": "The AI",
+     "correct": false,
+     "explanation": "LLMs can make arithmetic errors."
+    }
+   ],
+   "module": 8
+  },
+  {
+   "id": "q42",
+   "type": "single",
+   "prompt": "How should an AI receptionist introduce itself?",
+   "options": [
+    {
+     "id": "a",
+     "text": "As a human receptionist",
+     "correct": false,
+     "explanation": "Misleading."
+    },
+    {
+     "id": "b",
+     "text": "Without any greeting",
+     "correct": false,
+     "explanation": "Unhelpful."
+    },
+    {
+     "id": "c",
+     "text": "As an automated assistant for the firm",
+     "correct": true,
+     "explanation": "Correct: as an automated assistant for the firm."
+    },
+    {
+     "id": "d",
+     "text": "As the owner",
+     "correct": false,
+     "explanation": "Misleading."
+    }
+   ],
+   "module": 8
+  },
+  {
+   "id": "q43",
+   "type": "single",
+   "prompt": "In a typical project, who is the data controller?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The client's business",
+     "correct": true,
+     "explanation": "Correct: the client's business."
+    },
+    {
+     "id": "b",
+     "text": "The AI provider",
+     "correct": false,
+     "explanation": "Usually a processor."
+    },
+    {
+     "id": "c",
+     "text": "The ICO",
+     "correct": false,
+     "explanation": "The regulator."
+    },
+    {
+     "id": "d",
+     "text": "The consultant",
+     "correct": false,
+     "explanation": "Usually a processor."
+    }
+   ],
+   "module": 9
+  },
+  {
+   "id": "q44",
+   "type": "single",
+   "prompt": "Which lawful basis usually covers replying to a customer's own enquiry?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Vital interests",
+     "correct": false,
+     "explanation": "Life-or-death only."
+    },
+    {
+     "id": "b",
+     "text": "Public task",
+     "correct": false,
+     "explanation": "For public bodies."
+    },
+    {
+     "id": "c",
+     "text": "Contract",
+     "correct": true,
+     "explanation": "Correct: contract."
+    },
+    {
+     "id": "d",
+     "text": "Consent",
+     "correct": false,
+     "explanation": "Not needed for their own request."
+    }
+   ],
+   "module": 9
+  },
+  {
+   "id": "q45",
+   "type": "single",
+   "prompt": "What must exist between a controller and each processor?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Nothing",
+     "correct": false,
+     "explanation": "Required by UK GDPR."
+    },
+    {
+     "id": "b",
+     "text": "A social media connection",
+     "correct": false,
+     "explanation": "Not relevant."
+    },
+    {
+     "id": "c",
+     "text": "A written data processing agreement",
+     "correct": true,
+     "explanation": "Correct: a written data processing agreement."
+    },
+    {
+     "id": "d",
+     "text": "A verbal agreement",
+     "correct": false,
+     "explanation": "Must be written."
+    }
+   ],
+   "module": 9
+  },
+  {
+   "id": "q46",
+   "type": "multi",
+   "prompt": "Which are good security practices? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "MFA on every account",
+     "correct": true,
+     "explanation": "Yes: mFA on every account belongs here."
+    },
+    {
+     "id": "b",
+     "text": "Building on the client's own accounts",
+     "correct": true,
+     "explanation": "Yes: building on the client's own accounts belongs here."
+    },
+    {
+     "id": "c",
+     "text": "One named API key per build with a spending cap",
+     "correct": true,
+     "explanation": "Yes: one named API key per build with a spending cap belongs here."
+    },
+    {
+     "id": "d",
+     "text": "Emailing API keys to the client",
+     "correct": false,
+     "explanation": "No. Insecure."
+    }
+   ],
+   "module": 9
+  },
+  {
+   "id": "q47",
+   "type": "single",
+   "prompt": "What oversight suits red outputs like legal or safety content?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Spot checks",
+     "correct": false,
+     "explanation": "Not enough."
+    },
+    {
+     "id": "b",
+     "text": "Fully automatic",
+     "correct": false,
+     "explanation": "Unsafe for high-risk content."
+    },
+    {
+     "id": "c",
+     "text": "No AI or human",
+     "correct": false,
+     "explanation": "Not workable."
+    },
+    {
+     "id": "d",
+     "text": "AI drafts only; a competent person decides and signs",
+     "correct": true,
+     "explanation": "Correct: aI drafts only; a competent person decides and signs."
+    }
+   ],
+   "module": 9
+  },
+  {
+   "id": "q48",
+   "type": "single",
+   "prompt": "Which request should you decline?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Drafting review replies for approval",
+     "correct": false,
+     "explanation": "That's fine."
+    },
+    {
+     "id": "b",
+     "text": "Asking every customer for a review",
+     "correct": false,
+     "explanation": "That's fine."
+    },
+    {
+     "id": "c",
+     "text": "Tracking review counts",
+     "correct": false,
+     "explanation": "That's fine."
+    },
+    {
+     "id": "d",
+     "text": "Writing fake reviews",
+     "correct": true,
+     "explanation": "Correct. Banned under the DMCC Act 2024."
+    }
+   ],
+   "module": 9
+  },
+  {
+   "id": "q49",
+   "type": "single",
+   "prompt": "Why measure a baseline?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Legal requirement",
+     "correct": false,
+     "explanation": "Good practice."
+    },
+    {
+     "id": "b",
+     "text": "To prove the result by comparing before and after",
+     "correct": true,
+     "explanation": "Correct: to prove the result by comparing before and after."
+    },
+    {
+     "id": "c",
+     "text": "It isn't needed",
+     "correct": false,
+     "explanation": "Results can't be shown without it."
+    },
+    {
+     "id": "d",
+     "text": "To delay the project",
+     "correct": false,
+     "explanation": "Not the purpose."
+    }
+   ],
+   "module": 10
+  },
+  {
+   "id": "q50",
+   "type": "single",
+   "prompt": "Payback period equals…",
+   "options": [
+    {
+     "id": "a",
+     "text": "Monthly benefit × 12",
+     "correct": false,
+     "explanation": "That's annual benefit."
+    },
+    {
+     "id": "b",
+     "text": "Running costs ÷ build cost",
+     "correct": false,
+     "explanation": "Not payback."
+    },
+    {
+     "id": "c",
+     "text": "Build cost × 2",
+     "correct": false,
+     "explanation": "Not payback."
+    },
+    {
+     "id": "d",
+     "text": "Build cost ÷ (monthly benefit − monthly running costs)",
+     "correct": true,
+     "explanation": "Correct: build cost ÷ (monthly benefit − monthly running costs)."
+    }
+   ],
+   "module": 10
+  },
+  {
+   "id": "q51",
+   "type": "single",
+   "prompt": "Extra jobs should be valued at…",
+   "options": [
+    {
+     "id": "a",
+     "text": "Zero",
+     "correct": false,
+     "explanation": "They have value."
+    },
+    {
+     "id": "b",
+     "text": "Turnover",
+     "correct": false,
+     "explanation": "Overstates value."
+    },
+    {
+     "id": "c",
+     "text": "Double turnover",
+     "correct": false,
+     "explanation": "Wildly overstated."
+    },
+    {
+     "id": "d",
+     "text": "Profit",
+     "correct": true,
+     "explanation": "Correct: profit."
+    }
+   ],
+   "module": 10
+  },
+  {
+   "id": "q52",
+   "type": "single",
+   "prompt": "Which case should lead the business case?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The optimistic case",
+     "correct": false,
+     "explanation": "Looks like overselling."
+    },
+    {
+     "id": "b",
+     "text": "A competitor's case",
+     "correct": false,
+     "explanation": "Not relevant."
+    },
+    {
+     "id": "c",
+     "text": "The cautious case",
+     "correct": true,
+     "explanation": "Correct: the cautious case."
+    },
+    {
+     "id": "d",
+     "text": "None",
+     "correct": false,
+     "explanation": "Show figures."
+    }
+   ],
+   "module": 10
+  },
+  {
+   "id": "q53",
+   "type": "single",
+   "prompt": "Which rung of the offer ladder pays for your thinking and produces the business case?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Training",
+     "correct": false,
+     "explanation": "That's later."
+    },
+    {
+     "id": "b",
+     "text": "Free call",
+     "correct": false,
+     "explanation": "That's a short intro."
+    },
+    {
+     "id": "c",
+     "text": "Paid discovery",
+     "correct": true,
+     "explanation": "Correct: paid discovery."
+    },
+    {
+     "id": "d",
+     "text": "Retainer",
+     "correct": false,
+     "explanation": "That's ongoing support."
+    }
+   ],
+   "module": 11
+  },
+  {
+   "id": "q54",
+   "type": "single",
+   "prompt": "How should scope changes be handled?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Invoiced without warning",
+     "correct": false,
+     "explanation": "Causes disputes."
+    },
+    {
+     "id": "b",
+     "text": "Done free",
+     "correct": false,
+     "explanation": "Scope creep."
+    },
+    {
+     "id": "c",
+     "text": "Like site variations: written, priced and agreed first",
+     "correct": true,
+     "explanation": "Correct: like site variations: written, priced and agreed first."
+    },
+    {
+     "id": "d",
+     "text": "Ignored",
+     "correct": false,
+     "explanation": "Causes disputes."
+    }
+   ],
+   "module": 11
+  },
+  {
+   "id": "q55",
+   "type": "single",
+   "prompt": "When asked for a discount, the best approach is…",
+   "options": [
+    {
+     "id": "a",
+     "text": "Walk out",
+     "correct": false,
+     "explanation": "Too abrupt."
+    },
+    {
+     "id": "b",
+     "text": "Cut testing",
+     "correct": false,
+     "explanation": "Creates risk."
+    },
+    {
+     "id": "c",
+     "text": "Halve the price",
+     "correct": false,
+     "explanation": "Devalues your work."
+    },
+    {
+     "id": "d",
+     "text": "Reduce scope, not quality or rate",
+     "correct": true,
+     "explanation": "Correct: reduce scope, not quality or rate."
+    }
+   ],
+   "module": 11
+  },
+  {
+   "id": "q56",
+   "type": "single",
+   "prompt": "What's LACE?",
+   "options": [
+    {
+     "id": "a",
+     "text": "List, Attach, Copy, Email",
+     "correct": false,
+     "explanation": "Not the method."
+    },
+    {
+     "id": "b",
+     "text": "Lead, Argue, Close, Exit",
+     "correct": false,
+     "explanation": "Not the method."
+    },
+    {
+     "id": "c",
+     "text": "Learn, Ask, Charge, End",
+     "correct": false,
+     "explanation": "Not the method."
+    },
+    {
+     "id": "d",
+     "text": "Listen, Acknowledge, Clarify, Evidence",
+     "correct": true,
+     "explanation": "Correct: listen, Acknowledge, Clarify, Evidence."
+    }
+   ],
+   "module": 12
+  },
+  {
+   "id": "q57",
+   "type": "single",
+   "prompt": "Under PECR, who should you avoid cold-emailing without consent?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Limited companies' role addresses",
+     "correct": false,
+     "explanation": "Generally allowed with an opt-out."
+    },
+    {
+     "id": "b",
+     "text": "Sole traders and ordinary partnerships",
+     "correct": true,
+     "explanation": "Correct; they're treated like individuals."
+    },
+    {
+     "id": "c",
+     "text": "Nobody",
+     "correct": false,
+     "explanation": "Rules apply."
+    },
+    {
+     "id": "d",
+     "text": "Everyone",
+     "correct": false,
+     "explanation": "Corporate subscribers can be contacted with conditions."
+    }
+   ],
+   "module": 12
+  },
+  {
+   "id": "q58",
+   "type": "single",
+   "prompt": "What's the most persuasive part of a first sales call?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Industry statistics",
+     "correct": false,
+     "explanation": "Often met with suspicion."
+    },
+    {
+     "id": "b",
+     "text": "Pressure to sign today",
+     "correct": false,
+     "explanation": "Loses trust."
+    },
+    {
+     "id": "c",
+     "text": "A short demo using the prospect's own example",
+     "correct": true,
+     "explanation": "Correct: a short demo using the prospect's own example."
+    },
+    {
+     "id": "d",
+     "text": "A long explanation of AI",
+     "correct": false,
+     "explanation": "Rarely persuasive."
+    }
+   ],
+   "module": 12
+  },
+  {
+   "id": "q59",
+   "type": "single",
+   "prompt": "What are the four delivery stages?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Kickoff, build, test, handover",
+     "correct": true,
+     "explanation": "Correct: kickoff, build, test, handover."
+    },
+    {
+     "id": "b",
+     "text": "Sell, invoice, forget, repeat",
+     "correct": false,
+     "explanation": "Not delivery."
+    },
+    {
+     "id": "c",
+     "text": "Discovery, proposal, price, close",
+     "correct": false,
+     "explanation": "Sales stages."
+    },
+    {
+     "id": "d",
+     "text": "Plan, launch, hope, fix",
+     "correct": false,
+     "explanation": "No testing gate."
+    }
+   ],
+   "module": 13
+  },
+  {
+   "id": "q60",
+   "type": "single",
+   "prompt": "What keeps retainers renewing?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Silence when nothing breaks",
+     "correct": false,
+     "explanation": "Value becomes invisible."
+    },
+    {
+     "id": "b",
+     "text": "Raising prices monthly",
+     "correct": false,
+     "explanation": "Unsettling."
+    },
+    {
+     "id": "c",
+     "text": "A short monthly report with the client's own figures",
+     "correct": true,
+     "explanation": "Correct: a short monthly report with the client's own figures."
+    },
+    {
+     "id": "d",
+     "text": "Long technical logs",
+     "correct": false,
+     "explanation": "Too detailed."
+    }
+   ],
+   "module": 13
+  }
+ ]
+}

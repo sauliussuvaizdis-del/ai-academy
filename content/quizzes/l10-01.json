@@ -10,21 +10,21 @@
    "options": [
     {
      "id": "a",
-     "text": "Before building anything",
-     "correct": true,
-     "explanation": "Correct: before building anything."
-    },
-    {
-     "id": "b",
      "text": "After go-live",
      "correct": false,
      "explanation": "Then you can't compare."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Never",
      "correct": false,
      "explanation": "You can't prove results without it."
+    },
+    {
+     "id": "c",
+     "text": "Before building anything",
+     "correct": true,
+     "explanation": "Correct: before building anything."
     },
     {
      "id": "d",
@@ -47,21 +47,21 @@
     },
     {
      "id": "b",
+     "text": "They shouldn't be counted",
+     "correct": false,
+     "explanation": "They often matter most, valued cautiously."
+    },
+    {
+     "id": "c",
      "text": "At turnover",
      "correct": false,
      "explanation": "Overstates the benefit."
     },
     {
-     "id": "c",
+     "id": "d",
      "text": "At the highest job value ever",
      "correct": false,
      "explanation": "Unrealistic."
-    },
-    {
-     "id": "d",
-     "text": "They shouldn't be counted",
-     "correct": false,
-     "explanation": "They often matter most, valued cautiously."
     }
    ]
   },
@@ -72,27 +72,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Phone call logs",
-     "correct": true,
-     "explanation": "Yes. No extra work."
+     "text": "A detailed daily timesheet for six months",
+     "correct": false,
+     "explanation": "No. Nobody keeps it up."
     },
     {
      "id": "b",
-     "text": "Tally sheets for two weeks",
-     "correct": true,
-     "explanation": "Yes. Seconds per task."
-    },
-    {
-     "id": "c",
      "text": "Sampling five typical tasks",
      "correct": true,
      "explanation": "Yes: sampling five typical tasks belongs here."
     },
     {
+     "id": "c",
+     "text": "Tally sheets for two weeks",
+     "correct": true,
+     "explanation": "Yes. Seconds per task."
+    },
+    {
      "id": "d",
-     "text": "A detailed daily timesheet for six months",
-     "correct": false,
-     "explanation": "No. Nobody keeps it up."
+     "text": "Phone call logs",
+     "correct": true,
+     "explanation": "Yes. No extra work."
     }
    ]
   },
@@ -104,21 +104,21 @@
    "options": [
     {
      "id": "a",
-     "text": "£1,000",
-     "correct": true,
-     "explanation": "Correct: 20 × 0.5 × 0.25 × £400."
-    },
-    {
-     "id": "b",
      "text": "£8,000",
      "correct": false,
      "explanation": "That's 20 × £400 with no adjustments."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "£4,000",
      "correct": false,
      "explanation": "Missing the conversion factor."
+    },
+    {
+     "id": "c",
+     "text": "£1,000",
+     "correct": true,
+     "explanation": "Correct: 20 × 0.5 × 0.25 × £400."
     },
     {
      "id": "d",
@@ -147,15 +147,15 @@
     },
     {
      "id": "c",
-     "text": "5 times",
-     "correct": false,
-     "explanation": "Far too high."
-    },
-    {
-     "id": "d",
      "text": "0.5 times",
      "correct": false,
      "explanation": "Too low: on-costs add to salary, not reduce it."
+    },
+    {
+     "id": "d",
+     "text": "5 times",
+     "correct": false,
+     "explanation": "Far too high."
     }
    ]
   }

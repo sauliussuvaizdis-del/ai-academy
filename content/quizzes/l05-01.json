@@ -41,9 +41,9 @@
    "options": [
     {
      "id": "a",
-     "text": "Ask the owner to describe their process in general",
+     "text": "Read their website",
      "correct": false,
-     "explanation": "People describe their intended process in general terms, not what actually happens."
+     "explanation": "Useful preparation, but it won't show the internal workflow."
     },
     {
      "id": "b",
@@ -53,9 +53,9 @@
     },
     {
      "id": "c",
-     "text": "Read their website",
+     "text": "Ask the owner to describe their process in general",
      "correct": false,
-     "explanation": "Useful preparation, but it won't show the internal workflow."
+     "explanation": "People describe their intended process in general terms, not what actually happens."
     },
     {
      "id": "d",
@@ -72,15 +72,15 @@
    "options": [
     {
      "id": "a",
-     "text": "'Shall I build you an AI quoting tool?'",
-     "correct": false,
-     "explanation": "That's pitching before you understand the problem."
-    },
-    {
-     "id": "b",
      "text": "'How often? How long each time? What does it cost when it goes wrong?'",
      "correct": true,
      "explanation": "Correct. Quantify the pain in time and money."
+    },
+    {
+     "id": "b",
+     "text": "'Everyone finds quoting a pain'",
+     "correct": false,
+     "explanation": "Dismissive, and it gathers no information."
     },
     {
      "id": "c",
@@ -90,9 +90,9 @@
     },
     {
      "id": "d",
-     "text": "'Everyone finds quoting a pain'",
+     "text": "'Shall I build you an AI quoting tool?'",
      "correct": false,
-     "explanation": "Dismissive, and it gathers no information."
+     "explanation": "That's pitching before you understand the problem."
     }
    ]
   },
@@ -103,27 +103,27 @@
    "options": [
     {
      "id": "a",
-     "text": "'I do them on Sunday nights'",
+     "text": "'We keep it all on sticky notes'",
      "correct": true,
-     "explanation": "Yes. Time words point to owner hours being lost."
+     "explanation": "Yes. Workarounds show where the system is missing."
     },
     {
      "id": "b",
-     "text": "'They went with someone else'",
-     "correct": true,
-     "explanation": "Yes. Loss words point to revenue at risk."
-    },
-    {
-     "id": "c",
      "text": "'Only Sarah knows how'",
      "correct": true,
      "explanation": "Yes. Fear words reveal a single point of failure."
     },
     {
-     "id": "d",
-     "text": "'We keep it all on sticky notes'",
+     "id": "c",
+     "text": "'They went with someone else'",
      "correct": true,
-     "explanation": "Yes. Workarounds show where the system is missing."
+     "explanation": "Yes. Loss words point to revenue at risk."
+    },
+    {
+     "id": "d",
+     "text": "'I do them on Sunday nights'",
+     "correct": true,
+     "explanation": "Yes. Time words point to owner hours being lost."
     }
    ]
   },
@@ -134,21 +134,21 @@
    "options": [
     {
      "id": "a",
+     "text": "With a live demo of every tool you know",
+     "correct": false,
+     "explanation": "That turns discovery into a sales pitch."
+    },
+    {
+     "id": "b",
      "text": "With a signed contract for a full build",
      "correct": false,
      "explanation": "Too early. The report comes first."
     },
     {
-     "id": "b",
+     "id": "c",
      "text": "With a playback of what you heard, a dated next step, and a request for real examples to test with",
      "correct": true,
      "explanation": "Correct, this is the right answer."
-    },
-    {
-     "id": "c",
-     "text": "With a live demo of every tool you know",
-     "correct": false,
-     "explanation": "That turns discovery into a sales pitch."
     },
     {
      "id": "d",

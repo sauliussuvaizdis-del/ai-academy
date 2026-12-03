@@ -1,32 +1,163 @@
-{ "id": "l06-05", "title": "Lesson 6.5 quiz", "kind": "lesson", "questions": [
- { "id": "q1", "type": "single", "prompt": "Who should make tax, VAT and accounting-treatment decisions?",
+{
+ "id": "l06-05",
+ "title": "Lesson 6.5 quiz",
+ "kind": "lesson",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "Who should make tax, VAT and accounting-treatment decisions?",
    "options": [
-    { "id": "a", "text": "The client's accountant or bookkeeper", "correct": true, "explanation": "Correct. Stay in your lane, and involve them early." },
-    { "id": "b", "text": "The AI consultant", "correct": false, "explanation": "That's outside your role and expertise." },
-    { "id": "c", "text": "An AI assistant on its own", "correct": false, "explanation": "AI answers on tax must be checked by an adviser." },
-    { "id": "d", "text": "The customer", "correct": false, "explanation": "Not their responsibility." } ] },
- { "id": "q2", "type": "single", "prompt": "Under the Late Payment of Commercial Debts (Interest) Act 1998, what can a business usually claim on a late business-to-business invoice?",
+    {
+     "id": "a",
+     "text": "The AI consultant",
+     "correct": false,
+     "explanation": "That's outside your role and expertise."
+    },
+    {
+     "id": "b",
+     "text": "The customer",
+     "correct": false,
+     "explanation": "Not their responsibility."
+    },
+    {
+     "id": "c",
+     "text": "An AI assistant on its own",
+     "correct": false,
+     "explanation": "AI answers on tax must be checked by an adviser."
+    },
+    {
+     "id": "d",
+     "text": "The client's accountant or bookkeeper",
+     "correct": true,
+     "explanation": "Correct. Stay in your lane, and involve them early."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "Under the Late Payment of Commercial Debts (Interest) Act 1998, what can a business usually claim on a late business-to-business invoice?",
    "options": [
-    { "id": "a", "text": "Statutory interest at 8% above the Bank of England base rate, plus fixed compensation of £40, £70 or £100 depending on the debt", "correct": true, "explanation": "Correct, for business-to-business debts. Check gov.uk for current rules." },
-    { "id": "b", "text": "Whatever amount they choose", "correct": false, "explanation": "The amounts are set out in law." },
-    { "id": "c", "text": "Nothing", "correct": false, "explanation": "The Act provides interest and compensation." },
-    { "id": "d", "text": "The same rules for homeowners", "correct": false, "explanation": "The Act covers business-to-business debts, not consumers." } ] },
- { "id": "q3", "type": "single", "prompt": "From April 2027, which sole traders and landlords need to use Making Tax Digital for Income Tax?",
+    {
+     "id": "a",
+     "text": "Statutory interest at 8% above the Bank of England base rate, plus fixed compensation of £40, £70 or £100 depending on the debt",
+     "correct": true,
+     "explanation": "Correct, for business-to-business debts. Check gov.uk for current rules."
+    },
+    {
+     "id": "b",
+     "text": "Whatever amount they choose",
+     "correct": false,
+     "explanation": "The amounts are set out in law."
+    },
+    {
+     "id": "c",
+     "text": "Nothing",
+     "correct": false,
+     "explanation": "The Act provides interest and compensation."
+    },
+    {
+     "id": "d",
+     "text": "The same rules for homeowners",
+     "correct": false,
+     "explanation": "The Act covers business-to-business debts, not consumers."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "single",
+   "prompt": "From April 2027, which sole traders and landlords need to use Making Tax Digital for Income Tax?",
    "options": [
-    { "id": "a", "text": "Those with qualifying income over £30,000", "correct": true, "explanation": "Correct. It's over £50,000 from April 2026 and over £20,000 from April 2028." },
-    { "id": "b", "text": "Only limited companies", "correct": false, "explanation": "MTD for Income Tax applies to sole traders and landlords." },
-    { "id": "c", "text": "Everyone, regardless of income", "correct": false, "explanation": "There are income thresholds." },
-    { "id": "d", "text": "Nobody", "correct": false, "explanation": "It's being phased in from 2026." } ] },
- { "id": "q4", "type": "scenario", "scenario": "A roofer invoices about 3 weeks after finishing each job.", "prompt": "What's the quickest cash-flow improvement?",
+    {
+     "id": "a",
+     "text": "Everyone, regardless of income",
+     "correct": false,
+     "explanation": "There are income thresholds."
+    },
+    {
+     "id": "b",
+     "text": "Nobody",
+     "correct": false,
+     "explanation": "It's being phased in from 2026."
+    },
+    {
+     "id": "c",
+     "text": "Only limited companies",
+     "correct": false,
+     "explanation": "MTD for Income Tax applies to sole traders and landlords."
+    },
+    {
+     "id": "d",
+     "text": "Those with qualifying income over £30,000",
+     "correct": true,
+     "explanation": "Correct. It's over £50,000 from April 2026 and over £20,000 from April 2028."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "scenario",
+   "scenario": "A roofer invoices about 3 weeks after finishing each job.",
+   "prompt": "What's the quickest cash-flow improvement?",
    "options": [
-    { "id": "a", "text": "Job marked complete → draft invoice created → owner checks and sends the same day", "correct": true, "explanation": "Correct. Every day of delay is a day later paid." },
-    { "id": "b", "text": "Raise prices", "correct": false, "explanation": "That doesn't fix timing." },
-    { "id": "c", "text": "Ask customers to pay in advance for everything", "correct": false, "explanation": "That isn't realistic for all jobs." },
-    { "id": "d", "text": "Buy a new accounting package", "correct": false, "explanation": "Their existing software can usually do this." } ] },
- { "id": "q5", "type": "multi", "prompt": "Which finance features are often already built into accounting software? Choose all that apply.",
+    {
+     "id": "a",
+     "text": "Job marked complete → draft invoice created → owner checks and sends the same day",
+     "correct": true,
+     "explanation": "Correct. Every day of delay is a day later paid."
+    },
+    {
+     "id": "b",
+     "text": "Buy a new accounting package",
+     "correct": false,
+     "explanation": "Their existing software can usually do this."
+    },
+    {
+     "id": "c",
+     "text": "Raise prices",
+     "correct": false,
+     "explanation": "That doesn't fix timing."
+    },
+    {
+     "id": "d",
+     "text": "Ask customers to pay in advance for everything",
+     "correct": false,
+     "explanation": "That isn't realistic for all jobs."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "multi",
+   "prompt": "Which finance features are often already built into accounting software? Choose all that apply.",
    "options": [
-    { "id": "a", "text": "Automatic invoice reminders", "correct": true, "explanation": "Yes, in Xero, QuickBooks and Sage." },
-    { "id": "b", "text": "Receipt capture (e.g. Hubdoc with Xero)", "correct": true, "explanation": "Yes, often included." },
-    { "id": "c", "text": "AI assistants for questions about the figures", "correct": true, "explanation": "Yes: JAX, Intuit Assist and Sage Copilot." },
-    { "id": "d", "text": "Free tax advice from HMRC inside the app", "correct": false, "explanation": "No. Tax advice comes from an adviser." } ] }
-]}
+    {
+     "id": "a",
+     "text": "AI assistants for questions about the figures",
+     "correct": true,
+     "explanation": "Yes: JAX, Intuit Assist and Sage Copilot."
+    },
+    {
+     "id": "b",
+     "text": "Free tax advice from HMRC inside the app",
+     "correct": false,
+     "explanation": "No. Tax advice comes from an adviser."
+    },
+    {
+     "id": "c",
+     "text": "Automatic invoice reminders",
+     "correct": true,
+     "explanation": "Yes, in Xero, QuickBooks and Sage."
+    },
+    {
+     "id": "d",
+     "text": "Receipt capture (e.g. Hubdoc with Xero)",
+     "correct": true,
+     "explanation": "Yes, often included."
+    }
+   ]
+  }
+ ]
+}

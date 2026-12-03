@@ -10,9 +10,9 @@
    "options": [
     {
      "id": "a",
-     "text": "Staff don't use them",
-     "correct": true,
-     "explanation": "Correct. Adoption matters."
+     "text": "Too much training",
+     "correct": false,
+     "explanation": "Rarely the problem."
     },
     {
      "id": "b",
@@ -22,15 +22,15 @@
     },
     {
      "id": "c",
-     "text": "Too much training",
-     "correct": false,
-     "explanation": "Rarely the problem."
-    },
-    {
-     "id": "d",
      "text": "Too many reports",
      "correct": false,
      "explanation": "Not the main reason."
+    },
+    {
+     "id": "d",
+     "text": "Staff don't use them",
+     "correct": true,
+     "explanation": "Correct. Adoption matters."
     }
    ]
   },
@@ -41,27 +41,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Show, do, check, fix",
-     "correct": true,
-     "explanation": "Correct: show, do, check, fix."
+     "text": "No training",
+     "correct": false,
+     "explanation": "Needed for adoption."
     },
     {
      "id": "b",
-     "text": "Lecture, test, certify",
-     "correct": false,
-     "explanation": "Too theoretical."
-    },
-    {
-     "id": "c",
      "text": "Email a manual",
      "correct": false,
      "explanation": "Rarely read."
     },
     {
-     "id": "d",
-     "text": "No training",
+     "id": "c",
+     "text": "Lecture, test, certify",
      "correct": false,
-     "explanation": "Needed for adoption."
+     "explanation": "Too theoretical."
+    },
+    {
+     "id": "d",
+     "text": "Show, do, check, fix",
+     "correct": true,
+     "explanation": "Correct: show, do, check, fix."
     }
    ]
   },
@@ -72,27 +72,27 @@
    "options": [
     {
      "id": "a",
-     "text": "A keen team member, often the office manager",
-     "correct": true,
-     "explanation": "Correct: a keen team member, often the office manager."
-    },
-    {
-     "id": "b",
      "text": "Only the owner",
      "correct": false,
      "explanation": "Often too busy."
     },
     {
-     "id": "c",
-     "text": "A customer",
-     "correct": false,
-     "explanation": "Not part of the team."
-    },
-    {
-     "id": "d",
+     "id": "b",
      "text": "You",
      "correct": false,
      "explanation": "You're external."
+    },
+    {
+     "id": "c",
+     "text": "A keen team member, often the office manager",
+     "correct": true,
+     "explanation": "Correct: a keen team member, often the office manager."
+    },
+    {
+     "id": "d",
+     "text": "A customer",
+     "correct": false,
+     "explanation": "Not part of the team."
     }
    ]
   },
@@ -109,15 +109,15 @@
     },
     {
      "id": "b",
-     "text": "Usage of the knowledge assistant",
-     "correct": true,
-     "explanation": "Yes: usage of the knowledge assistant belongs here."
-    },
-    {
-     "id": "c",
      "text": "Signs of people bypassing the system",
      "correct": true,
      "explanation": "Yes: signs of people bypassing the system belongs here."
+    },
+    {
+     "id": "c",
+     "text": "Usage of the knowledge assistant",
+     "correct": true,
+     "explanation": "Yes: usage of the knowledge assistant belongs here."
     },
     {
      "id": "d",
@@ -134,15 +134,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Honestly: the aim is to remove boring work; job decisions are the owner's to discuss",
-     "correct": true,
-     "explanation": "Correct: honestly: the aim is to remove boring work; job decisions are the owner's to discuss."
-    },
-    {
-     "id": "b",
      "text": "Laugh it off",
      "correct": false,
      "explanation": "Dismissive."
+    },
+    {
+     "id": "b",
+     "text": "Honestly: the aim is to remove boring work; job decisions are the owner's to discuss",
+     "correct": true,
+     "explanation": "Correct: honestly: the aim is to remove boring work; job decisions are the owner's to discuss."
     },
     {
      "id": "c",

@@ -10,9 +10,9 @@
    "options": [
     {
      "id": "a",
-     "text": "Kickoff, build, test, handover",
-     "correct": true,
-     "explanation": "Correct: kickoff, build, test, handover."
+     "text": "Discovery, proposal, price, close",
+     "correct": false,
+     "explanation": "Those are sales stages."
     },
     {
      "id": "b",
@@ -28,9 +28,9 @@
     },
     {
      "id": "d",
-     "text": "Discovery, proposal, price, close",
-     "correct": false,
-     "explanation": "Those are sales stages."
+     "text": "Kickoff, build, test, handover",
+     "correct": true,
+     "explanation": "Correct: kickoff, build, test, handover."
     }
    ]
   },
@@ -41,9 +41,9 @@
    "options": [
     {
      "id": "a",
-     "text": "So client delays are visible and don't become your problem",
-     "correct": true,
-     "explanation": "Correct: so client delays are visible and don't become your problem."
+     "text": "No reason",
+     "correct": false,
+     "explanation": "It prevents friction."
     },
     {
      "id": "b",
@@ -53,15 +53,15 @@
     },
     {
      "id": "c",
-     "text": "Legal requirement",
-     "correct": false,
-     "explanation": "Good practice."
+     "text": "So client delays are visible and don't become your problem",
+     "correct": true,
+     "explanation": "Correct: so client delays are visible and don't become your problem."
     },
     {
      "id": "d",
-     "text": "No reason",
+     "text": "Legal requirement",
      "correct": false,
-     "explanation": "It prevents friction."
+     "explanation": "Good practice."
     }
    ]
   },
@@ -72,21 +72,21 @@
    "options": [
     {
      "id": "a",
+     "text": "Customers test it live",
+     "correct": false,
+     "explanation": "Too risky."
+    },
+    {
+     "id": "b",
      "text": "The owner runs real examples themselves and signs off",
      "correct": true,
      "explanation": "Correct: the owner runs real examples themselves and signs off."
     },
     {
-     "id": "b",
+     "id": "c",
      "text": "You test alone",
      "correct": false,
      "explanation": "That's your own testing."
-    },
-    {
-     "id": "c",
-     "text": "Customers test it live",
-     "correct": false,
-     "explanation": "Too risky."
     },
     {
      "id": "d",
@@ -103,15 +103,15 @@
    "options": [
     {
      "id": "a",
-     "text": "How each automation works and how to switch it off",
-     "correct": true,
-     "explanation": "Yes: how each automation works and how to switch it off belongs here."
-    },
-    {
-     "id": "b",
      "text": "Access list, supplier register and data record",
      "correct": true,
      "explanation": "Yes: access list, supplier register and data record belongs here."
+    },
+    {
+     "id": "b",
+     "text": "How each automation works and how to switch it off",
+     "correct": true,
+     "explanation": "Yes: how each automation works and how to switch it off belongs here."
     },
     {
      "id": "c",
@@ -134,21 +134,21 @@
    "options": [
     {
      "id": "a",
+     "text": "Before testing",
+     "correct": false,
+     "explanation": "Too risky."
+    },
+    {
+     "id": "b",
      "text": "During the handover session with the owner watching",
      "correct": true,
      "explanation": "Correct: during the handover session with the owner watching."
     },
     {
-     "id": "b",
+     "id": "c",
      "text": "Secretly at midnight",
      "correct": false,
      "explanation": "No confidence-building."
-    },
-    {
-     "id": "c",
-     "text": "Before testing",
-     "correct": false,
-     "explanation": "Too risky."
     },
     {
      "id": "d",

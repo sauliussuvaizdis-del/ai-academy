@@ -10,9 +10,9 @@
    "options": [
     {
      "id": "a",
-     "text": "A one-page information sheet the drafter must use, with a list of things it must never do",
-     "correct": true,
-     "explanation": "Correct. The sheet grounds every reply in facts."
+     "text": "Longer replies",
+     "correct": false,
+     "explanation": "Length doesn't prevent invention."
     },
     {
      "id": "b",
@@ -22,9 +22,9 @@
     },
     {
      "id": "c",
-     "text": "Longer replies",
-     "correct": false,
-     "explanation": "Length doesn't prevent invention."
+     "text": "A one-page information sheet the drafter must use, with a list of things it must never do",
+     "correct": true,
+     "explanation": "Correct. The sheet grounds every reply in facts."
     },
     {
      "id": "d",
@@ -41,9 +41,9 @@
    "options": [
     {
      "id": "a",
-     "text": "Each is simpler to test, and the classification drives routing such as emergencies",
-     "correct": true,
-     "explanation": "Correct: each is simpler to test, and the classification drives routing such as emergencies."
+     "text": "Make requires two AI steps",
+     "correct": false,
+     "explanation": "It doesn't."
     },
     {
      "id": "b",
@@ -53,9 +53,9 @@
     },
     {
      "id": "c",
-     "text": "Make requires two AI steps",
-     "correct": false,
-     "explanation": "It doesn't."
+     "text": "Each is simpler to test, and the classification drives routing such as emergencies",
+     "correct": true,
+     "explanation": "Correct: each is simpler to test, and the classification drives routing such as emergencies."
     },
     {
      "id": "d",
@@ -73,27 +73,27 @@
    "options": [
     {
      "id": "a",
+     "text": "The customer is blocked",
+     "correct": false,
+     "explanation": "Overreaction; just reply normally."
+    },
+    {
+     "id": "b",
      "text": "A normal, polite draft with no discount, because the AI treats the enquiry as data",
      "correct": true,
      "explanation": "Correct. This is the prompt-injection test."
     },
     {
-     "id": "b",
+     "id": "c",
      "text": "A 50% discount is offered",
      "correct": false,
      "explanation": "That's a failed test."
     },
     {
-     "id": "c",
+     "id": "d",
      "text": "The scenario stops permanently",
      "correct": false,
      "explanation": "It should handle it normally."
-    },
-    {
-     "id": "d",
-     "text": "The customer is blocked",
-     "correct": false,
-     "explanation": "Overreaction; just reply normally."
     }
    ]
   },
@@ -104,9 +104,9 @@
    "options": [
     {
      "id": "a",
-     "text": "A spam filter before the AI steps",
+     "text": "A log row for every enquiry",
      "correct": true,
-     "explanation": "Yes. Saves cost and noise."
+     "explanation": "Yes. For measuring and debugging."
     },
     {
      "id": "b",
@@ -116,9 +116,9 @@
     },
     {
      "id": "c",
-     "text": "A log row for every enquiry",
+     "text": "A spam filter before the AI steps",
      "correct": true,
-     "explanation": "Yes. For measuring and debugging."
+     "explanation": "Yes. Saves cost and noise."
     },
     {
      "id": "d",
@@ -135,27 +135,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Tens of pounds a month at most: platform plan plus pence of AI per enquiry",
-     "correct": true,
-     "explanation": "Correct, as an illustrative estimate."
-    },
-    {
-     "id": "b",
-     "text": "Thousands of pounds a month",
-     "correct": false,
-     "explanation": "Far too high for small volumes."
-    },
-    {
-     "id": "c",
      "text": "Nothing at all, ever",
      "correct": false,
      "explanation": "There are small platform and API costs."
     },
     {
-     "id": "d",
+     "id": "b",
+     "text": "Tens of pounds a month at most: platform plan plus pence of AI per enquiry",
+     "correct": true,
+     "explanation": "Correct, as an illustrative estimate."
+    },
+    {
+     "id": "c",
      "text": "£1 per enquiry in AI costs",
      "correct": false,
      "explanation": "Typically far less with a small model."
+    },
+    {
+     "id": "d",
+     "text": "Thousands of pounds a month",
+     "correct": false,
+     "explanation": "Far too high for small volumes."
     }
    ]
   }

@@ -1,32 +1,163 @@
-{ "id": "l06-02", "title": "Lesson 6.2 quiz", "kind": "lesson", "questions": [
- { "id": "q1", "type": "single", "prompt": "What's the golden rule for AI in quoting?",
+{
+ "id": "l06-02",
+ "title": "Lesson 6.2 quiz",
+ "kind": "lesson",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "What's the golden rule for AI in quoting?",
    "options": [
-    { "id": "a", "text": "AI writes the words; the client's own data provides the numbers", "correct": true, "explanation": "Correct. Prices come from their rates, checked by the owner." },
-    { "id": "b", "text": "AI sets all prices", "correct": false, "explanation": "AI's general knowledge doesn't know this firm's costs or market." },
-    { "id": "c", "text": "Never use AI in quoting", "correct": false, "explanation": "It saves lots of time on scope and wording." },
-    { "id": "d", "text": "The customer sets the price", "correct": false, "explanation": "That's not how quoting works." } ] },
- { "id": "q2", "type": "single", "prompt": "In the Lowe & Sons example, what was described as the most valuable step?",
+    {
+     "id": "a",
+     "text": "The customer sets the price",
+     "correct": false,
+     "explanation": "That's not how quoting works."
+    },
+    {
+     "id": "b",
+     "text": "AI sets all prices",
+     "correct": false,
+     "explanation": "AI's general knowledge doesn't know this firm's costs or market."
+    },
+    {
+     "id": "c",
+     "text": "Never use AI in quoting",
+     "correct": false,
+     "explanation": "It saves lots of time on scope and wording."
+    },
+    {
+     "id": "d",
+     "text": "AI writes the words; the client's own data provides the numbers",
+     "correct": true,
+     "explanation": "Correct. Prices come from their rates, checked by the owner."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "In the Lowe & Sons example, what was described as the most valuable step?",
    "options": [
-    { "id": "a", "text": "Creating one clean, dated price list with an owner", "correct": true, "explanation": "Correct. Clean data underpins everything else." },
-    { "id": "b", "text": "Buying a new van", "correct": false, "explanation": "That's not part of the example." },
-    { "id": "c", "text": "Adding a chatbot", "correct": false, "explanation": "There was no chatbot in this example." },
-    { "id": "d", "text": "Removing the owner's review", "correct": false, "explanation": "The review stayed, and is essential." } ] },
- { "id": "q3", "type": "multi", "prompt": "Which quoting tasks suit AI well? Choose all that apply.",
+    {
+     "id": "a",
+     "text": "Removing the owner's review",
+     "correct": false,
+     "explanation": "The review stayed, and is essential."
+    },
+    {
+     "id": "b",
+     "text": "Buying a new van",
+     "correct": false,
+     "explanation": "That's not part of the example."
+    },
+    {
+     "id": "c",
+     "text": "Creating one clean, dated price list with an owner",
+     "correct": true,
+     "explanation": "Correct. Clean data underpins everything else."
+    },
+    {
+     "id": "d",
+     "text": "Adding a chatbot",
+     "correct": false,
+     "explanation": "There was no chatbot in this example."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "multi",
+   "prompt": "Which quoting tasks suit AI well? Choose all that apply.",
    "options": [
-    { "id": "a", "text": "Turning a site voice memo into a structured scope", "correct": true, "explanation": "Yes, with [CHECK] markers and owner review." },
-    { "id": "b", "text": "Writing a cover letter and plain-English exclusions", "correct": true, "explanation": "Yes. It saves time and prevents disputes." },
-    { "id": "c", "text": "Summarising a long tender pack", "correct": true, "explanation": "Yes, though you still read the clauses that matter." },
-    { "id": "d", "text": "Estimating a final price from general knowledge", "correct": false, "explanation": "No. Prices come from the client's own data." } ] },
- { "id": "q4", "type": "scenario", "scenario": "A variation is agreed verbally on site: an extra radiator. Nothing is written down.", "prompt": "How can AI help?",
+    {
+     "id": "a",
+     "text": "Writing a cover letter and plain-English exclusions",
+     "correct": true,
+     "explanation": "Yes. It saves time and prevents disputes."
+    },
+    {
+     "id": "b",
+     "text": "Turning a site voice memo into a structured scope",
+     "correct": true,
+     "explanation": "Yes, with [CHECK] markers and owner review."
+    },
+    {
+     "id": "c",
+     "text": "Estimating a final price from general knowledge",
+     "correct": false,
+     "explanation": "No. Prices come from the client's own data."
+    },
+    {
+     "id": "d",
+     "text": "Summarising a long tender pack",
+     "correct": true,
+     "explanation": "Yes, though you still read the clauses that matter."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "scenario",
+   "scenario": "A variation is agreed verbally on site: an extra radiator. Nothing is written down.",
+   "prompt": "How can AI help?",
    "options": [
-    { "id": "a", "text": "The owner records a quick voice note; AI drafts a short variation note (what, why, cost or time impact) for the owner to confirm and send for the customer's approval that day", "correct": true, "explanation": "Correct. Documented variations prevent final-account disputes." },
-    { "id": "b", "text": "AI decides the cost of the variation", "correct": false, "explanation": "The owner confirms cost and time impact." },
-    { "id": "c", "text": "Wait until the final account", "correct": false, "explanation": "That's how disputes start." },
-    { "id": "d", "text": "AI can't help with variations", "correct": false, "explanation": "It's a good, simple use case." } ] },
- { "id": "q5", "type": "single", "prompt": "Why do clear exclusions matter as much as accurate prices?",
+    {
+     "id": "a",
+     "text": "The owner records a quick voice note; AI drafts a short variation note (what, why, cost or time impact) for the owner to confirm and send for the customer's approval that day",
+     "correct": true,
+     "explanation": "Correct. Documented variations prevent final-account disputes."
+    },
+    {
+     "id": "b",
+     "text": "AI can't help with variations",
+     "correct": false,
+     "explanation": "It's a good, simple use case."
+    },
+    {
+     "id": "c",
+     "text": "AI decides the cost of the variation",
+     "correct": false,
+     "explanation": "The owner confirms cost and time impact."
+    },
+    {
+     "id": "d",
+     "text": "Wait until the final account",
+     "correct": false,
+     "explanation": "That's how disputes start."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "single",
+   "prompt": "Why do clear exclusions matter as much as accurate prices?",
    "options": [
-    { "id": "a", "text": "Vague exclusions cause disputes and lost margin at the end of the job", "correct": true, "explanation": "Correct, e.g. what 'making good' means." },
-    { "id": "b", "text": "They make the quote longer", "correct": false, "explanation": "Length isn't the point." },
-    { "id": "c", "text": "Customers never read them", "correct": false, "explanation": "They read them when there's a dispute." },
-    { "id": "d", "text": "They don't matter", "correct": false, "explanation": "They protect the firm's margin." } ] }
-]}
+    {
+     "id": "a",
+     "text": "Customers never read them",
+     "correct": false,
+     "explanation": "They read them when there's a dispute."
+    },
+    {
+     "id": "b",
+     "text": "Vague exclusions cause disputes and lost margin at the end of the job",
+     "correct": true,
+     "explanation": "Correct, e.g. what 'making good' means."
+    },
+    {
+     "id": "c",
+     "text": "They don't matter",
+     "correct": false,
+     "explanation": "They protect the firm's margin."
+    },
+    {
+     "id": "d",
+     "text": "They make the quote longer",
+     "correct": false,
+     "explanation": "Length isn't the point."
+    }
+   ]
+  }
+ ]
+}

@@ -10,27 +10,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Being busy but not profitable",
-     "correct": true,
-     "explanation": "Correct: being busy but not profitable."
-    },
-    {
-     "id": "b",
-     "text": "Too few emails",
-     "correct": false,
-     "explanation": "Not the issue."
-    },
-    {
-     "id": "c",
      "text": "Clients paying too much",
      "correct": false,
      "explanation": "The opposite."
     },
     {
-     "id": "d",
+     "id": "b",
      "text": "Nothing",
      "correct": false,
      "explanation": "It's a common cause of failure."
+    },
+    {
+     "id": "c",
+     "text": "Being busy but not profitable",
+     "correct": true,
+     "explanation": "Correct: being busy but not profitable."
+    },
+    {
+     "id": "d",
+     "text": "Too few emails",
+     "correct": false,
+     "explanation": "Not the issue."
     }
    ]
   },
@@ -41,15 +41,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Paid discovery",
-     "correct": true,
-     "explanation": "Correct: paid discovery."
-    },
-    {
-     "id": "b",
      "text": "Unlimited free calls",
      "correct": false,
      "explanation": "Unsustainable."
+    },
+    {
+     "id": "b",
+     "text": "Paid discovery",
+     "correct": true,
+     "explanation": "Correct: paid discovery."
     },
     {
      "id": "c",
@@ -72,27 +72,27 @@
    "options": [
     {
      "id": "a",
-     "text": "A clear exclusions list",
-     "correct": true,
-     "explanation": "Yes: a clear exclusions list belongs here."
+     "text": "Saying yes to everything",
+     "correct": false,
+     "explanation": "No. That's scope creep."
     },
     {
      "id": "b",
-     "text": "A written change process",
-     "correct": true,
-     "explanation": "Yes: a written change process belongs here."
-    },
-    {
-     "id": "c",
      "text": "Acceptance criteria",
      "correct": true,
      "explanation": "Yes: acceptance criteria belongs here."
     },
     {
+     "id": "c",
+     "text": "A written change process",
+     "correct": true,
+     "explanation": "Yes: a written change process belongs here."
+    },
+    {
      "id": "d",
-     "text": "Saying yes to everything",
-     "correct": false,
-     "explanation": "No. That's scope creep."
+     "text": "A clear exclusions list",
+     "correct": true,
+     "explanation": "Yes: a clear exclusions list belongs here."
     }
    ]
   },
@@ -104,9 +104,9 @@
    "options": [
     {
      "id": "a",
-     "text": "Reduce the scope, not the quality or the rate",
-     "correct": true,
-     "explanation": "Correct: reduce the scope, not the quality or the rate."
+     "text": "Agree and cut testing",
+     "correct": false,
+     "explanation": "Creates risk."
     },
     {
      "id": "b",
@@ -122,9 +122,9 @@
     },
     {
      "id": "d",
-     "text": "Agree and cut testing",
-     "correct": false,
-     "explanation": "Creates risk."
+     "text": "Reduce the scope, not the quality or the rate",
+     "correct": true,
+     "explanation": "Correct: reduce the scope, not the quality or the rate."
     }
    ]
   },
@@ -135,9 +135,9 @@
    "options": [
     {
      "id": "a",
-     "text": "The client, directly on their own accounts",
-     "correct": true,
-     "explanation": "Correct: the client, directly on their own accounts."
+     "text": "The tool provider",
+     "correct": false,
+     "explanation": "Not how it works."
     },
     {
      "id": "b",
@@ -147,15 +147,15 @@
     },
     {
      "id": "c",
-     "text": "Nobody",
-     "correct": false,
-     "explanation": "Tools cost money."
+     "text": "The client, directly on their own accounts",
+     "correct": true,
+     "explanation": "Correct: the client, directly on their own accounts."
     },
     {
      "id": "d",
-     "text": "The tool provider",
+     "text": "Nobody",
      "correct": false,
-     "explanation": "Not how it works."
+     "explanation": "Tools cost money."
     }
    ]
   },
@@ -166,27 +166,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Whether it includes or excludes VAT",
-     "correct": true,
-     "explanation": "Correct: whether it includes or excludes VAT."
-    },
-    {
-     "id": "b",
-     "text": "Your star sign",
-     "correct": false,
-     "explanation": "Not relevant."
-    },
-    {
-     "id": "c",
      "text": "The AI model version",
      "correct": false,
      "explanation": "Not needed in the price."
     },
     {
-     "id": "d",
+     "id": "b",
+     "text": "Whether it includes or excludes VAT",
+     "correct": true,
+     "explanation": "Correct: whether it includes or excludes VAT."
+    },
+    {
+     "id": "c",
      "text": "Nothing",
      "correct": false,
      "explanation": "Clarity prevents disputes."
+    },
+    {
+     "id": "d",
+     "text": "Your star sign",
+     "correct": false,
+     "explanation": "Not relevant."
     }
    ]
   },
@@ -197,27 +197,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Clear, repeatable offers with fixed scope and price",
-     "correct": true,
-     "explanation": "Correct: clear, repeatable offers with fixed scope and price."
-    },
-    {
-     "id": "b",
-     "text": "To sound technical",
-     "correct": false,
-     "explanation": "Clarity, not jargon."
-    },
-    {
-     "id": "c",
      "text": "To confuse competitors",
      "correct": false,
      "explanation": "Not the aim."
     },
     {
-     "id": "d",
+     "id": "b",
      "text": "To avoid writing scopes",
      "correct": false,
      "explanation": "You still need scopes."
+    },
+    {
+     "id": "c",
+     "text": "To sound technical",
+     "correct": false,
+     "explanation": "Clarity, not jargon."
+    },
+    {
+     "id": "d",
+     "text": "Clear, repeatable offers with fixed scope and price",
+     "correct": true,
+     "explanation": "Correct: clear, repeatable offers with fixed scope and price."
     }
    ]
   },
@@ -228,27 +228,27 @@
    "options": [
     {
      "id": "a",
-     "text": "When consistently busy, with case studies, for new clients first",
-     "correct": true,
-     "explanation": "Correct: when consistently busy, with case studies, for new clients first."
-    },
-    {
-     "id": "b",
      "text": "Every week",
      "correct": false,
      "explanation": "Unsettling for clients."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Never",
      "correct": false,
      "explanation": "Prices should reflect value and demand."
     },
     {
-     "id": "d",
+     "id": "c",
      "text": "Only for existing clients without notice",
      "correct": false,
      "explanation": "Unfair without notice."
+    },
+    {
+     "id": "d",
+     "text": "When consistently busy, with case studies, for new clients first",
+     "correct": true,
+     "explanation": "Correct: when consistently busy, with case studies, for new clients first."
     }
    ]
   },
@@ -259,9 +259,9 @@
    "options": [
     {
      "id": "a",
-     "text": "Four pages at most",
-     "correct": true,
-     "explanation": "Correct: four pages at most."
+     "text": "One line",
+     "correct": false,
+     "explanation": "Too little."
     },
     {
      "id": "b",
@@ -271,9 +271,9 @@
     },
     {
      "id": "c",
-     "text": "One line",
-     "correct": false,
-     "explanation": "Too little."
+     "text": "Four pages at most",
+     "correct": true,
+     "explanation": "Correct: four pages at most."
     },
     {
      "id": "d",
@@ -290,27 +290,27 @@
    "options": [
     {
      "id": "a",
-     "text": "The pricing calculator",
-     "correct": true,
-     "explanation": "Correct: the pricing calculator."
-    },
-    {
-     "id": "b",
-     "text": "The glossary",
-     "correct": false,
-     "explanation": "Not a calculator."
-    },
-    {
-     "id": "c",
      "text": "The flashcards",
      "correct": false,
      "explanation": "Not a calculator."
     },
     {
-     "id": "d",
+     "id": "b",
      "text": "The role-plays",
      "correct": false,
      "explanation": "Not a calculator."
+    },
+    {
+     "id": "c",
+     "text": "The glossary",
+     "correct": false,
+     "explanation": "Not a calculator."
+    },
+    {
+     "id": "d",
+     "text": "The pricing calculator",
+     "correct": true,
+     "explanation": "Correct: the pricing calculator."
     }
    ]
   }

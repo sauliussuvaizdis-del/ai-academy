@@ -10,15 +10,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Listen, Acknowledge, Clarify, Evidence",
-     "correct": true,
-     "explanation": "Correct: listen, Acknowledge, Clarify, Evidence."
+     "text": "List, Attach, Copy, Email",
+     "correct": false,
+     "explanation": "Not the method."
     },
     {
      "id": "b",
-     "text": "Lead, Argue, Close, Exit",
-     "correct": false,
-     "explanation": "Not the method."
+     "text": "Listen, Acknowledge, Clarify, Evidence",
+     "correct": true,
+     "explanation": "Correct: listen, Acknowledge, Clarify, Evidence."
     },
     {
      "id": "c",
@@ -28,7 +28,7 @@
     },
     {
      "id": "d",
-     "text": "List, Attach, Copy, Email",
+     "text": "Lead, Argue, Close, Exit",
      "correct": false,
      "explanation": "Not the method."
     }
@@ -73,15 +73,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Acknowledge it, ask what they gave it to work with, then demo with their own job and your set-up",
-     "correct": true,
-     "explanation": "Correct: acknowledge it, ask what they gave it to work with, then demo with their own job and your set-up."
-    },
-    {
-     "id": "b",
      "text": "Tell them they used it wrong",
      "correct": false,
      "explanation": "Argumentative."
+    },
+    {
+     "id": "b",
+     "text": "Say ChatGPT is bad and yours is perfect",
+     "correct": false,
+     "explanation": "Overselling."
     },
     {
      "id": "c",
@@ -91,9 +91,9 @@
     },
     {
      "id": "d",
-     "text": "Say ChatGPT is bad and yours is perfect",
-     "correct": false,
-     "explanation": "Overselling."
+     "text": "Acknowledge it, ask what they gave it to work with, then demo with their own job and your set-up",
+     "correct": true,
+     "explanation": "Correct: acknowledge it, ask what they gave it to work with, then demo with their own job and your set-up."
     }
    ]
   },
@@ -104,27 +104,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Offer a smaller scope rather than a lower rate",
-     "correct": true,
-     "explanation": "Correct: offer a smaller scope rather than a lower rate."
-    },
-    {
-     "id": "b",
      "text": "Discount immediately",
      "correct": false,
      "explanation": "Devalues your work."
     },
     {
-     "id": "c",
-     "text": "Refuse to discuss it",
-     "correct": false,
-     "explanation": "Ends the conversation."
+     "id": "b",
+     "text": "Offer a smaller scope rather than a lower rate",
+     "correct": true,
+     "explanation": "Correct: offer a smaller scope rather than a lower rate."
     },
     {
-     "id": "d",
+     "id": "c",
      "text": "Double the price",
      "correct": false,
      "explanation": "Unhelpful."
+    },
+    {
+     "id": "d",
+     "text": "Refuse to discuss it",
+     "correct": false,
+     "explanation": "Ends the conversation."
     }
    ]
   },
@@ -135,15 +135,15 @@
    "options": [
     {
      "id": "a",
-     "text": "They want approval steps removed from customer messages",
-     "correct": true,
-     "explanation": "Yes: they want approval steps removed from customer messages belongs here."
-    },
-    {
-     "id": "b",
      "text": "They want something you'd decline",
      "correct": true,
      "explanation": "Yes: they want something you'd decline belongs here."
+    },
+    {
+     "id": "b",
+     "text": "They want approval steps removed from customer messages",
+     "correct": true,
+     "explanation": "Yes: they want approval steps removed from customer messages belongs here."
     },
     {
      "id": "c",

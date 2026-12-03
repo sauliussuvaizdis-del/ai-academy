@@ -16,21 +16,21 @@
     },
     {
      "id": "b",
+     "text": "It's ignored until morning",
+     "correct": false,
+     "explanation": "Never acceptable for emergencies."
+    },
+    {
+     "id": "c",
      "text": "It waits in the routine queue",
      "correct": false,
      "explanation": "Dangerous. Gas is an emergency."
     },
     {
-     "id": "c",
+     "id": "d",
      "text": "The AI books a contractor next week",
      "correct": false,
      "explanation": "Far too slow for an emergency."
-    },
-    {
-     "id": "d",
-     "text": "It's ignored until morning",
-     "correct": false,
-     "explanation": "Never acceptable for emergencies."
     }
    ]
   },
@@ -47,21 +47,21 @@
     },
     {
      "id": "b",
-     "text": "They're usually too short",
-     "correct": false,
-     "explanation": "Length isn't the issue."
-    },
-    {
-     "id": "c",
      "text": "Portals ban AI text",
      "correct": false,
      "explanation": "The issue is accuracy, not AI itself."
     },
     {
-     "id": "d",
+     "id": "c",
      "text": "They don't need checking",
      "correct": false,
      "explanation": "AI can invent or exaggerate."
+    },
+    {
+     "id": "d",
+     "text": "They're usually too short",
+     "correct": false,
+     "explanation": "Length isn't the issue."
     }
    ]
   },
@@ -72,27 +72,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Find out which AI features their plan already includes and build around the CRM",
-     "correct": true,
-     "explanation": "Correct. Avoid duplicate systems."
-    },
-    {
-     "id": "b",
-     "text": "Replace the CRM",
-     "correct": false,
-     "explanation": "Rarely needed and very disruptive."
-    },
-    {
-     "id": "c",
      "text": "Build a separate database",
      "correct": false,
      "explanation": "Duplicates cause errors."
     },
     {
-     "id": "d",
+     "id": "b",
+     "text": "Find out which AI features their plan already includes and build around the CRM",
+     "correct": true,
+     "explanation": "Correct. Avoid duplicate systems."
+    },
+    {
+     "id": "c",
      "text": "Ignore the CRM",
      "correct": false,
      "explanation": "It's the centre of their business."
+    },
+    {
+     "id": "d",
+     "text": "Replace the CRM",
+     "correct": false,
+     "explanation": "Rarely needed and very disruptive."
     }
    ]
   },
@@ -103,27 +103,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Instant replies to evening portal enquiries",
-     "correct": true,
-     "explanation": "Yes. Speed wins viewings."
-    },
-    {
-     "id": "b",
      "text": "Maintenance triage and contractor instruction drafts",
      "correct": true,
      "explanation": "Yes, with emergencies routed to people."
     },
     {
-     "id": "c",
-     "text": "Certificate and renewal reminders",
+     "id": "b",
+     "text": "Instant replies to evening portal enquiries",
      "correct": true,
-     "explanation": "Yes. Often simple automation."
+     "explanation": "Yes. Speed wins viewings."
     },
     {
-     "id": "d",
+     "id": "c",
      "text": "Automatically rejecting tenant applicants",
      "correct": false,
      "explanation": "No. Decisions about people stay with people."
+    },
+    {
+     "id": "d",
+     "text": "Certificate and renewal reminders",
+     "correct": true,
+     "explanation": "Yes. Often simple automation."
     }
    ]
   },
@@ -134,27 +134,27 @@
    "options": [
     {
      "id": "a",
-     "text": "In the systems built for them, not in general AI tools",
-     "correct": true,
-     "explanation": "Correct. Sensitive personal data needs proper protection."
-    },
-    {
-     "id": "b",
      "text": "In a shared ChatGPT conversation",
      "correct": false,
      "explanation": "A data-protection risk."
     },
     {
-     "id": "c",
-     "text": "In staff's personal email",
-     "correct": false,
-     "explanation": "Insecure and uncontrolled."
+     "id": "b",
+     "text": "In the systems built for them, not in general AI tools",
+     "correct": true,
+     "explanation": "Correct. Sensitive personal data needs proper protection."
     },
     {
-     "id": "d",
+     "id": "c",
      "text": "Printed on the office wall",
      "correct": false,
      "explanation": "Obviously not."
+    },
+    {
+     "id": "d",
+     "text": "In staff's personal email",
+     "correct": false,
+     "explanation": "Insecure and uncontrolled."
     }
    ]
   }

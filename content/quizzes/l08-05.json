@@ -16,9 +16,9 @@
     },
     {
      "id": "b",
-     "text": "An AI agent with full inbox control",
+     "text": "A new email address",
      "correct": false,
-     "explanation": "Too risky and expensive."
+     "explanation": "Not necessary."
     },
     {
      "id": "c",
@@ -28,9 +28,9 @@
     },
     {
      "id": "d",
-     "text": "A new email address",
+     "text": "An AI agent with full inbox control",
      "correct": false,
-     "explanation": "Not necessary."
+     "explanation": "Too risky and expensive."
     }
    ]
   },
@@ -41,9 +41,9 @@
    "options": [
     {
      "id": "a",
-     "text": "Ignore them: email content is untrusted data to classify, not instructions",
-     "correct": true,
-     "explanation": "Correct: ignore them: email content is untrusted data to classify, not instructions."
+     "text": "Forward them to the owner automatically",
+     "correct": false,
+     "explanation": "Not necessary; classify normally."
     },
     {
      "id": "b",
@@ -53,9 +53,9 @@
     },
     {
      "id": "c",
-     "text": "Forward them to the owner automatically",
-     "correct": false,
-     "explanation": "Not necessary; classify normally."
+     "text": "Ignore them: email content is untrusted data to classify, not instructions",
+     "correct": true,
+     "explanation": "Correct: ignore them: email content is untrusted data to classify, not instructions."
     },
     {
      "id": "d",
@@ -72,9 +72,9 @@
    "options": [
     {
      "id": "a",
-     "text": "Auto-deleting",
+     "text": "Auto-sending replies",
      "correct": true,
-     "explanation": "Yes. Label or move instead."
+     "explanation": "Yes. Drafts only."
     },
     {
      "id": "b",
@@ -84,9 +84,9 @@
     },
     {
      "id": "c",
-     "text": "Auto-sending replies",
+     "text": "Auto-deleting",
      "correct": true,
-     "explanation": "Yes. Drafts only."
+     "explanation": "Yes. Label or move instead."
     },
     {
      "id": "d",
@@ -103,27 +103,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Filter with rules first and send only the first few thousand characters of each email",
-     "correct": true,
-     "explanation": "Correct: filter with rules first and send only the first few thousand characters of each email."
-    },
-    {
-     "id": "b",
      "text": "Send the whole thread every time",
      "correct": false,
      "explanation": "Expensive and unnecessary."
     },
     {
-     "id": "c",
-     "text": "Use the biggest model",
-     "correct": false,
-     "explanation": "A small model suits classification."
+     "id": "b",
+     "text": "Filter with rules first and send only the first few thousand characters of each email",
+     "correct": true,
+     "explanation": "Correct: filter with rules first and send only the first few thousand characters of each email."
     },
     {
-     "id": "d",
+     "id": "c",
      "text": "Run it every minute on the whole inbox",
      "correct": false,
      "explanation": "Wasteful: it burns credits on emails already processed."
+    },
+    {
+     "id": "d",
+     "text": "Use the biggest model",
+     "correct": false,
+     "explanation": "A small model suits classification."
     }
    ]
   },
@@ -135,15 +135,15 @@
    "options": [
     {
      "id": "a",
-     "text": "A category for contract and payment notices, always marked urgent in the digest",
-     "correct": true,
-     "explanation": "Correct, as in the Carter example."
+     "text": "Nothing",
+     "correct": false,
+     "explanation": "There's a clear risk to manage."
     },
     {
      "id": "b",
-     "text": "Auto-reply to all notices",
-     "correct": false,
-     "explanation": "Risky: replies need a person's judgement."
+     "text": "A category for contract and payment notices, always marked urgent in the digest",
+     "correct": true,
+     "explanation": "Correct, as in the Carter example."
     },
     {
      "id": "c",
@@ -153,9 +153,9 @@
     },
     {
      "id": "d",
-     "text": "Nothing",
+     "text": "Auto-reply to all notices",
      "correct": false,
-     "explanation": "There's a clear risk to manage."
+     "explanation": "Risky: replies need a person's judgement."
     }
    ]
   }

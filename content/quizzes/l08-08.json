@@ -10,27 +10,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Explaining figures already calculated in the spreadsheet",
-     "correct": true,
-     "explanation": "Correct: explaining figures already calculated in the spreadsheet."
-    },
-    {
-     "id": "b",
-     "text": "Calculating all the figures",
-     "correct": false,
-     "explanation": "LLMs can make arithmetic mistakes."
-    },
-    {
-     "id": "c",
      "text": "Choosing the measures alone",
      "correct": false,
      "explanation": "The owner agrees the measures."
     },
     {
-     "id": "d",
+     "id": "b",
+     "text": "Explaining figures already calculated in the spreadsheet",
+     "correct": true,
+     "explanation": "Correct: explaining figures already calculated in the spreadsheet."
+    },
+    {
+     "id": "c",
      "text": "Sending invoices",
      "correct": false,
      "explanation": "Not part of this build."
+    },
+    {
+     "id": "d",
+     "text": "Calculating all the figures",
+     "correct": false,
+     "explanation": "LLMs can make arithmetic mistakes."
     }
    ]
   },
@@ -41,27 +41,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Five to eight the owner can act on",
-     "correct": true,
-     "explanation": "Correct: five to eight the owner can act on."
+     "text": "As many as possible",
+     "correct": false,
+     "explanation": "Focus matters."
     },
     {
      "id": "b",
-     "text": "One",
-     "correct": false,
-     "explanation": "Too few for a full picture."
-    },
-    {
-     "id": "c",
      "text": "Fifty",
      "correct": false,
      "explanation": "Too many to act on."
     },
     {
-     "id": "d",
-     "text": "As many as possible",
+     "id": "c",
+     "text": "One",
      "correct": false,
-     "explanation": "Focus matters."
+     "explanation": "Too few for a full picture."
+    },
+    {
+     "id": "d",
+     "text": "Five to eight the owner can act on",
+     "correct": true,
+     "explanation": "Correct: five to eight the owner can act on."
     }
    ]
   },
@@ -73,9 +73,9 @@
    "options": [
     {
      "id": "a",
-     "text": "Go out anyway, clearly stating 'data missing' for that measure",
-     "correct": true,
-     "explanation": "Correct. No guessing."
+     "text": "Use last year's figure",
+     "correct": false,
+     "explanation": "Misleading."
     },
     {
      "id": "b",
@@ -85,15 +85,15 @@
     },
     {
      "id": "c",
-     "text": "Not send at all, silently",
-     "correct": false,
-     "explanation": "Silent failures hide problems."
+     "text": "Go out anyway, clearly stating 'data missing' for that measure",
+     "correct": true,
+     "explanation": "Correct. No guessing."
     },
     {
      "id": "d",
-     "text": "Use last year's figure",
+     "text": "Not send at all, silently",
      "correct": false,
-     "explanation": "Misleading."
+     "explanation": "Silent failures hide problems."
     }
    ]
   },
@@ -104,21 +104,21 @@
    "options": [
     {
      "id": "a",
+     "text": "It helps the owner spot problems early",
+     "correct": true,
+     "explanation": "Yes, like the overdue invoices."
+    },
+    {
+     "id": "b",
      "text": "It shows the value of your other builds every week",
      "correct": true,
      "explanation": "Yes: it shows the value of your other builds every week belongs here."
     },
     {
-     "id": "b",
+     "id": "c",
      "text": "It supports retainer renewals",
      "correct": true,
      "explanation": "Yes: it supports retainer renewals belongs here."
-    },
-    {
-     "id": "c",
-     "text": "It helps the owner spot problems early",
-     "correct": true,
-     "explanation": "Yes, like the overdue invoices."
     },
     {
      "id": "d",
@@ -135,9 +135,9 @@
    "options": [
     {
      "id": "a",
-     "text": "So everyone means the same thing, e.g. how 'win rate' is calculated",
-     "correct": true,
-     "explanation": "Correct: so everyone means the same thing, e.g. how 'win rate' is calculated."
+     "text": "It doesn't matter",
+     "correct": false,
+     "explanation": "Undefined measures cause arguments."
     },
     {
      "id": "b",
@@ -147,15 +147,15 @@
     },
     {
      "id": "c",
-     "text": "Because AI requires it",
-     "correct": false,
-     "explanation": "People need it."
+     "text": "So everyone means the same thing, e.g. how 'win rate' is calculated",
+     "correct": true,
+     "explanation": "Correct: so everyone means the same thing, e.g. how 'win rate' is calculated."
     },
     {
      "id": "d",
-     "text": "It doesn't matter",
+     "text": "Because AI requires it",
      "correct": false,
-     "explanation": "Undefined measures cause arguments."
+     "explanation": "People need it."
     }
    ]
   }

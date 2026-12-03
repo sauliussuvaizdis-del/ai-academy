@@ -10,9 +10,9 @@
    "options": [
     {
      "id": "a",
-     "text": "The client's business",
-     "correct": true,
-     "explanation": "Correct. It decides why and how data is used."
+     "text": "The AI provider",
+     "correct": false,
+     "explanation": "Usually a processor for business services."
     },
     {
      "id": "b",
@@ -22,15 +22,15 @@
     },
     {
      "id": "c",
-     "text": "The AI provider",
-     "correct": false,
-     "explanation": "Usually a processor for business services."
-    },
-    {
-     "id": "d",
      "text": "The customer",
      "correct": false,
      "explanation": "They're the data subject."
+    },
+    {
+     "id": "d",
+     "text": "The client's business",
+     "correct": true,
+     "explanation": "Correct. It decides why and how data is used."
     }
    ]
   },
@@ -41,21 +41,21 @@
    "options": [
     {
      "id": "a",
+     "text": "Nothing",
+     "correct": false,
+     "explanation": "A contract is required."
+    },
+    {
+     "id": "b",
      "text": "A written data processing agreement",
      "correct": true,
      "explanation": "Correct. Required by UK GDPR."
     },
     {
-     "id": "b",
+     "id": "c",
      "text": "A handshake",
      "correct": false,
      "explanation": "Must be written."
-    },
-    {
-     "id": "c",
-     "text": "Nothing",
-     "correct": false,
-     "explanation": "A contract is required."
     },
     {
      "id": "d",
@@ -72,27 +72,27 @@
    "options": [
     {
      "id": "a",
-     "text": "They generally lack a DPA and may use data for training unless settings change",
-     "correct": true,
-     "explanation": "Correct: they generally lack a DPA and may use data for training unless settings change."
-    },
-    {
-     "id": "b",
-     "text": "They're too fast",
-     "correct": false,
-     "explanation": "Speed isn't the issue."
-    },
-    {
-     "id": "c",
      "text": "They don't work in the UK",
      "correct": false,
      "explanation": "They do work; the terms are the problem."
     },
     {
-     "id": "d",
+     "id": "b",
      "text": "They cost too much",
      "correct": false,
      "explanation": "Cost isn't the reason."
+    },
+    {
+     "id": "c",
+     "text": "They generally lack a DPA and may use data for training unless settings change",
+     "correct": true,
+     "explanation": "Correct: they generally lack a DPA and may use data for training unless settings change."
+    },
+    {
+     "id": "d",
+     "text": "They're too fast",
+     "correct": false,
+     "explanation": "Speed isn't the issue."
     }
    ]
   },
@@ -141,15 +141,15 @@
     },
     {
      "id": "b",
-     "text": "Nothing: US storage is never allowed",
-     "correct": false,
-     "explanation": "Transfers are allowed with safeguards."
-    },
-    {
-     "id": "c",
      "text": "Nothing: all transfers are fine",
      "correct": false,
      "explanation": "Safeguards are required."
+    },
+    {
+     "id": "c",
+     "text": "Nothing: US storage is never allowed",
+     "correct": false,
+     "explanation": "Transfers are allowed with safeguards."
     },
     {
      "id": "d",

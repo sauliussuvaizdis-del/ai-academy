@@ -22,15 +22,15 @@
     },
     {
      "id": "c",
-     "text": "Ten slides",
-     "correct": false,
-     "explanation": "Too much for a small firm."
-    },
-    {
-     "id": "d",
      "text": "No document",
      "correct": false,
      "explanation": "A page helps the decision."
+    },
+    {
+     "id": "d",
+     "text": "Ten slides",
+     "correct": false,
+     "explanation": "Too much for a small firm."
     }
    ]
   },
@@ -41,27 +41,27 @@
    "options": [
     {
      "id": "a",
-     "text": "The owner's own figures from discovery",
-     "correct": true,
-     "explanation": "Correct: the owner's own figures from discovery."
-    },
-    {
-     "id": "b",
-     "text": "Generic industry statistics",
-     "correct": false,
-     "explanation": "Often met with suspicion."
-    },
-    {
-     "id": "c",
      "text": "Competitors' figures",
      "correct": false,
      "explanation": "Not relevant to their business."
     },
     {
-     "id": "d",
+     "id": "b",
      "text": "Made-up examples",
      "correct": false,
      "explanation": "Never invent figures."
+    },
+    {
+     "id": "c",
+     "text": "Generic industry statistics",
+     "correct": false,
+     "explanation": "Often met with suspicion."
+    },
+    {
+     "id": "d",
+     "text": "The owner's own figures from discovery",
+     "correct": true,
+     "explanation": "Correct: the owner's own figures from discovery."
     }
    ]
   },
@@ -72,21 +72,21 @@
    "options": [
     {
      "id": "a",
+     "text": "Change the subject",
+     "correct": false,
+     "explanation": "Evasive answers lose trust."
+    },
+    {
+     "id": "b",
      "text": "Agree it's fair and walk through the cautious case",
      "correct": true,
      "explanation": "Correct: agree it's fair and walk through the cautious case."
     },
     {
-     "id": "b",
+     "id": "c",
      "text": "Insist they're right",
      "correct": false,
      "explanation": "Argumentative."
-    },
-    {
-     "id": "c",
-     "text": "Change the subject",
-     "correct": false,
-     "explanation": "Evasive answers lose trust."
     },
     {
      "id": "d",
@@ -103,27 +103,27 @@
    "options": [
     {
      "id": "a",
-     "text": "The problem in their words",
-     "correct": true,
-     "explanation": "Yes: the problem in their words belongs here."
-    },
-    {
-     "id": "b",
      "text": "Cost and payback",
      "correct": true,
      "explanation": "Yes: cost and payback belongs here."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Risks and controls",
      "correct": true,
      "explanation": "Yes: risks and controls belongs here."
     },
     {
-     "id": "d",
+     "id": "c",
      "text": "The history of AI",
      "correct": false,
      "explanation": "No. Not relevant."
+    },
+    {
+     "id": "d",
+     "text": "The problem in their words",
+     "correct": true,
+     "explanation": "Yes: the problem in their words belongs here."
     }
    ]
   },
@@ -134,27 +134,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Naming risks with controls makes the case more credible",
-     "correct": true,
-     "explanation": "Correct: naming risks with controls makes the case more credible."
-    },
-    {
-     "id": "b",
-     "text": "To scare the owner",
-     "correct": false,
-     "explanation": "Not the aim."
-    },
-    {
-     "id": "c",
      "text": "Legal requirement",
      "correct": false,
      "explanation": "It's good practice."
     },
     {
-     "id": "d",
+     "id": "b",
      "text": "It doesn't help",
      "correct": false,
      "explanation": "It builds trust."
+    },
+    {
+     "id": "c",
+     "text": "Naming risks with controls makes the case more credible",
+     "correct": true,
+     "explanation": "Correct: naming risks with controls makes the case more credible."
+    },
+    {
+     "id": "d",
+     "text": "To scare the owner",
+     "correct": false,
+     "explanation": "Not the aim."
     }
    ]
   }

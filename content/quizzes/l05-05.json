@@ -10,21 +10,21 @@
    "options": [
     {
      "id": "a",
-     "text": "About two pages, with detail in an optional appendix",
-     "correct": true,
-     "explanation": "Correct. Busy owners read two pages."
-    },
-    {
-     "id": "b",
      "text": "Twenty pages or more, to show effort",
      "correct": false,
      "explanation": "It won't be read."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "One line",
      "correct": false,
      "explanation": "Too little to justify a decision."
+    },
+    {
+     "id": "c",
+     "text": "About two pages, with detail in an optional appendix",
+     "correct": true,
+     "explanation": "Correct. Busy owners read two pages."
     },
     {
      "id": "d",
@@ -41,9 +41,9 @@
    "options": [
     {
      "id": "a",
-     "text": "It proves you listened and makes the case hard to dispute",
-     "correct": true,
-     "explanation": "Correct, this is the right answer."
+     "text": "To flatter them",
+     "correct": false,
+     "explanation": "The aim is accuracy and credibility."
     },
     {
      "id": "b",
@@ -53,15 +53,15 @@
     },
     {
      "id": "c",
-     "text": "AI requires it",
-     "correct": false,
-     "explanation": "It doesn't."
+     "text": "It proves you listened and makes the case hard to dispute",
+     "correct": true,
+     "explanation": "Correct, this is the right answer."
     },
     {
      "id": "d",
-     "text": "To flatter them",
+     "text": "AI requires it",
      "correct": false,
-     "explanation": "The aim is accuracy and credibility."
+     "explanation": "It doesn't."
     }
    ]
   },
@@ -72,15 +72,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Every number against your notes, because AI rounds, merges or invents figures",
-     "correct": true,
-     "explanation": "Correct. Never send unchecked figures."
+     "text": "Nothing: AI is accurate",
+     "correct": false,
+     "explanation": "AI can hallucinate (lesson 1.3)."
     },
     {
      "id": "b",
-     "text": "The font",
-     "correct": false,
-     "explanation": "Presentation matters less than accuracy."
+     "text": "Every number against your notes, because AI rounds, merges or invents figures",
+     "correct": true,
+     "explanation": "Correct. Never send unchecked figures."
     },
     {
      "id": "c",
@@ -90,9 +90,9 @@
     },
     {
      "id": "d",
-     "text": "Nothing: AI is accurate",
+     "text": "The font",
      "correct": false,
-     "explanation": "AI can hallucinate (lesson 1.3)."
+     "explanation": "Presentation matters less than accuracy."
     }
    ]
   },
@@ -103,15 +103,15 @@
    "options": [
     {
      "id": "a",
-     "text": "'Let me know your thoughts'",
-     "correct": false,
-     "explanation": "Vague endings stall decisions."
-    },
-    {
-     "id": "b",
      "text": "One clear decision with a date, e.g. 'Approve the £950 build by 12 December'",
      "correct": true,
      "explanation": "Correct, this is the right answer."
+    },
+    {
+     "id": "b",
+     "text": "An invoice for everything",
+     "correct": false,
+     "explanation": "Agree scope first."
     },
     {
      "id": "c",
@@ -121,9 +121,9 @@
     },
     {
      "id": "d",
-     "text": "An invoice for everything",
+     "text": "'Let me know your thoughts'",
      "correct": false,
-     "explanation": "Agree scope first."
+     "explanation": "Vague endings stall decisions."
     }
    ]
   },
@@ -134,27 +134,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Honesty about what isn't worth doing builds trust in the rest of the recommendations",
-     "correct": true,
-     "explanation": "Correct, this is the right answer."
+     "text": "To upsell it later",
+     "correct": false,
+     "explanation": "The point is honesty, not a sales tactic."
     },
     {
      "id": "b",
-     "text": "To make the report longer",
-     "correct": false,
-     "explanation": "Length isn't the aim."
-    },
-    {
-     "id": "c",
      "text": "It's a legal requirement",
      "correct": false,
      "explanation": "It's good practice, not law."
     },
     {
-     "id": "d",
-     "text": "To upsell it later",
+     "id": "c",
+     "text": "To make the report longer",
      "correct": false,
-     "explanation": "The point is honesty, not a sales tactic."
+     "explanation": "Length isn't the aim."
+    },
+    {
+     "id": "d",
+     "text": "Honesty about what isn't worth doing builds trust in the rest of the recommendations",
+     "correct": true,
+     "explanation": "Correct, this is the right answer."
     }
    ]
   }

@@ -22,15 +22,15 @@
     },
     {
      "id": "c",
-     "text": "Build a custom AI agent",
-     "correct": false,
-     "explanation": "Rarely the first step."
-    },
-    {
-     "id": "d",
      "text": "Run an advertising campaign",
      "correct": false,
      "explanation": "Not part of discovery."
+    },
+    {
+     "id": "d",
+     "text": "Build a custom AI agent",
+     "correct": false,
+     "explanation": "Rarely the first step."
     }
    ]
   },
@@ -47,15 +47,15 @@
     },
     {
      "id": "b",
-     "text": "The accountant",
-     "correct": false,
-     "explanation": "Not involved day to day."
-    },
-    {
-     "id": "c",
      "text": "The customer",
      "correct": false,
      "explanation": "Not on the firm's critical path."
+    },
+    {
+     "id": "c",
+     "text": "The accountant",
+     "correct": false,
+     "explanation": "Not involved day to day."
     },
     {
      "id": "d",
@@ -72,15 +72,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Hospitality",
-     "correct": true,
-     "explanation": "Correct. AI never answers allergens itself."
-    },
-    {
-     "id": "b",
      "text": "Retail clothing",
      "correct": false,
      "explanation": "Not the main allergen concern."
+    },
+    {
+     "id": "b",
+     "text": "Roofing",
+     "correct": false,
+     "explanation": "Not relevant."
     },
     {
      "id": "c",
@@ -90,9 +90,9 @@
     },
     {
      "id": "d",
-     "text": "Roofing",
-     "correct": false,
-     "explanation": "Not relevant."
+     "text": "Hospitality",
+     "correct": true,
+     "explanation": "Correct. AI never answers allergens itself."
     }
    ]
   },
@@ -103,25 +103,25 @@
    "options": [
     {
      "id": "a",
-     "text": "Clinics such as physio, dental and aesthetics",
-     "correct": true,
-     "explanation": "Correct. Extra care is needed."
-    },
-    {
-     "id": "b",
      "text": "Builders",
      "correct": false,
      "explanation": "Not usually health data."
     },
     {
-     "id": "c",
-     "text": "Cafés",
+     "id": "b",
+     "text": "Garden centres",
      "correct": false,
      "explanation": "Not usually health data."
     },
     {
+     "id": "c",
+     "text": "Clinics such as physio, dental and aesthetics",
+     "correct": true,
+     "explanation": "Correct. Extra care is needed."
+    },
+    {
      "id": "d",
-     "text": "Garden centres",
+     "text": "Cafés",
      "correct": false,
      "explanation": "Not usually health data."
     }
@@ -134,27 +134,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Accountants and bookkeepers",
-     "correct": true,
-     "explanation": "Yes. They know many small firms."
-    },
-    {
-     "id": "b",
-     "text": "Builders' merchants",
-     "correct": true,
-     "explanation": "Yes. Trades visit them daily."
-    },
-    {
-     "id": "c",
      "text": "Trade associations and local networks",
      "correct": true,
      "explanation": "Yes. Good for introductions."
     },
     {
-     "id": "d",
+     "id": "b",
      "text": "Competitors' customers' private data lists",
      "correct": false,
      "explanation": "No. Using such data would breach privacy law."
+    },
+    {
+     "id": "c",
+     "text": "Builders' merchants",
+     "correct": true,
+     "explanation": "Yes. Trades visit them daily."
+    },
+    {
+     "id": "d",
+     "text": "Accountants and bookkeepers",
+     "correct": true,
+     "explanation": "Yes. They know many small firms."
     }
    ]
   },
@@ -166,9 +166,9 @@
    "options": [
     {
      "id": "a",
-     "text": "About 18 hours",
-     "correct": true,
-     "explanation": "Correct: 9 minutes × 120 = 1,080 minutes."
+     "text": "None",
+     "correct": false,
+     "explanation": "The saving is real."
     },
     {
      "id": "b",
@@ -184,9 +184,9 @@
     },
     {
      "id": "d",
-     "text": "None",
-     "correct": false,
-     "explanation": "The saving is real."
+     "text": "About 18 hours",
+     "correct": true,
+     "explanation": "Correct: 9 minutes × 120 = 1,080 minutes."
     }
    ]
   },
@@ -228,27 +228,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Invent features not in the agent's notes",
-     "correct": true,
-     "explanation": "Correct. Listings must not mislead."
-    },
-    {
-     "id": "b",
      "text": "Improve the grammar",
      "correct": false,
      "explanation": "That's fine."
     },
     {
-     "id": "c",
-     "text": "Suggest a headline",
-     "correct": false,
-     "explanation": "Fine, with checking."
+     "id": "b",
+     "text": "Invent features not in the agent's notes",
+     "correct": true,
+     "explanation": "Correct. Listings must not mislead."
     },
     {
-     "id": "d",
+     "id": "c",
      "text": "Format bullet points",
      "correct": false,
      "explanation": "Formatting is a safe, useful task for AI."
+    },
+    {
+     "id": "d",
+     "text": "Suggest a headline",
+     "correct": false,
+     "explanation": "Fine, with checking."
     }
    ]
   },
@@ -259,27 +259,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Appointment reminders",
-     "correct": true,
-     "explanation": "Yes. Fixed and low risk."
+     "text": "Replies to complaints",
+     "correct": false,
+     "explanation": "No. Those need a person."
     },
     {
      "id": "b",
-     "text": "Certificate renewal reminders to staff",
-     "correct": true,
-     "explanation": "Yes. Internal and rule-based."
-    },
-    {
-     "id": "c",
      "text": "Booking links sent after a missed call",
      "correct": true,
      "explanation": "Yes. Low risk."
     },
     {
+     "id": "c",
+     "text": "Certificate renewal reminders to staff",
+     "correct": true,
+     "explanation": "Yes. Internal and rule-based."
+    },
+    {
      "id": "d",
-     "text": "Replies to complaints",
-     "correct": false,
-     "explanation": "No. Those need a person."
+     "text": "Appointment reminders",
+     "correct": true,
+     "explanation": "Yes. Fixed and low risk."
     }
    ]
   },
@@ -290,27 +290,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Bulk AI writing works when it's fed facts and checked in batches",
-     "correct": true,
-     "explanation": "Correct: bulk AI writing works when it's fed facts and checked in batches."
-    },
-    {
-     "id": "b",
-     "text": "AI should publish without checks",
-     "correct": false,
-     "explanation": "The checks were essential."
-    },
-    {
-     "id": "c",
      "text": "Descriptions don't matter",
      "correct": false,
      "explanation": "They help customers and search."
     },
     {
-     "id": "d",
+     "id": "b",
+     "text": "Bulk AI writing works when it's fed facts and checked in batches",
+     "correct": true,
+     "explanation": "Correct: bulk AI writing works when it's fed facts and checked in batches."
+    },
+    {
+     "id": "c",
      "text": "Only experts can write descriptions",
      "correct": false,
      "explanation": "AI plus checks worked well."
+    },
+    {
+     "id": "d",
+     "text": "AI should publish without checks",
+     "correct": false,
+     "explanation": "The checks were essential."
     }
    ]
   },
@@ -327,21 +327,21 @@
     },
     {
      "id": "b",
-     "text": "Say AI is completely safe",
-     "correct": false,
-     "explanation": "Hype that undermines trust."
-    },
-    {
-     "id": "c",
      "text": "Use free consumer accounts",
      "correct": false,
      "explanation": "Unsuitable for client data."
     },
     {
-     "id": "d",
+     "id": "c",
      "text": "Avoid AI entirely",
      "correct": false,
      "explanation": "There are safe, valuable uses."
+    },
+    {
+     "id": "d",
+     "text": "Say AI is completely safe",
+     "correct": false,
+     "explanation": "Hype that undermines trust."
     }
    ]
   },

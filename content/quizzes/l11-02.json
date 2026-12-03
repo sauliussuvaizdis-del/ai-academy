@@ -10,27 +10,27 @@
    "options": [
     {
      "id": "a",
-     "text": "About £460",
-     "correct": true,
-     "explanation": "Correct: £55,000 ÷ 120."
-    },
-    {
-     "id": "b",
      "text": "About £217",
      "correct": false,
      "explanation": "That assumes 230+ billable days plus errors."
     },
     {
-     "id": "c",
-     "text": "About £1,000",
-     "correct": false,
-     "explanation": "Too high for these inputs."
-    },
-    {
-     "id": "d",
+     "id": "b",
      "text": "£50",
      "correct": false,
      "explanation": "Far too low."
+    },
+    {
+     "id": "c",
+     "text": "About £460",
+     "correct": true,
+     "explanation": "Correct: £55,000 ÷ 120."
+    },
+    {
+     "id": "d",
+     "text": "About £1,000",
+     "correct": false,
+     "explanation": "Too high for these inputs."
     }
    ]
   },
@@ -41,27 +41,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Around 100–140",
-     "correct": true,
-     "explanation": "Correct: around 100–140."
-    },
-    {
-     "id": "b",
      "text": "230",
      "correct": false,
      "explanation": "Ignores sales, admin and quiet periods."
     },
     {
-     "id": "c",
-     "text": "365",
-     "correct": false,
-     "explanation": "Impossible."
+     "id": "b",
+     "text": "Around 100–140",
+     "correct": true,
+     "explanation": "Correct: around 100–140."
     },
     {
-     "id": "d",
+     "id": "c",
      "text": "20",
      "correct": false,
      "explanation": "Too pessimistic."
+    },
+    {
+     "id": "d",
+     "text": "365",
+     "correct": false,
+     "explanation": "Impossible."
     }
    ]
   },
@@ -72,27 +72,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Cautious first-year benefit at least about three times the build price",
-     "correct": true,
-     "explanation": "Correct: cautious first-year benefit at least about three times the build price."
-    },
-    {
-     "id": "b",
-     "text": "Price equals benefit",
-     "correct": false,
-     "explanation": "Leaves no gain for the client."
-    },
-    {
-     "id": "c",
      "text": "Price ten times benefit",
      "correct": false,
      "explanation": "Unsellable."
     },
     {
-     "id": "d",
+     "id": "b",
      "text": "No check needed",
      "correct": false,
      "explanation": "Always check value."
+    },
+    {
+     "id": "c",
+     "text": "Price equals benefit",
+     "correct": false,
+     "explanation": "Leaves no gain for the client."
+    },
+    {
+     "id": "d",
+     "text": "Cautious first-year benefit at least about three times the build price",
+     "correct": true,
+     "explanation": "Correct: cautious first-year benefit at least about three times the build price."
     }
    ]
   },
@@ -103,27 +103,27 @@
    "options": [
     {
      "id": "a",
-     "text": "£90,000 taxable turnover in a rolling 12 months",
-     "correct": true,
-     "explanation": "Correct; check gov.uk for changes."
-    },
-    {
-     "id": "b",
-     "text": "£10,000",
-     "correct": false,
-     "explanation": "Too low: the threshold is £90,000."
-    },
-    {
-     "id": "c",
      "text": "£1 million",
      "correct": false,
      "explanation": "Too high: the threshold is £90,000."
     },
     {
-     "id": "d",
+     "id": "b",
      "text": "There's no threshold",
      "correct": false,
      "explanation": "There is one."
+    },
+    {
+     "id": "c",
+     "text": "£90,000 taxable turnover in a rolling 12 months",
+     "correct": true,
+     "explanation": "Correct; check gov.uk for changes."
+    },
+    {
+     "id": "d",
+     "text": "£10,000",
+     "correct": false,
+     "explanation": "Too low: the threshold is £90,000."
     }
    ]
   },
@@ -141,21 +141,21 @@
     },
     {
      "id": "b",
-     "text": "Halve it",
-     "correct": false,
-     "explanation": "Gives away your efficiency gains."
-    },
-    {
-     "id": "c",
      "text": "Double it",
      "correct": false,
      "explanation": "Not justified by speed alone."
     },
     {
-     "id": "d",
+     "id": "c",
      "text": "Stop offering it",
      "correct": false,
      "explanation": "It's now more profitable."
+    },
+    {
+     "id": "d",
+     "text": "Halve it",
+     "correct": false,
+     "explanation": "Gives away your efficiency gains."
     }
    ]
   }

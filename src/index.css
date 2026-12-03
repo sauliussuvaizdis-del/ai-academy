@@ -28,3 +28,36 @@
 @media (max-width: 640px) {
   .lesson-body { font-size: 1rem; }
 }
+
+/* Certificate printing: when the exam page shows a certificate, print only it. */
+@media print {
+  body:has(#certificate) main * { visibility: hidden; }
+  body:has(#certificate) #certificate, body:has(#certificate) #certificate * { visibility: visible; }
+  body:has(#certificate) #certificate { position: absolute; left: 0; top: 0; width: 100%; }
+}
+
+/* ---------- Printable book (/book) ---------- */
+@page {
+  size: A4;
+  margin: 20mm 16mm 18mm 16mm;
+}
+.book-mode body { background: #fff; }
+.book { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.book .callout, .book .exercise, .book .checklist, .book .prompt-box, .book .scenario, .book .calculator,
+.book figure, .book tr, .book pre, .book blockquote, .book dl > div { break-inside: avoid; }
+.book h1, .book h2, .book h3, .book h4 { break-after: avoid; }
+.book button, .book .copy-button { display: none !important; }
+.book details > summary { list-style: none; font-weight: 700; }
+.book .diagram > div { border-color: #e3e9f5; }
+.book .mermaid-svg { min-width: 0 !important; }
+.book .mermaid-svg svg { max-height: 150mm; width: auto; }
+.book .table-wrap { overflow: visible; }
+.book table { font-size: 0.85rem; }
+.book .prose pre { white-space: pre-wrap; }
+.book .calculator input { border: 1px solid #cbd5e1; }
+@media print {
+  .book-part { break-before: page; }
+  .book-part:first-child { break-before: auto; }
+}
+.book .table-wrap { margin-left: 0 !important; margin-right: 0 !important; overflow: visible !important; }
+.book .prose :where(th, td):first-child { padding-left: 0.4em !important; }

@@ -1,74 +1,381 @@
-{ "id": "m02", "title": "Module 2 quiz: The AI Tool Landscape", "kind": "module", "questions": [
- { "id": "q1", "type": "single", "prompt": "A five-person Google Workspace business wants AI help with email and documents. What's the sensible starting point?",
+{
+ "id": "m02",
+ "title": "Module 2 quiz: The AI Tool Landscape",
+ "kind": "module",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "A five-person Google Workspace business wants AI help with email and documents. What's the sensible starting point?",
    "options": [
-    { "id": "a", "text": "Buy Microsoft Copilot for everyone", "correct": false, "explanation": "Copilot works inside Microsoft 365, not Google Workspace." },
-    { "id": "b", "text": "Use the Gemini features included in their Workspace plan (Business Standard and above), and train the team", "correct": true, "explanation": "Correct. Use what they already pay for first." },
-    { "id": "c", "text": "Build a custom chatbot", "correct": false, "explanation": "That's far more than they need for email and documents." },
-    { "id": "d", "text": "Nothing is available to them", "correct": false, "explanation": "Gemini is built into Workspace." } ] },
- { "id": "q2", "type": "single", "prompt": "Where is the training setting in ChatGPT personal plans?",
+    {
+     "id": "a",
+     "text": "Use the Gemini features included in their Workspace plan (Business Standard and above), and train the team",
+     "correct": true,
+     "explanation": "Correct. Use what they already pay for first."
+    },
+    {
+     "id": "b",
+     "text": "Buy Microsoft Copilot for everyone",
+     "correct": false,
+     "explanation": "Copilot works inside Microsoft 365, not Google Workspace."
+    },
+    {
+     "id": "c",
+     "text": "Build a custom chatbot",
+     "correct": false,
+     "explanation": "That's far more than they need for email and documents."
+    },
+    {
+     "id": "d",
+     "text": "Nothing is available to them",
+     "correct": false,
+     "explanation": "Gemini is built into Workspace."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "Where is the training setting in ChatGPT personal plans?",
    "options": [
-    { "id": "a", "text": "Settings → Data controls → 'Improve the model for everyone'", "correct": true, "explanation": "Correct. Turn it off to stop conversations being used for training (menu names can change)." },
-    { "id": "b", "text": "There isn't one", "correct": false, "explanation": "There is, and you should show it to clients." },
-    { "id": "c", "text": "In the browser settings", "correct": false, "explanation": "It's in ChatGPT's own settings." },
-    { "id": "d", "text": "Only in the mobile app", "correct": false, "explanation": "It's in the account settings on every device." } ] },
- { "id": "q3", "type": "single", "prompt": "What's happening to Gemini Gems?",
+    {
+     "id": "a",
+     "text": "In the browser settings",
+     "correct": false,
+     "explanation": "It's in ChatGPT's own settings."
+    },
+    {
+     "id": "b",
+     "text": "Settings → Data controls → 'Improve the model for everyone'",
+     "correct": true,
+     "explanation": "Correct. Turn it off to stop conversations being used for training (menu names can change)."
+    },
+    {
+     "id": "c",
+     "text": "Only in the mobile app",
+     "correct": false,
+     "explanation": "It's in the account settings on every device."
+    },
+    {
+     "id": "d",
+     "text": "There isn't one",
+     "correct": false,
+     "explanation": "There is, and you should show it to clients."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "single",
+   "prompt": "What's happening to Gemini Gems?",
    "options": [
-    { "id": "a", "text": "They're being replaced by skills, with personal accounts moving first and Workspace business accounts later", "correct": true, "explanation": "Correct. Check Google's current timeline before advising clients." },
-    { "id": "b", "text": "They're becoming custom GPTs", "correct": false, "explanation": "Custom GPTs are an OpenAI product." },
-    { "id": "c", "text": "Nothing", "correct": false, "explanation": "Google announced the move to skills in 2026." },
-    { "id": "d", "text": "They're becoming paid-only", "correct": false, "explanation": "Skills are being made available to free users too." } ] },
- { "id": "q4", "type": "scenario", "scenario": "A workflow has a trigger plus 4 actions and will run 1,000 times a month.", "prompt": "Roughly how much usage is that on each platform?",
+    {
+     "id": "a",
+     "text": "Nothing",
+     "correct": false,
+     "explanation": "Google announced the move to skills in 2026."
+    },
+    {
+     "id": "b",
+     "text": "They're becoming paid-only",
+     "correct": false,
+     "explanation": "Skills are being made available to free users too."
+    },
+    {
+     "id": "c",
+     "text": "They're being replaced by skills, with personal accounts moving first and Workspace business accounts later",
+     "correct": true,
+     "explanation": "Correct. Check Google's current timeline before advising clients."
+    },
+    {
+     "id": "d",
+     "text": "They're becoming custom GPTs",
+     "correct": false,
+     "explanation": "Custom GPTs are an OpenAI product."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "scenario",
+   "scenario": "A workflow has a trigger plus 4 actions and will run 1,000 times a month.",
+   "prompt": "Roughly how much usage is that on each platform?",
    "options": [
-    { "id": "a", "text": "Zapier about 4,000 tasks; Make about 5,000 credits; n8n 1,000 executions", "correct": true, "explanation": "Correct. Zapier counts actions, Make counts every module including the trigger, and n8n counts whole runs." },
-    { "id": "b", "text": "All three: 1,000", "correct": false, "explanation": "Only n8n counts whole runs." },
-    { "id": "c", "text": "All three: 5,000", "correct": false, "explanation": "Zapier doesn't count the trigger, and n8n counts runs." },
-    { "id": "d", "text": "It's free on all platforms", "correct": false, "explanation": "This volume exceeds free plans." } ] },
- { "id": "q5", "type": "single", "prompt": "Which platform suits a business that lives in Outlook, SharePoint and Teams?",
+    {
+     "id": "a",
+     "text": "All three: 1,000",
+     "correct": false,
+     "explanation": "Only n8n counts whole runs."
+    },
+    {
+     "id": "b",
+     "text": "All three: 5,000",
+     "correct": false,
+     "explanation": "Zapier doesn't count the trigger, and n8n counts runs."
+    },
+    {
+     "id": "c",
+     "text": "It's free on all platforms",
+     "correct": false,
+     "explanation": "This volume exceeds free plans."
+    },
+    {
+     "id": "d",
+     "text": "Zapier about 4,000 tasks; Make about 5,000 credits; n8n 1,000 executions",
+     "correct": true,
+     "explanation": "Correct. Zapier counts actions, Make counts every module including the trigger, and n8n counts whole runs."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "single",
+   "prompt": "Which platform suits a business that lives in Outlook, SharePoint and Teams?",
    "options": [
-    { "id": "a", "text": "Power Automate", "correct": true, "explanation": "Correct. Standard Microsoft connectors are included with many Microsoft 365 plans." },
-    { "id": "b", "text": "n8n self-hosted", "correct": false, "explanation": "It's possible, but more technical and not the natural fit." },
-    { "id": "c", "text": "None can connect to Microsoft", "correct": false, "explanation": "All the main platforms can." },
-    { "id": "d", "text": "A website chatbot", "correct": false, "explanation": "That's not an automation platform." } ] },
- { "id": "q6", "type": "multi", "prompt": "Which make a website chatbot safe for a small business? Choose all that apply.",
+    {
+     "id": "a",
+     "text": "Power Automate",
+     "correct": true,
+     "explanation": "Correct. Standard Microsoft connectors are included with many Microsoft 365 plans."
+    },
+    {
+     "id": "b",
+     "text": "A website chatbot",
+     "correct": false,
+     "explanation": "That's not an automation platform."
+    },
+    {
+     "id": "c",
+     "text": "None can connect to Microsoft",
+     "correct": false,
+     "explanation": "All the main platforms can."
+    },
+    {
+     "id": "d",
+     "text": "n8n self-hosted",
+     "correct": false,
+     "explanation": "It's possible, but more technical and not the natural fit."
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "type": "multi",
+   "prompt": "Which make a website chatbot safe for a small business? Choose all that apply.",
    "options": [
-    { "id": "a", "text": "Answers grounded in approved business information", "correct": true, "explanation": "Yes. It reduces made-up answers." },
-    { "id": "b", "text": "A clear handover to a human", "correct": true, "explanation": "Yes. That's essential." },
-    { "id": "c", "text": "Avoiding prices and promises it can't check", "correct": true, "explanation": "Yes. The business is responsible for what it says." },
-    { "id": "d", "text": "Pretending to be a member of staff", "correct": false, "explanation": "No. Be honest that it's AI." } ] },
- { "id": "q7", "type": "single", "prompt": "Why should a voice agent route a caller reporting a gas smell straight to a person and the emergency number?",
+    {
+     "id": "a",
+     "text": "Answers grounded in approved business information",
+     "correct": true,
+     "explanation": "Yes. It reduces made-up answers."
+    },
+    {
+     "id": "b",
+     "text": "Pretending to be a member of staff",
+     "correct": false,
+     "explanation": "No. Be honest that it's AI."
+    },
+    {
+     "id": "c",
+     "text": "Avoiding prices and promises it can't check",
+     "correct": true,
+     "explanation": "Yes. The business is responsible for what it says."
+    },
+    {
+     "id": "d",
+     "text": "A clear handover to a human",
+     "correct": true,
+     "explanation": "Yes. That's essential."
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "type": "single",
+   "prompt": "Why should a voice agent route a caller reporting a gas smell straight to a person and the emergency number?",
    "options": [
-    { "id": "a", "text": "It's cheaper", "correct": false, "explanation": "The reason is safety, not cost." },
-    { "id": "b", "text": "Safety-critical situations need a human and the proper emergency service, never an AI message-taker", "correct": true, "explanation": "Correct. This is a red-light use (lesson 1.3)." },
-    { "id": "c", "text": "AI can't understand the word 'gas'", "correct": false, "explanation": "It can. The issue is responsibility and urgency." },
-    { "id": "d", "text": "It isn't necessary", "correct": false, "explanation": "It's essential." } ] },
- { "id": "q8", "type": "single", "prompt": "What's the most common AI risk in small businesses?",
+    {
+     "id": "a",
+     "text": "It isn't necessary",
+     "correct": false,
+     "explanation": "It's essential."
+    },
+    {
+     "id": "b",
+     "text": "Safety-critical situations need a human and the proper emergency service, never an AI message-taker",
+     "correct": true,
+     "explanation": "Correct. This is a red-light use (lesson 1.3)."
+    },
+    {
+     "id": "c",
+     "text": "It's cheaper",
+     "correct": false,
+     "explanation": "The reason is safety, not cost."
+    },
+    {
+     "id": "d",
+     "text": "AI can't understand the word 'gas'",
+     "correct": false,
+     "explanation": "It can. The issue is responsibility and urgency."
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "type": "single",
+   "prompt": "What's the most common AI risk in small businesses?",
    "options": [
-    { "id": "a", "text": "Robots taking over", "correct": false, "explanation": "That's hype, not a real risk." },
-    { "id": "b", "text": "Staff using free personal accounts for work and pasting in customer data", "correct": true, "explanation": "Correct. It's quiet and common, and you should find it in discovery." },
-    { "id": "c", "text": "AI being too slow", "correct": false, "explanation": "Speed is rarely the issue." },
-    { "id": "d", "text": "AI being too cheap", "correct": false, "explanation": "Cost isn't a risk in that sense." } ] },
- { "id": "q9", "type": "single", "prompt": "What's the strongest reason to audit a client's existing software stack early in discovery?",
+    {
+     "id": "a",
+     "text": "AI being too slow",
+     "correct": false,
+     "explanation": "Speed is rarely the issue."
+    },
+    {
+     "id": "b",
+     "text": "AI being too cheap",
+     "correct": false,
+     "explanation": "Cost isn't a risk in that sense."
+    },
+    {
+     "id": "c",
+     "text": "Robots taking over",
+     "correct": false,
+     "explanation": "That's hype, not a real risk."
+    },
+    {
+     "id": "d",
+     "text": "Staff using free personal accounts for work and pasting in customer data",
+     "correct": true,
+     "explanation": "Correct. It's quiet and common, and you should find it in discovery."
+    }
+   ]
+  },
+  {
+   "id": "q9",
+   "type": "single",
+   "prompt": "What's the strongest reason to audit a client's existing software stack early in discovery?",
    "options": [
-    { "id": "a", "text": "To criticise their choices", "correct": false, "explanation": "The aim is to find value, not fault." },
-    { "id": "b", "text": "It finds free quick wins, avoids selling them what they already have, and shows where the gaps between tools are", "correct": true, "explanation": "Correct. It shapes every later recommendation." },
-    { "id": "c", "text": "To sell them new software", "correct": false, "explanation": "You're an adviser, not a reseller." },
-    { "id": "d", "text": "It's required by law", "correct": false, "explanation": "It's not a legal requirement, just good practice." } ] },
- { "id": "q10", "type": "single", "prompt": "When is a general AI assistant the right answer on the decision tree?",
+    {
+     "id": "a",
+     "text": "It's required by law",
+     "correct": false,
+     "explanation": "It's not a legal requirement, just good practice."
+    },
+    {
+     "id": "b",
+     "text": "To criticise their choices",
+     "correct": false,
+     "explanation": "The aim is to find value, not fault."
+    },
+    {
+     "id": "c",
+     "text": "To sell them new software",
+     "correct": false,
+     "explanation": "You're an adviser, not a reseller."
+    },
+    {
+     "id": "d",
+     "text": "It finds free quick wins, avoids selling them what they already have, and shows where the gaps between tools are",
+     "correct": true,
+     "explanation": "Correct. It shapes every later recommendation."
+    }
+   ]
+  },
+  {
+   "id": "q10",
+   "type": "single",
+   "prompt": "When is a general AI assistant the right answer on the decision tree?",
    "options": [
-    { "id": "a", "text": "For one-off or occasional tasks done by one person", "correct": true, "explanation": "Correct. A good prompt (Module 3) is enough; no build is needed." },
-    { "id": "b", "text": "For high-volume work that crosses several systems", "correct": false, "explanation": "That calls for automation." },
-    { "id": "c", "text": "Never", "correct": false, "explanation": "It's often the simplest correct answer." },
-    { "id": "d", "text": "Only for image generation", "correct": false, "explanation": "Assistants handle text, documents, images and more." } ] },
- { "id": "q11", "type": "multi", "prompt": "Which are good uses of AI video tools for a small firm? Choose all that apply.",
+    {
+     "id": "a",
+     "text": "For one-off or occasional tasks done by one person",
+     "correct": true,
+     "explanation": "Correct. A good prompt (Module 3) is enough; no build is needed."
+    },
+    {
+     "id": "b",
+     "text": "For high-volume work that crosses several systems",
+     "correct": false,
+     "explanation": "That calls for automation."
+    },
+    {
+     "id": "c",
+     "text": "Only for image generation",
+     "correct": false,
+     "explanation": "Assistants handle text, documents, images and more."
+    },
+    {
+     "id": "d",
+     "text": "Never",
+     "correct": false,
+     "explanation": "It's often the simplest correct answer."
+    }
+   ]
+  },
+  {
+   "id": "q11",
+   "type": "multi",
+   "prompt": "Which are good uses of AI video tools for a small firm? Choose all that apply.",
    "options": [
-    { "id": "a", "text": "Adding captions to real job walkthrough videos", "correct": true, "explanation": "Yes. It's mature and saves time." },
-    { "id": "b", "text": "Cutting a long video into short social clips", "correct": true, "explanation": "Yes, a common time-saver." },
-    { "id": "c", "text": "Generating a fake video of a finished project", "correct": false, "explanation": "No. That misleads customers." },
-    { "id": "d", "text": "Resizing videos for different platforms", "correct": true, "explanation": "Yes. It's simple and effective." } ] },
- { "id": "q12", "type": "scenario", "scenario": "An owner asks: 'Can we have a chatbot on our website?' The firm gets about 20 web visits a day; most enquiries come by phone and WhatsApp.", "prompt": "What's your best response?",
+    {
+     "id": "a",
+     "text": "Generating a fake video of a finished project",
+     "correct": false,
+     "explanation": "No. That misleads customers."
+    },
+    {
+     "id": "b",
+     "text": "Resizing videos for different platforms",
+     "correct": true,
+     "explanation": "Yes. It's simple and effective."
+    },
+    {
+     "id": "c",
+     "text": "Cutting a long video into short social clips",
+     "correct": true,
+     "explanation": "Yes, a common time-saver."
+    },
+    {
+     "id": "d",
+     "text": "Adding captions to real job walkthrough videos",
+     "correct": true,
+     "explanation": "Yes. It's mature and saves time."
+    }
+   ]
+  },
+  {
+   "id": "q12",
+   "type": "scenario",
+   "scenario": "An owner asks: 'Can we have a chatbot on our website?' The firm gets about 20 web visits a day; most enquiries come by phone and WhatsApp.",
+   "prompt": "What's your best response?",
    "options": [
-    { "id": "a", "text": "Yes, let's install the most advanced one available", "correct": false, "explanation": "Low traffic means little value, so fix where the enquiries actually come from." },
-    { "id": "b", "text": "Explore it, but first fix where most enquiries arrive: missed-call text-back and fast, approved replies to WhatsApp and forms", "correct": true, "explanation": "Correct. Put effort where the volume is." },
-    { "id": "c", "text": "Chatbots are illegal", "correct": false, "explanation": "They're not." },
-    { "id": "d", "text": "Websites don't matter", "correct": false, "explanation": "They do, but a chatbot isn't the priority here." } ] }
-]}
+    {
+     "id": "a",
+     "text": "Websites don't matter",
+     "correct": false,
+     "explanation": "They do, but a chatbot isn't the priority here."
+    },
+    {
+     "id": "b",
+     "text": "Explore it, but first fix where most enquiries arrive: missed-call text-back and fast, approved replies to WhatsApp and forms",
+     "correct": true,
+     "explanation": "Correct. Put effort where the volume is."
+    },
+    {
+     "id": "c",
+     "text": "Chatbots are illegal",
+     "correct": false,
+     "explanation": "They're not."
+    },
+    {
+     "id": "d",
+     "text": "Yes, let's install the most advanced one available",
+     "correct": false,
+     "explanation": "Low traffic means little value, so fix where the enquiries actually come from."
+    }
+   ]
+  }
+ ]
+}

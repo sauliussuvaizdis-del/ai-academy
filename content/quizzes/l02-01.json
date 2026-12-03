@@ -1,32 +1,163 @@
-{ "id": "l02-01", "title": "Lesson 2.1 quiz", "kind": "lesson", "questions": [
- { "id": "q1", "type": "single", "prompt": "A client's business runs entirely on Microsoft 365. Which assistant should you look at first?",
+{
+ "id": "l02-01",
+ "title": "Lesson 2.1 quiz",
+ "kind": "lesson",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "A client's business runs entirely on Microsoft 365. Which assistant should you look at first?",
    "options": [
-    { "id": "a", "text": "Gemini", "correct": false, "explanation": "Gemini fits best in Google Workspace businesses, where it can see Gmail, Docs and Drive." },
-    { "id": "b", "text": "Microsoft Copilot (Copilot Chat is included; Copilot Business works inside Outlook, Word, Excel and Teams)", "correct": true, "explanation": "Correct. Start with the assistant that can work where the business's emails and files already live." },
-    { "id": "c", "text": "Whichever is newest", "correct": false, "explanation": "Fit with existing software and data protection matter more than novelty." },
-    { "id": "d", "text": "None: AI doesn't work with Microsoft 365", "correct": false, "explanation": "Copilot is built into Microsoft 365." } ] },
- { "id": "q2", "type": "single", "prompt": "What is the main reason to move staff from free personal AI accounts to a business plan?",
+    {
+     "id": "a",
+     "text": "Microsoft Copilot (Copilot Chat is included; Copilot Business works inside Outlook, Word, Excel and Teams)",
+     "correct": true,
+     "explanation": "Correct. Start with the assistant that can work where the business's emails and files already live."
+    },
+    {
+     "id": "b",
+     "text": "Whichever is newest",
+     "correct": false,
+     "explanation": "Fit with existing software and data protection matter more than novelty."
+    },
+    {
+     "id": "c",
+     "text": "Gemini",
+     "correct": false,
+     "explanation": "Gemini fits best in Google Workspace businesses, where it can see Gmail, Docs and Drive."
+    },
+    {
+     "id": "d",
+     "text": "None: AI doesn't work with Microsoft 365",
+     "correct": false,
+     "explanation": "Copilot is built into Microsoft 365."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "What is the main reason to move staff from free personal AI accounts to a business plan?",
    "options": [
-    { "id": "a", "text": "Business plans write better", "correct": false, "explanation": "The underlying models are broadly similar. The difference is data protection and control." },
-    { "id": "b", "text": "Business plans typically don't use data for training by default, add admin control and provide data processing terms", "correct": true, "explanation": "Correct. That's what makes them suitable for customer and commercial information." },
-    { "id": "c", "text": "Personal plans are illegal for business use", "correct": false, "explanation": "They're not illegal, but they make UK GDPR compliance much harder when client data is involved." },
-    { "id": "d", "text": "Business plans are free", "correct": false, "explanation": "They cost more per user, typically about £15–£20 a month." } ] },
- { "id": "q3", "type": "scenario", "scenario": "In discovery, you learn three staff at a lettings agency use free ChatGPT on their own accounts, pasting in tenant emails.", "prompt": "What's the best recommendation?",
+    {
+     "id": "a",
+     "text": "Personal plans are illegal for business use",
+     "correct": false,
+     "explanation": "They're not illegal, but they make UK GDPR compliance much harder when client data is involved."
+    },
+    {
+     "id": "b",
+     "text": "Business plans write better",
+     "correct": false,
+     "explanation": "The underlying models are broadly similar. The difference is data protection and control."
+    },
+    {
+     "id": "c",
+     "text": "Business plans are free",
+     "correct": false,
+     "explanation": "They cost more per user, typically about £15–£20 a month."
+    },
+    {
+     "id": "d",
+     "text": "Business plans typically don't use data for training by default, add admin control and provide data processing terms",
+     "correct": true,
+     "explanation": "Correct. That's what makes them suitable for customer and commercial information."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "scenario",
+   "scenario": "In discovery, you learn three staff at a lettings agency use free ChatGPT on their own accounts, pasting in tenant emails.",
+   "prompt": "What's the best recommendation?",
    "options": [
-    { "id": "a", "text": "Ban AI completely", "correct": false, "explanation": "Staff clearly find it useful, so a ban usually just drives it underground." },
-    { "id": "b", "text": "Move the work onto a business plan with admin control, have staff switch off training and clear personal histories, and agree a simple AI use policy", "correct": true, "explanation": "Correct. Keep the benefit and remove the risk." },
-    { "id": "c", "text": "Do nothing: it's their own account", "correct": false, "explanation": "The agency is the data controller for tenant data, so it carries the risk." },
-    { "id": "d", "text": "Ask them to use incognito browser windows", "correct": false, "explanation": "Browser incognito mode doesn't change what the AI provider does with the data." } ] },
- { "id": "q4", "type": "single", "prompt": "Since August 2026, how can a sole trader on a personal ChatGPT plan set up a reusable assistant with standing instructions and files?",
+    {
+     "id": "a",
+     "text": "Do nothing: it's their own account",
+     "correct": false,
+     "explanation": "The agency is the data controller for tenant data, so it carries the risk."
+    },
+    {
+     "id": "b",
+     "text": "Ask them to use incognito browser windows",
+     "correct": false,
+     "explanation": "Browser incognito mode doesn't change what the AI provider does with the data."
+    },
+    {
+     "id": "c",
+     "text": "Ban AI completely",
+     "correct": false,
+     "explanation": "Staff clearly find it useful, so a ban usually just drives it underground."
+    },
+    {
+     "id": "d",
+     "text": "Move the work onto a business plan with admin control, have staff switch off training and clear personal histories, and agree a simple AI use policy",
+     "correct": true,
+     "explanation": "Correct. Keep the benefit and remove the risk."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "single",
+   "prompt": "Since August 2026, how can a sole trader on a personal ChatGPT plan set up a reusable assistant with standing instructions and files?",
    "options": [
-    { "id": "a", "text": "Create a new custom GPT", "correct": false, "explanation": "Creating new custom GPTs has been limited to Business, Enterprise and Edu workspaces." },
-    { "id": "b", "text": "Use a ChatGPT Project", "correct": true, "explanation": "Correct. Projects hold instructions and files and are available on personal plans." },
-    { "id": "c", "text": "It isn't possible", "correct": false, "explanation": "Projects do this job." },
-    { "id": "d", "text": "Use Gemini Gems inside ChatGPT", "correct": false, "explanation": "Gems are a Google feature (now becoming skills), not part of ChatGPT." } ] },
- { "id": "q5", "type": "multi", "prompt": "Which are sensible steps when recommending an assistant to a small firm? Choose all that apply.",
+    {
+     "id": "a",
+     "text": "Create a new custom GPT",
+     "correct": false,
+     "explanation": "Creating new custom GPTs has been limited to Business, Enterprise and Edu workspaces."
+    },
+    {
+     "id": "b",
+     "text": "It isn't possible",
+     "correct": false,
+     "explanation": "Projects do this job."
+    },
+    {
+     "id": "c",
+     "text": "Use Gemini Gems inside ChatGPT",
+     "correct": false,
+     "explanation": "Gems are a Google feature (now becoming skills), not part of ChatGPT."
+    },
+    {
+     "id": "d",
+     "text": "Use a ChatGPT Project",
+     "correct": true,
+     "explanation": "Correct. Projects hold instructions and files and are available on personal plans."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "multi",
+   "prompt": "Which are sensible steps when recommending an assistant to a small firm? Choose all that apply.",
    "options": [
-    { "id": "a", "text": "Check whether they use Google Workspace or Microsoft 365", "correct": true, "explanation": "Yes. It usually decides the first choice." },
-    { "id": "b", "text": "Start with the people who write and read the most", "correct": true, "explanation": "Yes. Prove the value before buying seats for everyone." },
-    { "id": "c", "text": "Check current prices on the provider's page before the proposal", "correct": true, "explanation": "Yes. Prices change several times a year." },
-    { "id": "d", "text": "Buy two overlapping paid assistants for every member of staff", "correct": false, "explanation": "That usually pays twice for the same thing." } ] }
-]}
+    {
+     "id": "a",
+     "text": "Check current prices on the provider's page before the proposal",
+     "correct": true,
+     "explanation": "Yes. Prices change several times a year."
+    },
+    {
+     "id": "b",
+     "text": "Buy two overlapping paid assistants for every member of staff",
+     "correct": false,
+     "explanation": "That usually pays twice for the same thing."
+    },
+    {
+     "id": "c",
+     "text": "Start with the people who write and read the most",
+     "correct": true,
+     "explanation": "Yes. Prove the value before buying seats for everyone."
+    },
+    {
+     "id": "d",
+     "text": "Check whether they use Google Workspace or Microsoft 365",
+     "correct": true,
+     "explanation": "Yes. It usually decides the first choice."
+    }
+   ]
+  }
+ ]
+}

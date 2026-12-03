@@ -10,21 +10,21 @@
    "options": [
     {
      "id": "a",
+     "text": "In the handover document",
+     "correct": false,
+     "explanation": "Documents get shared."
+    },
+    {
+     "id": "b",
      "text": "In the automation platform's connection settings or a password manager",
      "correct": true,
      "explanation": "Correct: in the automation platform's connection settings or a password manager."
     },
     {
-     "id": "b",
+     "id": "c",
      "text": "In an email to the client",
      "correct": false,
      "explanation": "Emails can be forwarded and leaked."
-    },
-    {
-     "id": "c",
-     "text": "In the handover document",
-     "correct": false,
-     "explanation": "Documents get shared."
     },
     {
      "id": "d",
@@ -41,27 +41,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Giving each person and connection only the access it needs",
-     "correct": true,
-     "explanation": "Correct: giving each person and connection only the access it needs."
-    },
-    {
-     "id": "b",
-     "text": "Giving everyone admin access",
-     "correct": false,
-     "explanation": "The opposite."
-    },
-    {
-     "id": "c",
      "text": "Charging the least",
      "correct": false,
      "explanation": "Not a pricing term."
     },
     {
-     "id": "d",
+     "id": "b",
      "text": "Using the cheapest plan",
      "correct": false,
      "explanation": "Not related."
+    },
+    {
+     "id": "c",
+     "text": "Giving everyone admin access",
+     "correct": false,
+     "explanation": "The opposite."
+    },
+    {
+     "id": "d",
+     "text": "Giving each person and connection only the access it needs",
+     "correct": true,
+     "explanation": "Correct: giving each person and connection only the access it needs."
     }
    ]
   },
@@ -78,15 +78,15 @@
     },
     {
      "id": "b",
-     "text": "One named API key per build",
-     "correct": true,
-     "explanation": "Yes. Easy to revoke."
-    },
-    {
-     "id": "c",
      "text": "Spending caps on AI accounts",
      "correct": true,
      "explanation": "Yes. Limits damage."
+    },
+    {
+     "id": "c",
+     "text": "One named API key per build",
+     "correct": true,
+     "explanation": "Yes. Easy to revoke."
     },
     {
      "id": "d",
@@ -104,27 +104,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Confirm by phone on a known number before changing anything; never automate bank-detail changes",
-     "correct": true,
-     "explanation": "Correct: confirm by phone on a known number before changing anything; never automate bank-detail changes."
-    },
-    {
-     "id": "b",
      "text": "Reply to the email to confirm",
      "correct": false,
      "explanation": "The fraudster controls that email."
     },
     {
-     "id": "c",
-     "text": "Let the AI update it automatically",
-     "correct": false,
-     "explanation": "Never automate this."
-    },
-    {
-     "id": "d",
+     "id": "b",
      "text": "Change it straight away",
      "correct": false,
      "explanation": "Classic invoice fraud."
+    },
+    {
+     "id": "c",
+     "text": "Confirm by phone on a known number before changing anything; never automate bank-detail changes",
+     "correct": true,
+     "explanation": "Correct: confirm by phone on a known number before changing anything; never automate bank-detail changes."
+    },
+    {
+     "id": "d",
+     "text": "Let the AI update it automatically",
+     "correct": false,
+     "explanation": "Never automate this."
     }
    ]
   },
@@ -135,27 +135,27 @@
    "options": [
     {
      "id": "a",
-     "text": "They own the build and data, costs are clear, and handover is clean",
-     "correct": true,
-     "explanation": "Correct: they own the build and data, costs are clear, and handover is clean."
-    },
-    {
-     "id": "b",
      "text": "It's required by law",
      "correct": false,
      "explanation": "It's good practice, not a legal requirement."
     },
     {
-     "id": "c",
-     "text": "So you can't access it",
-     "correct": false,
-     "explanation": "You're invited as a user."
-    },
-    {
-     "id": "d",
+     "id": "b",
      "text": "It's cheaper for you",
      "correct": false,
      "explanation": "Ownership is the reason."
+    },
+    {
+     "id": "c",
+     "text": "They own the build and data, costs are clear, and handover is clean",
+     "correct": true,
+     "explanation": "Correct: they own the build and data, costs are clear, and handover is clean."
+    },
+    {
+     "id": "d",
+     "text": "So you can't access it",
+     "correct": false,
+     "explanation": "You're invited as a user."
     }
    ]
   }

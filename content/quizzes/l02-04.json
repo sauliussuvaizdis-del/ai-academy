@@ -1,32 +1,162 @@
-{ "id": "l02-04", "title": "Lesson 2.4 quiz", "kind": "lesson", "questions": [
- { "id": "q1", "type": "single", "prompt": "What does 'grounding' a chatbot mean?",
+{
+ "id": "l02-04",
+ "title": "Lesson 2.4 quiz",
+ "kind": "lesson",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "What does 'grounding' a chatbot mean?",
    "options": [
-    { "id": "a", "text": "Switching it off at night", "correct": false, "explanation": "That's not what grounding means." },
-    { "id": "b", "text": "Making it answer only from the business's own approved information", "correct": true, "explanation": "Correct. It reduces made-up answers." },
-    { "id": "c", "text": "Connecting it to the electrical earth", "correct": false, "explanation": "A good trades joke, but no." },
-    { "id": "d", "text": "Giving it general internet knowledge", "correct": false, "explanation": "That's the opposite of grounding." } ] },
- { "id": "q2", "type": "single", "prompt": "What did the Air Canada chatbot case (February 2024) establish?",
+    {
+     "id": "a",
+     "text": "Switching it off at night",
+     "correct": false,
+     "explanation": "That's not what grounding means."
+    },
+    {
+     "id": "b",
+     "text": "Giving it general internet knowledge",
+     "correct": false,
+     "explanation": "That's the opposite of grounding."
+    },
+    {
+     "id": "c",
+     "text": "Making it answer only from the business's own approved information",
+     "correct": true,
+     "explanation": "Correct. It reduces made-up answers."
+    },
+    {
+     "id": "d",
+     "text": "Connecting it to the electrical earth",
+     "correct": false,
+     "explanation": "A good trades joke, but no."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "What did the Air Canada chatbot case (February 2024) establish?",
    "options": [
-    { "id": "a", "text": "Chatbots are banned in Canada", "correct": false, "explanation": "No ban was involved." },
-    { "id": "b", "text": "A business can be held responsible for wrong information its chatbot gives customers", "correct": true, "explanation": "Correct. The tribunal didn't accept that the chatbot was separately responsible for its own answers." },
-    { "id": "c", "text": "Chatbots can't give refund information", "correct": false, "explanation": "The issue was that the information was wrong." },
-    { "id": "d", "text": "Customers can't rely on websites", "correct": false, "explanation": "It found the customer could reasonably rely on the chatbot." } ] },
- { "id": "q3", "type": "single", "prompt": "For a small plumbing firm missing about a dozen calls a week, what's usually the best first fix?",
+    {
+     "id": "a",
+     "text": "Chatbots are banned in Canada",
+     "correct": false,
+     "explanation": "No ban was involved."
+    },
+    {
+     "id": "b",
+     "text": "A business can be held responsible for wrong information its chatbot gives customers",
+     "correct": true,
+     "explanation": "Correct. The tribunal didn't accept that the chatbot was separately responsible for its own answers."
+    },
+    {
+     "id": "c",
+     "text": "Chatbots can't give refund information",
+     "correct": false,
+     "explanation": "The issue was that the information was wrong."
+    },
+    {
+     "id": "d",
+     "text": "Customers can't rely on websites",
+     "correct": false,
+     "explanation": "It found the customer could reasonably rely on the chatbot."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "single",
+   "prompt": "For a small plumbing firm missing about a dozen calls a week, what's usually the best first fix?",
    "options": [
-    { "id": "a", "text": "A full AI receptionist on day one", "correct": false, "explanation": "It can work, but it's more complex and expensive as a first step." },
-    { "id": "b", "text": "Missed-call text-back", "correct": true, "explanation": "Correct. It's cheap, reliable and catches much of the value. Add voice AI later." },
-    { "id": "c", "text": "A website chatbot", "correct": false, "explanation": "Most trades enquiries come by phone, so this doesn't address missed calls." },
-    { "id": "d", "text": "Hiring a full-time receptionist", "correct": false, "explanation": "That's an option, but it's much more costly than testing an automated fix first." } ] },
- { "id": "q4", "type": "multi", "prompt": "Which features should a safe AI receptionist have? Choose all that apply.",
+    {
+     "id": "a",
+     "text": "Hiring a full-time receptionist",
+     "correct": false,
+     "explanation": "That's an option, but it's much more costly than testing an automated fix first."
+    },
+    {
+     "id": "b",
+     "text": "A full AI receptionist on day one",
+     "correct": false,
+     "explanation": "It can work, but it's more complex and expensive as a first step."
+    },
+    {
+     "id": "c",
+     "text": "A website chatbot",
+     "correct": false,
+     "explanation": "Most trades enquiries come by phone, so this doesn't address missed calls."
+    },
+    {
+     "id": "d",
+     "text": "Missed-call text-back",
+     "correct": true,
+     "explanation": "Correct. It's cheap, reliable and catches much of the value. Add voice AI later."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "multi",
+   "prompt": "Which features should a safe AI receptionist have? Choose all that apply.",
    "options": [
-    { "id": "a", "text": "It tells callers they're speaking to an AI assistant", "correct": true, "explanation": "Yes. That's honest and protects the business's reputation." },
-    { "id": "b", "text": "A route to a human, with emergencies going straight to a person", "correct": true, "explanation": "Yes. Never trap a caller with a real emergency." },
-    { "id": "c", "text": "It quotes prices from its own general knowledge", "correct": false, "explanation": "No. Prices must come from approved information or a human." },
-    { "id": "d", "text": "Call recording explained in the greeting and privacy notice", "correct": true, "explanation": "Yes. That's needed for transparency under UK GDPR (Module 9)." } ] },
- { "id": "q5", "type": "single", "prompt": "What must you do when using an AI note-taker in a meeting with a client's customer?",
+    {
+     "id": "a",
+     "text": "Call recording explained in the greeting and privacy notice",
+     "correct": true,
+     "explanation": "Yes. That's needed for transparency under UK GDPR (Module 9)."
+    },
+    {
+     "id": "b",
+     "text": "It tells callers they're speaking to an AI assistant",
+     "correct": true,
+     "explanation": "Yes. That's honest and protects the business's reputation."
+    },
+    {
+     "id": "c",
+     "text": "A route to a human, with emergencies going straight to a person",
+     "correct": true,
+     "explanation": "Yes. Never trap a caller with a real emergency."
+    },
+    {
+     "id": "d",
+     "text": "It quotes prices from its own general knowledge",
+     "correct": false,
+     "explanation": "No. Prices must come from approved information or a human."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "single",
+   "prompt": "What must you do when using an AI note-taker in a meeting with a client's customer?",
    "options": [
-    { "id": "a", "text": "Nothing: it's only notes", "correct": false, "explanation": "Recording and transcription involve personal data and need transparency." },
-    { "id": "b", "text": "Tell them it's being recorded and transcribed and why, get agreement, and check the action items afterwards", "correct": true, "explanation": "Correct. Consent, clear storage and a human check of the summary." },
-    { "id": "c", "text": "Hide the bot so it doesn't distract", "correct": false, "explanation": "Covert recording damages trust and may breach data-protection rules." },
-    { "id": "d", "text": "Post the transcript publicly", "correct": false, "explanation": "Transcripts contain personal data and should be stored securely." } ] }
-]}
+    {
+     "id": "a",
+     "text": "Post the transcript publicly",
+     "correct": false,
+     "explanation": "Transcripts contain personal data and should be stored securely."
+    },
+    {
+     "id": "b",
+     "text": "Tell them it's being recorded and transcribed and why, get agreement, and check the action items afterwards",
+     "correct": true,
+     "explanation": "Correct. Consent, clear storage and a human check of the summary."
+    },
+    {
+     "id": "c",
+     "text": "Hide the bot so it doesn't distract",
+     "correct": false,
+     "explanation": "Covert recording damages trust and may breach data-protection rules."
+    },
+    {
+     "id": "d",
+     "text": "Nothing: it's only notes",
+     "correct": false,
+     "explanation": "Recording and transcription involve personal data and need transparency."
+    }
+   ]
+  }
+ ]
+}

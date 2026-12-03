@@ -10,27 +10,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Big bets",
-     "correct": false,
-     "explanation": "Risky as a first project, before trust is built."
-    },
-    {
-     "id": "b",
-     "text": "Quick wins: high impact and easy to deliver",
-     "correct": true,
-     "explanation": "Correct. They prove value fast and build trust."
-    },
-    {
-     "id": "c",
      "text": "Avoid for now",
      "correct": false,
      "explanation": "As the name suggests, park these."
     },
     {
-     "id": "d",
+     "id": "b",
      "text": "Nice to haves",
      "correct": false,
      "explanation": "Bundle these in later; they're not the lead."
+    },
+    {
+     "id": "c",
+     "text": "Big bets",
+     "correct": false,
+     "explanation": "Risky as a first project, before trust is built."
+    },
+    {
+     "id": "d",
+     "text": "Quick wins: high impact and easy to deliver",
+     "correct": true,
+     "explanation": "Correct. They prove value fast and build trust."
     }
    ]
   },
@@ -41,9 +41,9 @@
    "options": [
     {
      "id": "a",
-     "text": "Messy or scattered data",
+     "text": "Staff having to change how they work",
      "correct": true,
-     "explanation": "Yes. Data readiness is a big part of ease."
+     "explanation": "Yes. Change takes effort and time."
     },
     {
      "id": "b",
@@ -53,15 +53,15 @@
     },
     {
      "id": "c",
-     "text": "Staff having to change how they work",
-     "correct": true,
-     "explanation": "Yes. Change takes effort and time."
-    },
-    {
-     "id": "d",
      "text": "High risk needing careful review",
      "correct": true,
      "explanation": "Yes, it adds design and running effort."
+    },
+    {
+     "id": "d",
+     "text": "Messy or scattered data",
+     "correct": true,
+     "explanation": "Yes. Data readiness is a big part of ease."
     }
    ]
   },
@@ -72,21 +72,21 @@
    "options": [
     {
      "id": "a",
-     "text": "Quick wins build trust and cash flow, which funds and justifies the bigger project",
-     "correct": true,
-     "explanation": "Correct, this is the right answer."
-    },
-    {
-     "id": "b",
      "text": "Big bets are never worth doing",
      "correct": false,
      "explanation": "They are, once trust and data are ready."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Clients prefer cheap things",
      "correct": false,
      "explanation": "The reason is trust and evidence, not just cost."
+    },
+    {
+     "id": "c",
+     "text": "Quick wins build trust and cash flow, which funds and justifies the bigger project",
+     "correct": true,
+     "explanation": "Correct, this is the right answer."
     },
     {
      "id": "d",
@@ -135,15 +135,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Never: it's fixed once agreed",
-     "correct": false,
-     "explanation": "Tools and businesses change."
-    },
-    {
-     "id": "b",
      "text": "Quarterly, because tools change and big bets can become quick wins",
      "correct": true,
      "explanation": "Correct, and it's a natural part of a retainer."
+    },
+    {
+     "id": "b",
+     "text": "Only if the client complains",
+     "correct": false,
+     "explanation": "A planned review is better."
     },
     {
      "id": "c",
@@ -153,9 +153,9 @@
     },
     {
      "id": "d",
-     "text": "Only if the client complains",
+     "text": "Never: it's fixed once agreed",
      "correct": false,
-     "explanation": "A planned review is better."
+     "explanation": "Tools and businesses change."
     }
    ]
   }

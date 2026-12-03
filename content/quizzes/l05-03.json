@@ -10,9 +10,9 @@
    "options": [
     {
      "id": "a",
-     "text": "Repetitive",
+     "text": "Rule-based with judgement",
      "correct": true,
-     "explanation": "Yes, it happens the same way again and again."
+     "explanation": "Yes, you can explain how a good person does it."
     },
     {
      "id": "b",
@@ -22,15 +22,15 @@
     },
     {
      "id": "c",
-     "text": "High-volume and delay-sensitive",
+     "text": "Repetitive",
      "correct": true,
-     "explanation": "Yes, these are two of the criteria."
+     "explanation": "Yes, it happens the same way again and again."
     },
     {
      "id": "d",
-     "text": "Rule-based with judgement",
+     "text": "High-volume and delay-sensitive",
      "correct": true,
-     "explanation": "Yes, you can explain how a good person does it."
+     "explanation": "Yes, these are two of the criteria."
     }
    ]
   },
@@ -47,21 +47,21 @@
     },
     {
      "id": "b",
+     "text": "Nothing",
+     "correct": false,
+     "explanation": "It's a real, fixable problem."
+    },
+    {
+     "id": "c",
      "text": "A process fix: one current price list with an owner",
      "correct": true,
      "explanation": "Correct. Fix the data first; AI may help later."
     },
     {
-     "id": "c",
+     "id": "d",
      "text": "Hire another estimator",
      "correct": false,
      "explanation": "That doesn't fix the root cause."
-    },
-    {
-     "id": "d",
-     "text": "Nothing",
-     "correct": false,
-     "explanation": "It's a real, fixable problem."
     }
    ]
   },
@@ -72,27 +72,27 @@
    "options": [
     {
      "id": "a",
-     "text": "An AI agent",
-     "correct": false,
-     "explanation": "Overkill for fixed rules."
-    },
-    {
-     "id": "b",
-     "text": "A plain automation or built-in feature, such as Xero reminders",
-     "correct": true,
-     "explanation": "Correct: fixed rules, no language understanding needed."
-    },
-    {
-     "id": "c",
      "text": "A website chatbot",
      "correct": false,
      "explanation": "The wrong tool for this job."
     },
     {
-     "id": "d",
+     "id": "b",
      "text": "Manual chasing",
      "correct": false,
      "explanation": "A free built-in feature does it better."
+    },
+    {
+     "id": "c",
+     "text": "An AI agent",
+     "correct": false,
+     "explanation": "Overkill for fixed rules."
+    },
+    {
+     "id": "d",
+     "text": "A plain automation or built-in feature, such as Xero reminders",
+     "correct": true,
+     "explanation": "Correct: fixed rules, no language understanding needed."
     }
    ]
   },
@@ -104,27 +104,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Build it: the score is high",
-     "correct": false,
-     "explanation": "A high score doesn't override the traffic-light check."
-    },
-    {
-     "id": "b",
      "text": "Don't automate the judgement; AI could help organise photos or draft a booking message, but a qualified person must assess and advise",
      "correct": true,
      "explanation": "Correct. It's AI-shaped, but safety-critical."
     },
     {
-     "id": "c",
-     "text": "Use a bigger AI model",
+     "id": "b",
+     "text": "Build it: the score is high",
      "correct": false,
-     "explanation": "Model size doesn't change who's responsible for structural advice."
+     "explanation": "A high score doesn't override the traffic-light check."
     },
     {
-     "id": "d",
+     "id": "c",
      "text": "Let the customer decide",
      "correct": false,
      "explanation": "That avoids the issue rather than solving it."
+    },
+    {
+     "id": "d",
+     "text": "Use a bigger AI model",
+     "correct": false,
+     "explanation": "Model size doesn't change who's responsible for structural advice."
     }
    ]
   },
@@ -135,9 +135,9 @@
    "options": [
     {
      "id": "a",
-     "text": "A custom AI build",
+     "text": "A full-time hire",
      "correct": false,
-     "explanation": "The volume's too low to justify building."
+     "explanation": "Clearly excessive."
     },
     {
      "id": "b",
@@ -147,9 +147,9 @@
     },
     {
      "id": "c",
-     "text": "A full-time hire",
+     "text": "A custom AI build",
      "correct": false,
-     "explanation": "Clearly excessive."
+     "explanation": "The volume's too low to justify building."
     },
     {
      "id": "d",

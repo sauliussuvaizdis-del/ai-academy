@@ -10,27 +10,27 @@
    "options": [
     {
      "id": "a",
+     "text": "A price from a competitor",
+     "correct": false,
+     "explanation": "Not this firm's price."
+    },
+    {
+     "id": "b",
      "text": "[PRICE NEEDED]",
      "correct": true,
      "explanation": "Correct. The owner adds the price."
     },
     {
-     "id": "b",
+     "id": "c",
      "text": "Its best guess at a price",
      "correct": false,
      "explanation": "Never guess prices."
     },
     {
-     "id": "c",
+     "id": "d",
      "text": "Nothing, leaving the item out",
      "correct": false,
      "explanation": "The item must stay visible."
-    },
-    {
-     "id": "d",
-     "text": "A price from a competitor",
-     "correct": false,
-     "explanation": "Not this firm's price."
     }
    ]
   },
@@ -53,15 +53,15 @@
     },
     {
      "id": "c",
-     "text": "Never",
-     "correct": false,
-     "explanation": "It can pay off at volume."
-    },
-    {
-     "id": "d",
      "text": "When the AI gets smarter",
      "correct": false,
      "explanation": "Volume is the deciding factor."
+    },
+    {
+     "id": "d",
+     "text": "Never",
+     "correct": false,
+     "explanation": "It can pay off at volume."
     }
    ]
   },
@@ -72,9 +72,9 @@
    "options": [
     {
      "id": "a",
-     "text": "Three good past quotes provided as examples",
-     "correct": true,
-     "explanation": "Correct. The assistant copies structure and wording."
+     "text": "Removing exclusions",
+     "correct": false,
+     "explanation": "Exclusions should stay."
     },
     {
      "id": "b",
@@ -84,15 +84,15 @@
     },
     {
      "id": "c",
-     "text": "Using capital letters",
-     "correct": false,
-     "explanation": "Not relevant."
+     "text": "Three good past quotes provided as examples",
+     "correct": true,
+     "explanation": "Correct. The assistant copies structure and wording."
     },
     {
      "id": "d",
-     "text": "Removing exclusions",
+     "text": "Using capital letters",
      "correct": false,
-     "explanation": "Exclusions should stay."
+     "explanation": "Not relevant."
     }
    ]
   },
@@ -103,15 +103,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Every price matches the price list",
-     "correct": true,
-     "explanation": "Yes. The most important check."
-    },
-    {
-     "id": "b",
      "text": "No invented materials or measurements",
      "correct": true,
      "explanation": "Yes. Accuracy matters."
+    },
+    {
+     "id": "b",
+     "text": "The quote is longer than the original",
+     "correct": false,
+     "explanation": "Length isn't a measure of quality."
     },
     {
      "id": "c",
@@ -121,9 +121,9 @@
     },
     {
      "id": "d",
-     "text": "The quote is longer than the original",
-     "correct": false,
-     "explanation": "Length isn't a measure of quality."
+     "text": "Every price matches the price list",
+     "correct": true,
+     "explanation": "Yes. The most important check."
     }
    ]
   },
@@ -135,15 +135,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Add a separate upstand item to the price list and tell the assistant to match items exactly or write [PRICE NEEDED]",
-     "correct": true,
-     "explanation": "Correct. Fix the data and tighten the rule."
-    },
-    {
-     "id": "b",
      "text": "Accept it",
      "correct": false,
      "explanation": "It's a pricing error."
+    },
+    {
+     "id": "b",
+     "text": "Switch AI provider",
+     "correct": false,
+     "explanation": "The issue was the data and instructions."
     },
     {
      "id": "c",
@@ -153,9 +153,9 @@
     },
     {
      "id": "d",
-     "text": "Switch AI provider",
-     "correct": false,
-     "explanation": "The issue was the data and instructions."
+     "text": "Add a separate upstand item to the price list and tell the assistant to match items exactly or write [PRICE NEEDED]",
+     "correct": true,
+     "explanation": "Correct. Fix the data and tighten the rule."
     }
    ]
   }

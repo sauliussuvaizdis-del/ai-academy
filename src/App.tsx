@@ -9,6 +9,8 @@ import NotFound from './pages/NotFound'
 const Glossary = lazy(() => import('./pages/Glossary'))
 const Tools = lazy(() => import('./pages/Tools'))
 const Toolkit = lazy(() => import('./pages/Toolkit'))
+const ToolkitSheet = lazy(() => import('./pages/ToolkitSheet'))
+const Book = lazy(() => import('./pages/Book'))
 const Exam = lazy(() => import('./pages/Exam'))
 const Progress = lazy(() => import('./pages/Progress'))
 const Search = lazy(() => import('./pages/Search'))
@@ -16,6 +18,23 @@ const Search = lazy(() => import('./pages/Search'))
 export default function App() {
   return (
     <HashRouter>
+      <Routes>
+        <Route
+          path="/book"
+          element={
+            <Suspense fallback={<p className="p-8">Preparing the book…</p>}>
+              <Book />
+            </Suspense>
+          }
+        />
+        <Route path="*" element={<Site />} />
+      </Routes>
+    </HashRouter>
+  )
+}
+
+function Site() {
+  return (
       <AppShell>
         <Suspense fallback={<div className="h-40 animate-pulse rounded-xl bg-navy-100 dark:bg-navy-900" />}>
           <Routes>
@@ -25,6 +44,7 @@ export default function App() {
             <Route path="/glossary" element={<Glossary />} />
             <Route path="/tools" element={<Tools />} />
             <Route path="/toolkit" element={<Toolkit />} />
+            <Route path="/toolkit/:id" element={<ToolkitSheet />} />
             <Route path="/exam" element={<Exam />} />
             <Route path="/progress" element={<Progress />} />
             <Route path="/search" element={<Search />} />
@@ -32,6 +52,5 @@ export default function App() {
           </Routes>
         </Suspense>
       </AppShell>
-    </HashRouter>
   )
 }

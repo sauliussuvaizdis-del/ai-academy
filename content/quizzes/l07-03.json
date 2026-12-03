@@ -10,15 +10,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Chasing clients for records and answers before deadlines",
-     "correct": true,
-     "explanation": "Correct. A strong automation opportunity."
-    },
-    {
-     "id": "b",
      "text": "Choosing office furniture",
      "correct": false,
      "explanation": "Not a recurring workflow."
+    },
+    {
+     "id": "b",
+     "text": "Answering sales calls",
+     "correct": false,
+     "explanation": "Not the main pain point."
     },
     {
      "id": "c",
@@ -28,9 +28,9 @@
     },
     {
      "id": "d",
-     "text": "Answering sales calls",
-     "correct": false,
-     "explanation": "Not the main pain point."
+     "text": "Chasing clients for records and answers before deadlines",
+     "correct": true,
+     "explanation": "Correct. A strong automation opportunity."
     }
    ]
   },
@@ -41,27 +41,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Qualified professionals; AI only drafts and summarises",
-     "correct": true,
-     "explanation": "Correct: qualified professionals; AI only drafts and summarises."
-    },
-    {
-     "id": "b",
-     "text": "The AI",
-     "correct": false,
-     "explanation": "AI can't carry professional responsibility."
-    },
-    {
-     "id": "c",
      "text": "The consultant",
      "correct": false,
      "explanation": "Outside your role."
     },
     {
-     "id": "d",
+     "id": "b",
      "text": "The client",
      "correct": false,
      "explanation": "They rely on the practice's advice."
+    },
+    {
+     "id": "c",
+     "text": "The AI",
+     "correct": false,
+     "explanation": "AI can't carry professional responsibility."
+    },
+    {
+     "id": "d",
+     "text": "Qualified professionals; AI only drafts and summarises",
+     "correct": true,
+     "explanation": "Correct: qualified professionals; AI only drafts and summarises."
     }
    ]
   },
@@ -72,9 +72,9 @@
    "options": [
     {
      "id": "a",
-     "text": "They're excellent referral partners with many small-business clients",
-     "correct": true,
-     "explanation": "Correct. One practice can open many doors."
+     "text": "They need no support",
+     "correct": false,
+     "explanation": "They need support like anyone."
     },
     {
      "id": "b",
@@ -84,15 +84,15 @@
     },
     {
      "id": "c",
-     "text": "They need no support",
-     "correct": false,
-     "explanation": "They need support like anyone."
-    },
-    {
-     "id": "d",
      "text": "They write your proposals",
      "correct": false,
      "explanation": "That's your job."
+    },
+    {
+     "id": "d",
+     "text": "They're excellent referral partners with many small-business clients",
+     "correct": true,
+     "explanation": "Correct. One practice can open many doors."
     }
    ]
   },
@@ -103,27 +103,27 @@
    "options": [
     {
      "id": "a",
-     "text": "A business plan with data not used for training",
-     "correct": true,
-     "explanation": "Yes. Consumer plans aren't suitable."
-    },
-    {
-     "id": "b",
-     "text": "A data processing agreement with the provider",
-     "correct": true,
-     "explanation": "Yes (Module 9)."
-    },
-    {
-     "id": "c",
      "text": "Clear human review before anything is sent",
      "correct": true,
      "explanation": "Yes. Professional standards require it."
     },
     {
-     "id": "d",
+     "id": "b",
      "text": "Sharing passwords with the AI",
      "correct": false,
      "explanation": "Never share passwords with any AI tool."
+    },
+    {
+     "id": "c",
+     "text": "A business plan with data not used for training",
+     "correct": true,
+     "explanation": "Yes. Consumer plans aren't suitable."
+    },
+    {
+     "id": "d",
+     "text": "A data processing agreement with the provider",
+     "correct": true,
+     "explanation": "Yes (Module 9)."
     }
    ]
   },
@@ -135,15 +135,15 @@
    "options": [
     {
      "id": "a",
-     "text": "A deadline-based chasing sequence that drafts personalised emails listing exactly what's missing",
-     "correct": true,
-     "explanation": "Correct. High volume, repetitive and easy to measure."
-    },
-    {
-     "id": "b",
      "text": "A chatbot that gives tax advice",
      "correct": false,
      "explanation": "Risky and outside the brief."
+    },
+    {
+     "id": "b",
+     "text": "Nothing",
+     "correct": false,
+     "explanation": "There's a clear opportunity."
     },
     {
      "id": "c",
@@ -153,9 +153,9 @@
     },
     {
      "id": "d",
-     "text": "Nothing",
-     "correct": false,
-     "explanation": "There's a clear opportunity."
+     "text": "A deadline-based chasing sequence that drafts personalised emails listing exactly what's missing",
+     "correct": true,
+     "explanation": "Correct. High volume, repetitive and easy to measure."
     }
    ]
   }

@@ -10,15 +10,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Build cost ÷ (monthly benefit − monthly running costs)",
-     "correct": true,
-     "explanation": "Correct: build cost ÷ (monthly benefit − monthly running costs)."
-    },
-    {
-     "id": "b",
      "text": "Monthly benefit ÷ build cost",
      "correct": false,
      "explanation": "That's inverted."
+    },
+    {
+     "id": "b",
+     "text": "Running costs ÷ benefit",
+     "correct": false,
+     "explanation": "Not payback."
     },
     {
      "id": "c",
@@ -28,9 +28,9 @@
     },
     {
      "id": "d",
-     "text": "Running costs ÷ benefit",
-     "correct": false,
-     "explanation": "Not payback."
+     "text": "Build cost ÷ (monthly benefit − monthly running costs)",
+     "correct": true,
+     "explanation": "Correct: build cost ÷ (monthly benefit − monthly running costs)."
     }
    ]
   },
@@ -42,21 +42,21 @@
    "options": [
     {
      "id": "a",
+     "text": "Immediate",
+     "correct": false,
+     "explanation": "There's a build cost to recover."
+    },
+    {
+     "id": "b",
      "text": "About 1.5 months",
      "correct": true,
      "explanation": "Correct: £750 ÷ £512."
     },
     {
-     "id": "b",
+     "id": "c",
      "text": "About 15 months",
      "correct": false,
      "explanation": "Off by a factor of ten."
-    },
-    {
-     "id": "c",
-     "text": "Immediate",
-     "correct": false,
-     "explanation": "There's a build cost to recover."
     },
     {
      "id": "d",
@@ -73,27 +73,27 @@
    "options": [
     {
      "id": "a",
-     "text": "The cautious one",
-     "correct": true,
-     "explanation": "Correct. If it pays back, the decision is easy."
-    },
-    {
-     "id": "b",
      "text": "The optimistic one",
      "correct": false,
      "explanation": "Looks like overselling."
     },
     {
-     "id": "c",
-     "text": "None",
-     "correct": false,
-     "explanation": "Show a range."
+     "id": "b",
+     "text": "The cautious one",
+     "correct": true,
+     "explanation": "Correct. If it pays back, the decision is easy."
     },
     {
-     "id": "d",
+     "id": "c",
      "text": "Whichever is biggest",
      "correct": false,
      "explanation": "Undermines trust."
+    },
+    {
+     "id": "d",
+     "text": "None",
+     "correct": false,
+     "explanation": "Show a range."
     }
    ]
   },
@@ -135,27 +135,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Listed separately, without pound values",
-     "correct": true,
-     "explanation": "Correct: listed separately, without pound values."
-    },
-    {
-     "id": "b",
      "text": "With large pound values",
      "correct": false,
      "explanation": "Hard to justify."
     },
     {
-     "id": "c",
-     "text": "Hidden",
-     "correct": false,
-     "explanation": "They help the decision."
-    },
-    {
-     "id": "d",
+     "id": "b",
      "text": "As the main case",
      "correct": false,
      "explanation": "Lead with measurable figures."
+    },
+    {
+     "id": "c",
+     "text": "Listed separately, without pound values",
+     "correct": true,
+     "explanation": "Correct: listed separately, without pound values."
+    },
+    {
+     "id": "d",
+     "text": "Hidden",
+     "correct": false,
+     "explanation": "They help the decision."
     }
    ]
   }

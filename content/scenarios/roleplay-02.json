@@ -14,11 +14,11 @@
    "owner": "I like the idea, honestly. But before we go any further, how much is this going to cost? Because I've got a budget and it isn't big.",
    "choices": [
     {
-     "text": "Fair question, and I'll give you real numbers. Can I first ask two quick things so I quote the right thing? How many no-shows do you get a month, and what's an average appointment worth?",
+     "text": "Most of my builds are between £350 and £1,200.",
      "next": "s2",
-     "points": 2,
-     "reaction": "Lucy checks her phone. 'About twelve no-shows. Average appointment's about £55.'",
-     "coaching": "Deferring price briefly to understand value lets you anchor the cost against her own losses."
+     "points": 1,
+     "reaction": "Lucy winces. 'Twelve hundred quid? For a salon?'",
+     "coaching": "Honest, but without context the number sounds big. Anchor it to her losses first."
     },
     {
      "text": "It depends. Every project is different.",
@@ -28,11 +28,11 @@
      "coaching": "Evasive answers sound like a trap. Give a range or explain why you need two facts first."
     },
     {
-     "text": "Most of my builds are between £350 and £1,200.",
+     "text": "Fair question, and I'll give you real numbers. Can I first ask two quick things so I quote the right thing? How many no-shows do you get a month, and what's an average appointment worth?",
      "next": "s2",
-     "points": 1,
-     "reaction": "Lucy winces. 'Twelve hundred quid? For a salon?'",
-     "coaching": "Honest, but without context the number sounds big. Anchor it to her losses first."
+     "points": 2,
+     "reaction": "Lucy checks her phone. 'About twelve no-shows. Average appointment's about £55.'",
+     "coaching": "Deferring price briefly to understand value lets you anchor the cost against her own losses."
     }
    ]
   },
@@ -47,18 +47,18 @@
      "coaching": "Using her numbers makes the price feel small. Starting with her existing software keeps it cheap and credible."
     },
     {
-     "text": "Probably around £1,500 for a full AI system across the salon.",
-     "next": "s3r",
-     "points": 0,
-     "reaction": "Lucy shakes her head. 'I'm not spending fifteen hundred quid on a system I don't understand.'",
-     "coaching": "Jumping to a big package before proving value loses price-sensitive owners."
-    },
-    {
      "text": "It adds up to quite a lot. I can probably do something for a few hundred pounds.",
      "next": "s3",
      "points": 1,
      "reaction": "Lucy nods but looks unconvinced. 'Probably?'",
      "coaching": "Do the maths with her and give a fixed price. Vagueness undermines trust."
+    },
+    {
+     "text": "Probably around £1,500 for a full AI system across the salon.",
+     "next": "s3r",
+     "points": 0,
+     "reaction": "Lucy shakes her head. 'I'm not spending fifteen hundred quid on a system I don't understand.'",
+     "coaching": "Jumping to a big package before proving value loses price-sensitive owners."
     }
    ]
   },
@@ -92,6 +92,13 @@
    "owner": "£450. Could you do it for £300? My cousin knows someone who does websites and he'd probably do it cheaper.",
    "choices": [
     {
+     "text": "The price is the price, I'm afraid.",
+     "next": "s4",
+     "points": 1,
+     "reaction": "Lucy shrugs. 'Then I might ask my cousin's mate.'",
+     "coaching": "Holding price is fine, but offering a scope option keeps the conversation going."
+    },
+    {
      "text": "I'd rather reduce the scope than the quality. For £300 I could do the Fresha set-up (deposits, reminders, rebooking prompts) and leave the Instagram replies for later. Want me to split it that way?",
      "next": "s4",
      "points": 2,
@@ -104,13 +111,6 @@
      "points": 0,
      "reaction": "Lucy smiles, and you've just taught her that your prices are negotiable.",
      "coaching": "Instant discounts devalue your work and set expectations for every future job."
-    },
-    {
-     "text": "The price is the price, I'm afraid.",
-     "next": "s4",
-     "points": 1,
-     "reaction": "Lucy shrugs. 'Then I might ask my cousin's mate.'",
-     "coaching": "Holding price is fine, but offering a scope option keeps the conversation going."
     }
    ]
   },
@@ -118,13 +118,6 @@
    "owner": "Honestly, it still feels like a lot. Could you do it for less? My cousin knows someone who'd do it cheaper.",
    "choices": [
     {
-     "text": "I'd rather reduce the scope than the quality. For £300 I could do the Fresha set-up (deposits, reminders, rebooking prompts) and leave the Instagram replies for later. Want me to split it that way?",
-     "next": "s4",
-     "points": 2,
-     "reaction": "Lucy thinks. 'No, do both. The DMs drive me mad. But I appreciate you not just knocking it down.'",
-     "coaching": "Offering a smaller scope protects your margin and shows the price reflects real work."
-    },
-    {
      "text": "Okay, £300 is fine.",
      "next": "s4r",
      "points": 0,
@@ -137,6 +130,13 @@
      "points": 1,
      "reaction": "Lucy shrugs. 'Then I might ask my cousin's mate.'",
      "coaching": "Holding price is fine, but offering a scope option keeps the conversation going."
+    },
+    {
+     "text": "I'd rather reduce the scope than the quality. For £300 I could do the Fresha set-up (deposits, reminders, rebooking prompts) and leave the Instagram replies for later. Want me to split it that way?",
+     "next": "s4",
+     "points": 2,
+     "reaction": "Lucy thinks. 'No, do both. The DMs drive me mad. But I appreciate you not just knocking it down.'",
+     "coaching": "Offering a smaller scope protects your margin and shows the price reflects real work."
     }
    ]
   },
@@ -144,6 +144,13 @@
    "owner": "Alright. And after that, is there a monthly fee? Because I don't want another subscription.",
    "choices": [
     {
+     "text": "There's a small monthly fee, but we can talk about that later.",
+     "next": "end_soft",
+     "points": 1,
+     "reaction": "Lucy looks wary. 'I'd rather know now.'",
+     "coaching": "Always be upfront about ongoing costs."
+    },
+    {
      "text": "Not required. The set-up runs on Fresha and Meta's tools you already have. If you'd like me to keep an eye on it and tweak things, there's an optional £75 a month, cancel anytime. Shall we book the set-up for next Monday, when you're closed?",
      "next": "end_win",
      "points": 2,
@@ -156,13 +163,6 @@
      "points": 0,
      "reaction": "Lucy's face falls. 'Then it's not £450, is it?'",
      "coaching": "Hidden or surprising monthly costs feel like a bait and switch. Be clear and proportionate."
-    },
-    {
-     "text": "There's a small monthly fee, but we can talk about that later.",
-     "next": "end_soft",
-     "points": 1,
-     "reaction": "Lucy looks wary. 'I'd rather know now.'",
-     "coaching": "Always be upfront about ongoing costs."
     }
    ]
   },
@@ -170,18 +170,18 @@
    "owner": "And I suppose there's a monthly fee as well?",
    "choices": [
     {
-     "text": "Not required. The set-up runs on Fresha and Meta's tools you already have. If you'd like me to keep an eye on it and tweak things, there's an optional £75 a month, cancel anytime. Shall we book the set-up for next Monday, when you're closed?",
-     "next": "end_win",
-     "points": 2,
-     "reaction": "Lucy laughs. 'You've done your homework. Monday's good.'",
-     "coaching": "Transparent about ongoing costs, optional support, and a specific booking. Strong close."
-    },
-    {
      "text": "Yes, it's £200 a month for the AI.",
      "next": "end_lost",
      "points": 0,
      "reaction": "Lucy's face falls. 'Then it's not £450, is it?'",
      "coaching": "Hidden or surprising monthly costs feel like a bait and switch. Be clear and proportionate."
+    },
+    {
+     "text": "Not required. The set-up runs on Fresha and Meta's tools you already have. If you'd like me to keep an eye on it and tweak things, there's an optional £75 a month, cancel anytime. Shall we book the set-up for next Monday, when you're closed?",
+     "next": "end_win",
+     "points": 2,
+     "reaction": "Lucy laughs. 'You've done your homework. Monday's good.'",
+     "coaching": "Transparent about ongoing costs, optional support, and a specific booking. Strong close."
     },
     {
      "text": "There's a small monthly fee, but we can talk about that later.",

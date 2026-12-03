@@ -10,27 +10,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Trigger, AI step grounded in the client's data, human check where it matters, log, documentation",
-     "correct": true,
-     "explanation": "Correct: trigger, AI step grounded in the client's data, human check where it matters, log, documentation."
-    },
-    {
-     "id": "b",
      "text": "Fully automatic with no human involvement",
      "correct": false,
      "explanation": "Human checks matter for customer-facing output."
     },
     {
-     "id": "c",
-     "text": "Built in your own accounts",
-     "correct": false,
-     "explanation": "Use the client's accounts."
+     "id": "b",
+     "text": "Trigger, AI step grounded in the client's data, human check where it matters, log, documentation",
+     "correct": true,
+     "explanation": "Correct: trigger, AI step grounded in the client's data, human check where it matters, log, documentation."
     },
     {
-     "id": "d",
+     "id": "c",
      "text": "No testing needed",
      "correct": false,
      "explanation": "Every build has a test plan."
+    },
+    {
+     "id": "d",
+     "text": "Built in your own accounts",
+     "correct": false,
+     "explanation": "Use the client's accounts."
     }
    ]
   },
@@ -47,15 +47,15 @@
     },
     {
      "id": "b",
-     "text": "Weekly reports",
-     "correct": false,
-     "explanation": "Valuable, but usually a later build."
-    },
-    {
-     "id": "c",
      "text": "Document extraction",
      "correct": false,
      "explanation": "Useful, but less visible."
+    },
+    {
+     "id": "c",
+     "text": "Weekly reports",
+     "correct": false,
+     "explanation": "Valuable, but usually a later build."
     },
     {
      "id": "d",
@@ -72,27 +72,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Enquiry auto-responder drafts",
-     "correct": true,
-     "explanation": "Yes, at least initially."
-    },
-    {
-     "id": "b",
-     "text": "Quote drafts",
-     "correct": true,
-     "explanation": "Yes. The owner is the estimator."
-    },
-    {
-     "id": "c",
      "text": "Social posts",
      "correct": true,
      "explanation": "Yes. Approve before posting."
     },
     {
-     "id": "d",
+     "id": "b",
      "text": "Internal log rows",
      "correct": false,
      "explanation": "No. Logs are internal."
+    },
+    {
+     "id": "c",
+     "text": "Enquiry auto-responder drafts",
+     "correct": true,
+     "explanation": "Yes, at least initially."
+    },
+    {
+     "id": "d",
+     "text": "Quote drafts",
+     "correct": true,
+     "explanation": "Yes. The owner is the estimator."
     }
    ]
   },
@@ -115,15 +115,15 @@
     },
     {
      "id": "c",
-     "text": "Missed calls",
-     "correct": false,
-     "explanation": "Different build."
-    },
-    {
-     "id": "d",
      "text": "Fake reviews",
      "correct": false,
      "explanation": "Different issue."
+    },
+    {
+     "id": "d",
+     "text": "Missed calls",
+     "correct": false,
+     "explanation": "Different build."
     }
    ]
   },
@@ -135,27 +135,27 @@
    "options": [
     {
      "id": "a",
+     "text": "Switch it off forever",
+     "correct": false,
+     "explanation": "Fix the instructions first."
+    },
+    {
+     "id": "b",
      "text": "It's guessing; strengthen the 'only from documents, otherwise say you can't find it' rule and retest",
      "correct": true,
      "explanation": "Correct: it's guessing; strengthen the 'only from documents, otherwise say you can't find it' rule and retest."
     },
     {
-     "id": "b",
+     "id": "c",
      "text": "Nothing; confidence is good",
      "correct": false,
      "explanation": "Guessing undermines trust and safety."
     },
     {
-     "id": "c",
+     "id": "d",
      "text": "Upload every company file",
      "correct": false,
      "explanation": "That adds contradictions."
-    },
-    {
-     "id": "d",
-     "text": "Switch it off forever",
-     "correct": false,
-     "explanation": "Fix the instructions first."
     }
    ]
   },
@@ -166,9 +166,9 @@
    "options": [
     {
      "id": "a",
-     "text": "Validation checks that flag rows for review",
-     "correct": true,
-     "explanation": "Correct: validation checks that flag rows for review."
+     "text": "Trusting the AI",
+     "correct": false,
+     "explanation": "Errors would flow silently."
     },
     {
      "id": "b",
@@ -184,9 +184,9 @@
     },
     {
      "id": "d",
-     "text": "Trusting the AI",
-     "correct": false,
-     "explanation": "Errors would flow silently."
+     "text": "Validation checks that flag rows for review",
+     "correct": true,
+     "explanation": "Correct: validation checks that flag rows for review."
     }
    ]
   },
@@ -197,27 +197,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Edge cases such as blanks, odd inputs, emergencies, spam and prompt injection",
-     "correct": true,
-     "explanation": "Correct: edge cases such as blanks, odd inputs, emergencies, spam and prompt injection."
+     "text": "The owner's birthday",
+     "correct": false,
+     "explanation": "Not relevant."
     },
     {
      "id": "b",
-     "text": "Only perfect inputs",
-     "correct": false,
-     "explanation": "That misses real problems."
-    },
-    {
-     "id": "c",
      "text": "Nothing else",
      "correct": false,
      "explanation": "Edge cases cause most failures."
     },
     {
+     "id": "c",
+     "text": "Edge cases such as blanks, odd inputs, emergencies, spam and prompt injection",
+     "correct": true,
+     "explanation": "Correct: edge cases such as blanks, odd inputs, emergencies, spam and prompt injection."
+    },
+    {
      "id": "d",
-     "text": "The owner's birthday",
+     "text": "Only perfect inputs",
      "correct": false,
-     "explanation": "Not relevant."
+     "explanation": "That misses real problems."
     }
    ]
   },
@@ -234,15 +234,15 @@
     },
     {
      "id": "b",
-     "text": "Take a message for tomorrow",
-     "correct": false,
-     "explanation": "Too slow: emergencies need action now."
-    },
-    {
-     "id": "c",
      "text": "Give advice",
      "correct": false,
      "explanation": "Risky: replies need a person's judgement."
+    },
+    {
+     "id": "c",
+     "text": "Take a message for tomorrow",
+     "correct": false,
+     "explanation": "Too slow: emergencies need action now."
     },
     {
      "id": "d",
@@ -259,9 +259,9 @@
    "options": [
     {
      "id": "a",
-     "text": "What the build does and how to use it",
-     "correct": true,
-     "explanation": "Yes: what the build does and how to use it belongs here."
+     "text": "The client's passwords",
+     "correct": false,
+     "explanation": "Never put passwords in documents."
     },
     {
      "id": "b",
@@ -277,9 +277,9 @@
     },
     {
      "id": "d",
-     "text": "The client's passwords",
-     "correct": false,
-     "explanation": "Never put passwords in documents."
+     "text": "What the build does and how to use it",
+     "correct": true,
+     "explanation": "Yes: what the build does and how to use it belongs here."
     }
    ]
   },
@@ -290,27 +290,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Asking every completed customer for an honest review",
-     "correct": true,
-     "explanation": "Correct: asking every completed customer for an honest review."
-    },
-    {
-     "id": "b",
-     "text": "Offering discounts for 5-star reviews",
-     "correct": false,
-     "explanation": "Risky and misleading."
-    },
-    {
-     "id": "c",
      "text": "AI-written reviews",
      "correct": false,
      "explanation": "Fake reviews are banned."
     },
     {
-     "id": "d",
+     "id": "b",
+     "text": "Asking every completed customer for an honest review",
+     "correct": true,
+     "explanation": "Correct: asking every completed customer for an honest review."
+    },
+    {
+     "id": "c",
      "text": "Asking only happy customers",
      "correct": false,
      "explanation": "Review gating."
+    },
+    {
+     "id": "d",
+     "text": "Offering discounts for 5-star reviews",
+     "correct": false,
+     "explanation": "Risky and misleading."
     }
    ]
   },
@@ -321,27 +321,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Estimated build hours × your rate, sanity-checked against the value to the client",
-     "correct": true,
-     "explanation": "Correct (Module 11)."
-    },
-    {
-     "id": "b",
      "text": "Whatever the client says",
      "correct": false,
      "explanation": "Not a pricing method."
     },
     {
-     "id": "c",
-     "text": "Always £100",
-     "correct": false,
-     "explanation": "Ignores effort and value."
+     "id": "b",
+     "text": "Estimated build hours × your rate, sanity-checked against the value to the client",
+     "correct": true,
+     "explanation": "Correct (Module 11)."
     },
     {
-     "id": "d",
+     "id": "c",
      "text": "Hourly with no estimate",
      "correct": false,
      "explanation": "Creates uncertainty."
+    },
+    {
+     "id": "d",
+     "text": "Always £100",
+     "correct": false,
+     "explanation": "Ignores effort and value."
     }
    ]
   },
@@ -352,27 +352,27 @@
    "options": [
     {
      "id": "a",
-     "text": "It's quick to build and proves value before investing in automation",
-     "correct": true,
-     "explanation": "Correct: it's quick to build and proves value before investing in automation."
+     "text": "Clients dislike automation",
+     "correct": false,
+     "explanation": "Not the reason."
     },
     {
      "id": "b",
-     "text": "Pipelines don't work",
-     "correct": false,
-     "explanation": "They do, at the right volume."
-    },
-    {
-     "id": "c",
      "text": "Projects are free",
      "correct": false,
      "explanation": "They need a paid plan."
     },
     {
-     "id": "d",
-     "text": "Clients dislike automation",
+     "id": "c",
+     "text": "Pipelines don't work",
      "correct": false,
-     "explanation": "Not the reason."
+     "explanation": "They do, at the right volume."
+    },
+    {
+     "id": "d",
+     "text": "It's quick to build and proves value before investing in automation",
+     "correct": true,
+     "explanation": "Correct: it's quick to build and proves value before investing in automation."
     }
    ]
   }

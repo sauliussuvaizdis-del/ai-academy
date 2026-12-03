@@ -1,57 +1,162 @@
 {
-  "id": "l00-01",
-  "title": "Lesson 0.1 quiz",
-  "kind": "lesson",
-  "questions": [
+ "id": "l00-01",
+ "title": "Lesson 0.1 quiz",
+ "kind": "lesson",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "Where is your course progress saved?",
+   "options": [
     {
-      "id": "q1", "type": "single",
-      "prompt": "Where is your course progress saved?",
-      "options": [
-        { "id": "a", "text": "In an online account linked to your email", "correct": false, "explanation": "There's no login or online account. Progress stays on your device." },
-        { "id": "b", "text": "In this browser on this device only, so you should export a backup regularly", "correct": true, "explanation": "Correct. Use My progress → Export progress to save a backup file, and Import to restore it." },
-        { "id": "c", "text": "In the PDF book", "correct": false, "explanation": "The PDF is a read-only copy of the content. It doesn't track progress." },
-        { "id": "d", "text": "Nowhere: progress is not tracked", "correct": false, "explanation": "Progress is tracked: completed lessons, quiz scores, flashcards and checklists." }
-      ]
+     "id": "a",
+     "text": "In this browser on this device only, so you should export a backup regularly",
+     "correct": true,
+     "explanation": "Correct. Use My progress → Export progress to save a backup file, and Import to restore it."
     },
     {
-      "id": "q2", "type": "single",
-      "prompt": "What does the 🔄 'Changes fast' marker mean?",
-      "options": [
-        { "id": "a", "text": "The lesson will be rewritten soon.", "correct": false, "explanation": "It refers to facts such as prices and features, not the lesson itself." },
-        { "id": "b", "text": "Tool features or prices change often, so check the provider's current page before quoting a client.", "correct": true, "explanation": "Correct. Each lesson shows the date its facts were last checked." },
-        { "id": "c", "text": "The exercise has a time limit.", "correct": false, "explanation": "Exercises show their suggested minutes separately." },
-        { "id": "d", "text": "The content is optional.", "correct": false, "explanation": "It's a warning about how current the facts are, not a sign the content is optional." }
-      ]
+     "id": "b",
+     "text": "In the PDF book",
+     "correct": false,
+     "explanation": "The PDF is a read-only copy of the content. It doesn't track progress."
     },
     {
-      "id": "q3", "type": "single",
-      "prompt": "Why does the course order follow a real client engagement?",
-      "options": [
-        { "id": "a", "text": "Because each stage relies on the one before: understand, find problems, build, then price, sell and deliver.", "correct": true, "explanation": "Correct. Like a programme of works, later stages depend on earlier ones." },
-        { "id": "b", "text": "It's alphabetical.", "correct": false, "explanation": "The order is deliberate, not alphabetical." },
-        { "id": "c", "text": "So you can skip straight to the builds.", "correct": false, "explanation": "The builds rely on prompting and automation basics. Do Modules 0–5 in order first." },
-        { "id": "d", "text": "There's no particular reason.", "correct": false, "explanation": "There is: it mirrors how you'll actually work with clients." }
-      ]
+     "id": "c",
+     "text": "Nowhere: progress is not tracked",
+     "correct": false,
+     "explanation": "Progress is tracked: completed lessons, quiz scores, flashcards and checklists."
     },
     {
-      "id": "q4", "type": "multi",
-      "prompt": "Which of these are good habits for getting the most from the course? Choose all that apply.",
-      "options": [
-        { "id": "a", "text": "Doing the hands-on exercises, not just reading", "correct": true, "explanation": "Yes. Clients pay for what you can build and show." },
-        { "id": "b", "text": "Using a separate business email address for practice tools", "correct": true, "explanation": "Yes. It keeps client work separate and becomes your business identity." },
-        { "id": "c", "text": "Exporting a progress backup after each module", "correct": true, "explanation": "Yes. A cleared browser would otherwise lose everything." },
-        { "id": "d", "text": "Quoting the course's prices to clients without checking", "correct": false, "explanation": "No. Prices change, so always check the live figure first." }
-      ]
-    },
-    {
-      "id": "q5", "type": "single",
-      "prompt": "In the worked example, what did Jordan use as his first case study?",
-      "options": [
-        { "id": "a", "text": "A large national client", "correct": false, "explanation": "He had no clients yet." },
-        { "id": "b", "text": "His own kitchen-fitting business", "correct": true, "explanation": "Correct. Your own business, or a friend's, gives you real before-and-after numbers to show prospects." },
-        { "id": "c", "text": "A made-up business with invented results", "correct": false, "explanation": "Never present invented results as real. Use genuine numbers from a business you know." },
-        { "id": "d", "text": "The course certificate", "correct": false, "explanation": "A certificate helps, but real results convince clients far more." }
-      ]
+     "id": "d",
+     "text": "In an online account linked to your email",
+     "correct": false,
+     "explanation": "There's no login or online account. Progress stays on your device."
     }
-  ]
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "What does the 🔄 'Changes fast' marker mean?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The exercise has a time limit.",
+     "correct": false,
+     "explanation": "Exercises show their suggested minutes separately."
+    },
+    {
+     "id": "b",
+     "text": "The content is optional.",
+     "correct": false,
+     "explanation": "It's a warning about how current the facts are, not a sign the content is optional."
+    },
+    {
+     "id": "c",
+     "text": "The lesson will be rewritten soon.",
+     "correct": false,
+     "explanation": "It refers to facts such as prices and features, not the lesson itself."
+    },
+    {
+     "id": "d",
+     "text": "Tool features or prices change often, so check the provider's current page before quoting a client.",
+     "correct": true,
+     "explanation": "Correct. Each lesson shows the date its facts were last checked."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "single",
+   "prompt": "Why does the course order follow a real client engagement?",
+   "options": [
+    {
+     "id": "a",
+     "text": "So you can skip straight to the builds.",
+     "correct": false,
+     "explanation": "The builds rely on prompting and automation basics. Do Modules 0–5 in order first."
+    },
+    {
+     "id": "b",
+     "text": "It's alphabetical.",
+     "correct": false,
+     "explanation": "The order is deliberate, not alphabetical."
+    },
+    {
+     "id": "c",
+     "text": "There's no particular reason.",
+     "correct": false,
+     "explanation": "There is: it mirrors how you'll actually work with clients."
+    },
+    {
+     "id": "d",
+     "text": "Because each stage relies on the one before: understand, find problems, build, then price, sell and deliver.",
+     "correct": true,
+     "explanation": "Correct. Like a programme of works, later stages depend on earlier ones."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "multi",
+   "prompt": "Which of these are good habits for getting the most from the course? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Doing the hands-on exercises, not just reading",
+     "correct": true,
+     "explanation": "Yes. Clients pay for what you can build and show."
+    },
+    {
+     "id": "b",
+     "text": "Exporting a progress backup after each module",
+     "correct": true,
+     "explanation": "Yes. A cleared browser would otherwise lose everything."
+    },
+    {
+     "id": "c",
+     "text": "Using a separate business email address for practice tools",
+     "correct": true,
+     "explanation": "Yes. It keeps client work separate and becomes your business identity."
+    },
+    {
+     "id": "d",
+     "text": "Quoting the course's prices to clients without checking",
+     "correct": false,
+     "explanation": "No. Prices change, so always check the live figure first."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "single",
+   "prompt": "In the worked example, what did Jordan use as his first case study?",
+   "options": [
+    {
+     "id": "a",
+     "text": "His own kitchen-fitting business",
+     "correct": true,
+     "explanation": "Correct. Your own business, or a friend's, gives you real before-and-after numbers to show prospects."
+    },
+    {
+     "id": "b",
+     "text": "A made-up business with invented results",
+     "correct": false,
+     "explanation": "Never present invented results as real. Use genuine numbers from a business you know."
+    },
+    {
+     "id": "c",
+     "text": "The course certificate",
+     "correct": false,
+     "explanation": "A certificate helps, but real results convince clients far more."
+    },
+    {
+     "id": "d",
+     "text": "A large national client",
+     "correct": false,
+     "explanation": "He had no clients yet."
+    }
+   ]
+  }
+ ]
 }

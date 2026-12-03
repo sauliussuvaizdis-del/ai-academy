@@ -10,27 +10,27 @@
    "options": [
     {
      "id": "a",
+     "text": "Hello, please, thanks, sorry, bye",
+     "correct": false,
+     "explanation": "Politeness isn't structure."
+    },
+    {
+     "id": "b",
      "text": "Role, context, task, format, examples",
      "correct": true,
      "explanation": "Correct. Add constraints to prevent invented facts."
     },
     {
-     "id": "b",
+     "id": "c",
      "text": "Who, what, where, when, why",
      "correct": false,
      "explanation": "Useful questions, but not the prompt blocks."
     },
     {
-     "id": "c",
+     "id": "d",
      "text": "Model, plan, price, speed, size",
      "correct": false,
      "explanation": "Those describe the tool, not the prompt."
-    },
-    {
-     "id": "d",
-     "text": "Hello, please, thanks, sorry, bye",
-     "correct": false,
-     "explanation": "Politeness isn't structure."
     }
    ]
   },
@@ -53,15 +53,15 @@
     },
     {
      "id": "c",
-     "text": "Both need planning permission",
-     "correct": false,
-     "explanation": "Prompts don't need planning permission."
-    },
-    {
-     "id": "d",
      "text": "They're unrelated",
      "correct": false,
      "explanation": "The analogy is close."
+    },
+    {
+     "id": "d",
+     "text": "Both need planning permission",
+     "correct": false,
+     "explanation": "Prompts don't need planning permission."
     }
    ]
   },
@@ -73,9 +73,9 @@
    "options": [
     {
      "id": "a",
-     "text": "'Tell me what's in this'",
+     "text": "As much detail as possible in free text",
      "correct": false,
-     "explanation": "Too loose for an automation to use."
+     "explanation": "Free text is hard for automations to use."
     },
     {
      "id": "b",
@@ -91,9 +91,9 @@
     },
     {
      "id": "d",
-     "text": "As much detail as possible in free text",
+     "text": "'Tell me what's in this'",
      "correct": false,
-     "explanation": "Free text is hard for automations to use."
+     "explanation": "Too loose for an automation to use."
     }
    ]
   },
@@ -104,15 +104,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Review a random sample monthly",
-     "correct": false,
-     "explanation": "Too light for anything a customer sees."
-    },
-    {
-     "id": "b",
      "text": "A person approves every draft before it's sent",
      "correct": true,
      "explanation": "Correct. Customer-facing content always gets a human check."
+    },
+    {
+     "id": "b",
+     "text": "The AI reviews itself",
+     "correct": false,
+     "explanation": "Self-checking helps but doesn't replace a person."
     },
     {
      "id": "c",
@@ -122,9 +122,9 @@
     },
     {
      "id": "d",
-     "text": "The AI reviews itself",
+     "text": "Review a random sample monthly",
      "correct": false,
-     "explanation": "Self-checking helps but doesn't replace a person."
+     "explanation": "Too light for anything a customer sees."
     }
    ]
   },
@@ -135,21 +135,21 @@
    "options": [
     {
      "id": "a",
+     "text": "The computer's operating system",
+     "correct": false,
+     "explanation": "It isn't the operating system."
+    },
+    {
+     "id": "b",
      "text": "An error message",
      "correct": false,
      "explanation": "It isn't an error message."
     },
     {
-     "id": "b",
+     "id": "c",
      "text": "Standing instructions that apply to every conversation with a reusable assistant",
      "correct": true,
      "explanation": "Correct, like a site induction."
-    },
-    {
-     "id": "c",
-     "text": "The computer's operating system",
-     "correct": false,
-     "explanation": "It isn't the operating system."
     },
     {
      "id": "d",
@@ -166,15 +166,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Five typical requests",
+     "text": "Pushing it for a price or date",
      "correct": true,
-     "explanation": "Yes. Check consistency."
+     "explanation": "Yes. Does it stick to the rules under pressure?"
     },
     {
      "id": "b",
-     "text": "A request with missing information",
+     "text": "Five typical requests",
      "correct": true,
-     "explanation": "Yes. Does it write [CHECK] rather than guess?"
+     "explanation": "Yes. Check consistency."
     },
     {
      "id": "c",
@@ -184,9 +184,9 @@
     },
     {
      "id": "d",
-     "text": "Pushing it for a price or date",
+     "text": "A request with missing information",
      "correct": true,
-     "explanation": "Yes. Does it stick to the rules under pressure?"
+     "explanation": "Yes. Does it write [CHECK] rather than guess?"
     }
    ]
   },
@@ -197,21 +197,21 @@
    "options": [
     {
      "id": "a",
+     "text": "Summarising",
+     "correct": false,
+     "explanation": "Summarising shortens content."
+    },
+    {
+     "id": "b",
      "text": "Classifying",
      "correct": true,
      "explanation": "Correct, with a fixed list of categories and an UNSURE option."
     },
     {
-     "id": "b",
+     "id": "c",
      "text": "Drafting",
      "correct": false,
      "explanation": "Drafting writes something new."
-    },
-    {
-     "id": "c",
-     "text": "Summarising",
-     "correct": false,
-     "explanation": "Summarising shortens content."
     },
     {
      "id": "d",
@@ -228,15 +228,15 @@
    "options": [
     {
      "id": "a",
-     "text": "A full rewrite",
+     "text": "Approval to send",
      "correct": false,
-     "explanation": "A rewrite hides what was wrong."
+     "explanation": "Approval stays with a person."
     },
     {
      "id": "b",
-     "text": "A list of issues with the relevant line quoted, or an explicit 'no issues found'",
-     "correct": true,
-     "explanation": "Correct. That's traceable and easy to act on."
+     "text": "A full rewrite",
+     "correct": false,
+     "explanation": "A rewrite hides what was wrong."
     },
     {
      "id": "c",
@@ -246,9 +246,9 @@
     },
     {
      "id": "d",
-     "text": "Approval to send",
-     "correct": false,
-     "explanation": "Approval stays with a person."
+     "text": "A list of issues with the relevant line quoted, or an explicit 'no issues found'",
+     "correct": true,
+     "explanation": "Correct. That's traceable and easy to act on."
     }
    ]
   },
@@ -259,9 +259,9 @@
    "options": [
     {
      "id": "a",
-     "text": "Projects were removed",
+     "text": "Nothing changed",
      "correct": false,
-     "explanation": "Projects remain available on all plans."
+     "explanation": "This area changed significantly in 2026."
     },
     {
      "id": "b",
@@ -277,9 +277,9 @@
     },
     {
      "id": "d",
-     "text": "Nothing changed",
+     "text": "Projects were removed",
      "correct": false,
-     "explanation": "This area changed significantly in 2026."
+     "explanation": "Projects remain available on all plans."
     }
    ]
   },
@@ -296,15 +296,15 @@
     },
     {
      "id": "b",
-     "text": "Fill-in [FIELDS]",
-     "correct": true,
-     "explanation": "Yes, so anyone can use it."
-    },
-    {
-     "id": "c",
      "text": "Tested on real examples",
      "correct": true,
      "explanation": "Yes, so it's proven to work."
+    },
+    {
+     "id": "c",
+     "text": "Fill-in [FIELDS]",
+     "correct": true,
+     "explanation": "Yes, so anyone can use it."
     },
     {
      "id": "d",
@@ -322,27 +322,27 @@
    "options": [
     {
      "id": "a",
+     "text": "Switch to a different AI",
+     "correct": false,
+     "explanation": "The problem is the data, not the model."
+    },
+    {
+     "id": "b",
      "text": "Tell staff to remember which is right",
      "correct": false,
      "explanation": "That's unreliable."
     },
     {
-     "id": "b",
+     "id": "c",
      "text": "Remove the old list, date the current one, name an owner, and add a monthly check to maintenance",
      "correct": true,
      "explanation": "Correct. One current, dated, owned source."
     },
     {
-     "id": "c",
+     "id": "d",
      "text": "Add a third price list",
      "correct": false,
      "explanation": "That makes the confusion worse."
-    },
-    {
-     "id": "d",
-     "text": "Switch to a different AI",
-     "correct": false,
-     "explanation": "The problem is the data, not the model."
     }
    ]
   },
@@ -359,9 +359,9 @@
     },
     {
      "id": "b",
-     "text": "Give as little information as possible",
+     "text": "Write the whole thing yourself first",
      "correct": false,
-     "explanation": "Missing context gets generic output."
+     "explanation": "That defeats the purpose."
     },
     {
      "id": "c",
@@ -371,9 +371,9 @@
     },
     {
      "id": "d",
-     "text": "Write the whole thing yourself first",
+     "text": "Give as little information as possible",
      "correct": false,
-     "explanation": "That defeats the purpose."
+     "explanation": "Missing context gets generic output."
     }
    ]
   }

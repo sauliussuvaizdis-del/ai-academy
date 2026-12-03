@@ -14,11 +14,11 @@
    "owner": "My worry is simple. We hold a lot of tenants' personal information. If something goes wrong with data, it's my name on it. Why would I put that into AI?",
    "choices": [
     {
-     "text": "You're right to be cautious: your agency is the controller and responsible for that data. Can I ask which processes are causing the most pressure right now? Then I'll explain exactly what data would and wouldn't be involved.",
+     "text": "We'd use business accounts with proper data agreements.",
      "next": "s2",
-     "points": 2,
-     "reaction": "Ravi nods. 'Maintenance. We get about 120 requests a month and they come in from everywhere.'",
-     "coaching": "Acknowledging his legal responsibility shows competence. Asking about the process lets you design around minimal data."
+     "points": 1,
+     "reaction": "Ravi seems partly reassured. 'Okay, but what would it actually do?'",
+     "coaching": "Correct, but you jumped to reassurance without understanding his process."
     },
     {
      "text": "Don't worry, AI is completely secure these days.",
@@ -28,11 +28,11 @@
      "coaching": "Dismissing real concerns destroys trust. Never claim anything is completely secure."
     },
     {
-     "text": "We'd use business accounts with proper data agreements.",
+     "text": "You're right to be cautious: your agency is the controller and responsible for that data. Can I ask which processes are causing the most pressure right now? Then I'll explain exactly what data would and wouldn't be involved.",
      "next": "s2",
-     "points": 1,
-     "reaction": "Ravi seems partly reassured. 'Okay, but what would it actually do?'",
-     "coaching": "Correct, but you jumped to reassurance without understanding his process."
+     "points": 2,
+     "reaction": "Ravi nods. 'Maintenance. We get about 120 requests a month and they come in from everywhere.'",
+     "coaching": "Acknowledging his legal responsibility shows competence. Asking about the process lets you design around minimal data."
     }
    ]
   },
@@ -47,18 +47,18 @@
      "coaching": "Data minimisation plus human approval plus emergency routing answers his three biggest fears at once."
     },
     {
-     "text": "We'd connect the AI to your whole CRM so it has all the information it needs.",
-     "next": "s3r",
-     "points": 0,
-     "reaction": "Ravi shakes his head. 'Absolutely not.'",
-     "coaching": "Connecting everything is the opposite of data minimisation and confirms his fears."
-    },
-    {
      "text": "The AI would read the requests and help your staff sort them out.",
      "next": "s3",
      "points": 1,
      "reaction": "Ravi is still unsure. 'What exactly would it see?'",
      "coaching": "Be specific about which data is and isn't used."
+    },
+    {
+     "text": "We'd connect the AI to your whole CRM so it has all the information it needs.",
+     "next": "s3r",
+     "points": 0,
+     "reaction": "Ravi shakes his head. 'Absolutely not.'",
+     "coaching": "Connecting everything is the opposite of data minimisation and confirms his fears."
     }
    ]
   },
@@ -66,11 +66,11 @@
    "owner": "I'm still not comfortable. Maintenance is where the pressure is, but tenants' details are in all of it.",
    "choices": [
     {
-     "text": "For triage, the AI only needs the problem description, photos and the property reference: no ID, references or financial details. It classifies urgency and drafts the contractor instruction, and your team approves before anything is sent. Gas, water and electrical emergencies go straight to your duty manager.",
+     "text": "The AI would read the requests and help your staff sort them out.",
      "next": "s3",
-     "points": 2,
-     "reaction": "Ravi leans forward. 'So it never sees the tenant's references or bank details? And emergencies don't wait?'",
-     "coaching": "Data minimisation plus human approval plus emergency routing answers his three biggest fears at once."
+     "points": 1,
+     "reaction": "Ravi is still unsure. 'What exactly would it see?'",
+     "coaching": "Be specific about which data is and isn't used."
     },
     {
      "text": "We'd connect the AI to your whole CRM so it has all the information it needs.",
@@ -80,11 +80,11 @@
      "coaching": "Connecting everything is the opposite of data minimisation and confirms his fears."
     },
     {
-     "text": "The AI would read the requests and help your staff sort them out.",
+     "text": "For triage, the AI only needs the problem description, photos and the property reference: no ID, references or financial details. It classifies urgency and drafts the contractor instruction, and your team approves before anything is sent. Gas, water and electrical emergencies go straight to your duty manager.",
      "next": "s3",
-     "points": 1,
-     "reaction": "Ravi is still unsure. 'What exactly would it see?'",
-     "coaching": "Be specific about which data is and isn't used."
+     "points": 2,
+     "reaction": "Ravi leans forward. 'So it never sees the tenant's references or bank details? And emergencies don't wait?'",
+     "coaching": "Data minimisation plus human approval plus emergency routing answers his three biggest fears at once."
     }
    ]
   },
@@ -125,31 +125,24 @@
      "coaching": "Admitting limits and showing controls and testing builds far more trust than promises."
     },
     {
-     "text": "It's very accurate, so that won't happen.",
-     "next": "s4r",
-     "points": 0,
-     "reaction": "Ravi looks sceptical. 'Everyone says that until it does.'",
-     "coaching": "Never promise perfection. Explain the safeguards instead."
-    },
-    {
      "text": "Your staff can always override it.",
      "next": "s4",
      "points": 1,
      "reaction": "Ravi nods. 'Good. But how will I know it's working?'",
      "coaching": "True, but add testing and measurement to make the safeguards concrete."
+    },
+    {
+     "text": "It's very accurate, so that won't happen.",
+     "next": "s4r",
+     "points": 0,
+     "reaction": "Ravi looks sceptical. 'Everyone says that until it does.'",
+     "coaching": "Never promise perfection. Explain the safeguards instead."
     }
    ]
   },
   "s4": {
    "owner": "Okay. I'm interested, but I'm not going to change everything at once.",
    "choices": [
-    {
-     "text": "You shouldn't. Let's start with a paid discovery and a data record of exactly what's used and why. Then a six-week pilot on maintenance only, with a written test plan and before-and-after figures. If it doesn't help, we switch it off. Shall I put both in a short proposal for Friday?",
-     "next": "end_win",
-     "points": 2,
-     "reaction": "Ravi smiles. 'Discovery and a pilot. That I can take to my business partner. Friday's fine.'",
-     "coaching": "A small, measurable, reversible pilot with clear documentation suits a cautious owner perfectly."
-    },
     {
      "text": "To get the full benefit, you really need the complete package across sales and lettings.",
      "next": "end_lost",
@@ -163,6 +156,13 @@
      "points": 1,
      "reaction": "Ravi agrees, but nothing specific has been decided.",
      "coaching": "Right idea, but make the next step concrete: what, when and how it's measured."
+    },
+    {
+     "text": "You shouldn't. Let's start with a paid discovery and a data record of exactly what's used and why. Then a six-week pilot on maintenance only, with a written test plan and before-and-after figures. If it doesn't help, we switch it off. Shall I put both in a short proposal for Friday?",
+     "next": "end_win",
+     "points": 2,
+     "reaction": "Ravi smiles. 'Discovery and a pilot. That I can take to my business partner. Friday's fine.'",
+     "coaching": "A small, measurable, reversible pilot with clear documentation suits a cautious owner perfectly."
     }
    ]
   },

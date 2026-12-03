@@ -14,7 +14,7 @@ const warn = (where: string, msg: string) => warnings.push(`! ${where}: ${msg}`)
 
 const REQUIRED_SECTIONS = ['Why this matters', 'Core explanation', 'Worked example', 'Tools', 'Hands-on exercise', 'Common mistakes', 'Key takeaways']
 const PLACEHOLDER = /lorem ipsum|\bTODO\b|\bTBD\b|content to be added|coming soon|placeholder|\[insert|\bxxx\b|to be written/i
-const STATIC_ROUTES = new Set(['/', '/glossary', '/tools', '/toolkit', '/exam', '/progress', '/search'])
+const STATIC_ROUTES = new Set(['/', '/glossary', '/tools', '/toolkit', '/exam', '/progress', '/search', '/book'])
 
 const curriculum = readCurriculum()
 const planned = new Map(curriculum.modules.flatMap((m) => m.lessons.map((l) => [l.id, { ...l, module: m.number }])))

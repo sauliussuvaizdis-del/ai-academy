@@ -10,27 +10,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Pay for your thinking, filter out time-wasters and produce the business case",
-     "correct": true,
-     "explanation": "Correct: pay for your thinking, filter out time-wasters and produce the business case."
-    },
-    {
-     "id": "b",
-     "text": "To build everything",
-     "correct": false,
-     "explanation": "Building comes later."
-    },
-    {
-     "id": "c",
      "text": "To give free advice",
      "correct": false,
      "explanation": "That's rung 1, and limited."
     },
     {
-     "id": "d",
+     "id": "b",
      "text": "To sell software licences",
      "correct": false,
      "explanation": "Not the purpose."
+    },
+    {
+     "id": "c",
+     "text": "Pay for your thinking, filter out time-wasters and produce the business case",
+     "correct": true,
+     "explanation": "Correct: pay for your thinking, filter out time-wasters and produce the business case."
+    },
+    {
+     "id": "d",
+     "text": "To build everything",
+     "correct": false,
+     "explanation": "Building comes later."
     }
    ]
   },
@@ -47,21 +47,21 @@
     },
     {
      "id": "b",
-     "text": "It's required by law",
-     "correct": false,
-     "explanation": "Not a legal requirement."
-    },
-    {
-     "id": "c",
      "text": "It increases your fees",
      "correct": false,
      "explanation": "It's a sales incentive."
     },
     {
-     "id": "d",
+     "id": "c",
      "text": "It isn't a good idea",
      "correct": false,
      "explanation": "It works well."
+    },
+    {
+     "id": "d",
+     "text": "It's required by law",
+     "correct": false,
+     "explanation": "Not a legal requirement."
     }
    ]
   },
@@ -72,27 +72,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Free short call",
-     "correct": true,
-     "explanation": "Yes: free short call belongs here."
-    },
-    {
-     "id": "b",
      "text": "Fixed-price builds",
      "correct": true,
      "explanation": "Yes: fixed-price builds belongs here."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Monthly support retainer",
      "correct": true,
      "explanation": "Yes: monthly support retainer belongs here."
     },
     {
-     "id": "d",
+     "id": "c",
      "text": "Unlimited free support",
      "correct": false,
      "explanation": "No. Unsustainable."
+    },
+    {
+     "id": "d",
+     "text": "Free short call",
+     "correct": true,
+     "explanation": "Yes: free short call belongs here."
     }
    ]
   },
@@ -103,27 +103,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Recurring income makes the consultancy stable",
-     "correct": true,
-     "explanation": "Correct: recurring income makes the consultancy stable."
+     "text": "They aren't important",
+     "correct": false,
+     "explanation": "They're central."
     },
     {
      "id": "b",
-     "text": "They're required by tool providers",
-     "correct": false,
-     "explanation": "Tool providers don't require them."
-    },
-    {
-     "id": "c",
      "text": "They avoid doing any work",
      "correct": false,
      "explanation": "Retainers include real work."
     },
     {
+     "id": "c",
+     "text": "Recurring income makes the consultancy stable",
+     "correct": true,
+     "explanation": "Correct: recurring income makes the consultancy stable."
+    },
+    {
      "id": "d",
-     "text": "They aren't important",
+     "text": "They're required by tool providers",
      "correct": false,
-     "explanation": "They're central."
+     "explanation": "Tool providers don't require them."
     }
    ]
   },
@@ -134,27 +134,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Owners find fixed prices easier to buy, and you benefit as templates make you faster",
-     "correct": true,
-     "explanation": "Correct: owners find fixed prices easier to buy, and you benefit as templates make you faster."
-    },
-    {
-     "id": "b",
      "text": "Hourly is illegal",
      "correct": false,
      "explanation": "Hourly pricing is legal, just harder to sell."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Fixed prices are always lower",
      "correct": false,
      "explanation": "Not necessarily."
     },
     {
-     "id": "d",
+     "id": "c",
      "text": "To confuse clients",
      "correct": false,
      "explanation": "The opposite."
+    },
+    {
+     "id": "d",
+     "text": "Owners find fixed prices easier to buy, and you benefit as templates make you faster",
+     "correct": true,
+     "explanation": "Correct: owners find fixed prices easier to buy, and you benefit as templates make you faster."
     }
    ]
   }

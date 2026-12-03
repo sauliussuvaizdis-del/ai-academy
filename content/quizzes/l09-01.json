@@ -10,21 +10,21 @@
    "options": [
     {
      "id": "a",
-     "text": "5 February 2026",
-     "correct": true,
-     "explanation": "Correct. Check ICO guidance for the latest detail."
-    },
-    {
-     "id": "b",
      "text": "1 January 2024",
      "correct": false,
      "explanation": "The Act only received Royal Assent in 2025."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "They never came into force",
      "correct": false,
      "explanation": "They are now in force."
+    },
+    {
+     "id": "c",
+     "text": "5 February 2026",
+     "correct": true,
+     "explanation": "Correct. Check ICO guidance for the latest detail."
     },
     {
      "id": "d",
@@ -41,9 +41,9 @@
    "options": [
     {
      "id": "a",
-     "text": "Contract",
-     "correct": true,
-     "explanation": "Correct. It's processing needed to deal with their request."
+     "text": "Public task",
+     "correct": false,
+     "explanation": "That's for public authorities."
     },
     {
      "id": "b",
@@ -59,9 +59,9 @@
     },
     {
      "id": "d",
-     "text": "Public task",
-     "correct": false,
-     "explanation": "That's for public authorities."
+     "text": "Contract",
+     "correct": true,
+     "explanation": "Correct. It's processing needed to deal with their request."
     }
    ]
   },
@@ -72,27 +72,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Sending the AI only the fields it needs",
-     "correct": true,
-     "explanation": "Yes. Less data, less risk."
-    },
-    {
-     "id": "b",
      "text": "Truncating long email bodies",
      "correct": true,
      "explanation": "Yes. Also controls cost."
     },
     {
-     "id": "c",
-     "text": "Keeping special category data out of general builds",
-     "correct": true,
-     "explanation": "Yes. It needs extra protection."
-    },
-    {
-     "id": "d",
+     "id": "b",
      "text": "Pasting whole customer histories into prompts",
      "correct": false,
      "explanation": "No. That's the opposite of minimisation."
+    },
+    {
+     "id": "c",
+     "text": "Sending the AI only the fields it needs",
+     "correct": true,
+     "explanation": "Yes. Less data, less risk."
+    },
+    {
+     "id": "d",
+     "text": "Keeping special category data out of general builds",
+     "correct": true,
+     "explanation": "Yes. It needs extra protection."
     }
    ]
   },
@@ -104,27 +104,27 @@
    "options": [
     {
      "id": "a",
-     "text": "It's a significant solely automated decision about people, which needs safeguards; keep people deciding",
-     "correct": true,
-     "explanation": "Correct: it's a significant solely automated decision about people, which needs safeguards; keep people deciding."
-    },
-    {
-     "id": "b",
-     "text": "No issue",
-     "correct": false,
-     "explanation": "There are fairness and UK GDPR safeguards."
-    },
-    {
-     "id": "c",
      "text": "Only that it's slow",
      "correct": false,
      "explanation": "Speed isn't the issue."
     },
     {
-     "id": "d",
+     "id": "b",
      "text": "It needs a bigger AI model",
      "correct": false,
      "explanation": "Model size doesn't solve the legal issue."
+    },
+    {
+     "id": "c",
+     "text": "No issue",
+     "correct": false,
+     "explanation": "There are fairness and UK GDPR safeguards."
+    },
+    {
+     "id": "d",
+     "text": "It's a significant solely automated decision about people, which needs safeguards; keep people deciding",
+     "correct": true,
+     "explanation": "Correct: it's a significant solely automated decision about people, which needs safeguards; keep people deciding."
     }
    ]
   },
@@ -135,27 +135,27 @@
    "options": [
     {
      "id": "a",
-     "text": "In plain English, that AI tools help process enquiries, that people check replies, and how long data is kept",
-     "correct": true,
-     "explanation": "Correct. Transparency is a core principle."
-    },
-    {
-     "id": "b",
-     "text": "Nothing about AI",
-     "correct": false,
-     "explanation": "People should be told how their data is used."
-    },
-    {
-     "id": "c",
      "text": "The AI model's technical details",
      "correct": false,
      "explanation": "Plain English is what matters."
     },
     {
-     "id": "d",
+     "id": "b",
+     "text": "In plain English, that AI tools help process enquiries, that people check replies, and how long data is kept",
+     "correct": true,
+     "explanation": "Correct. Transparency is a core principle."
+    },
+    {
+     "id": "c",
      "text": "That AI makes all decisions",
      "correct": false,
      "explanation": "Untrue and alarming."
+    },
+    {
+     "id": "d",
+     "text": "Nothing about AI",
+     "correct": false,
+     "explanation": "People should be told how their data is used."
     }
    ]
   }

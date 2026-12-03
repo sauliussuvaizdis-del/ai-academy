@@ -10,27 +10,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Stop conditions so customers who reply or accept aren't chased",
-     "correct": true,
-     "explanation": "Correct: stop conditions so customers who reply or accept aren't chased."
+     "text": "Sending at midnight",
+     "correct": false,
+     "explanation": "Timing should be sensible."
     },
     {
      "id": "b",
-     "text": "Sending as many messages as possible",
-     "correct": false,
-     "explanation": "That annoys customers."
-    },
-    {
-     "id": "c",
      "text": "Using AI for every message",
      "correct": false,
      "explanation": "Templates are usually fine."
     },
     {
-     "id": "d",
-     "text": "Sending at midnight",
+     "id": "c",
+     "text": "Sending as many messages as possible",
      "correct": false,
-     "explanation": "Timing should be sensible."
+     "explanation": "That annoys customers."
+    },
+    {
+     "id": "d",
+     "text": "Stop conditions so customers who reply or accept aren't chased",
+     "correct": true,
+     "explanation": "Correct: stop conditions so customers who reply or accept aren't chased."
     }
    ]
   },
@@ -41,9 +41,9 @@
    "options": [
     {
      "id": "a",
-     "text": "Every customer whose job is complete",
-     "correct": true,
-     "explanation": "Correct. No gating."
+     "text": "Only customers who paid early",
+     "correct": false,
+     "explanation": "Still selective."
     },
     {
      "id": "b",
@@ -53,9 +53,9 @@
     },
     {
      "id": "c",
-     "text": "Only customers who paid early",
-     "correct": false,
-     "explanation": "Still selective."
+     "text": "Every customer whose job is complete",
+     "correct": true,
+     "explanation": "Correct. No gating."
     },
     {
      "id": "d",
@@ -84,15 +84,15 @@
     },
     {
      "id": "c",
-     "text": "The Building Safety Act",
-     "correct": false,
-     "explanation": "Not about reviews."
-    },
-    {
-     "id": "d",
      "text": "No law covers this",
      "correct": false,
      "explanation": "The DMCC Act does."
+    },
+    {
+     "id": "d",
+     "text": "The Building Safety Act",
+     "correct": false,
+     "explanation": "Not about reviews."
     }
    ]
   },
@@ -104,27 +104,27 @@
    "options": [
     {
      "id": "a",
-     "text": "The status wasn't updated or the stop check wasn't run before sending",
-     "correct": true,
-     "explanation": "Correct. Fix the stop condition and the habit."
-    },
-    {
-     "id": "b",
-     "text": "The email was too short",
-     "correct": false,
-     "explanation": "Length wasn't the problem."
-    },
-    {
-     "id": "c",
      "text": "AI wrote it badly",
      "correct": false,
      "explanation": "The issue was timing logic."
     },
     {
-     "id": "d",
+     "id": "b",
      "text": "Nothing",
      "correct": false,
      "explanation": "It's a clear failure."
+    },
+    {
+     "id": "c",
+     "text": "The email was too short",
+     "correct": false,
+     "explanation": "Length wasn't the problem."
+    },
+    {
+     "id": "d",
+     "text": "The status wasn't updated or the stop check wasn't run before sending",
+     "correct": true,
+     "explanation": "Correct. Fix the stop condition and the habit."
     }
    ]
   },
@@ -135,9 +135,9 @@
    "options": [
     {
      "id": "a",
-     "text": "Use the built-in feature instead of building a separate sequence",
-     "correct": true,
-     "explanation": "Correct: use the built-in feature instead of building a separate sequence."
+     "text": "Cancel the job app",
+     "correct": false,
+     "explanation": "Unnecessary."
     },
     {
      "id": "b",
@@ -147,15 +147,15 @@
     },
     {
      "id": "c",
-     "text": "Cancel the job app",
-     "correct": false,
-     "explanation": "Unnecessary."
-    },
-    {
-     "id": "d",
      "text": "Ignore follow-ups",
      "correct": false,
      "explanation": "They're valuable."
+    },
+    {
+     "id": "d",
+     "text": "Use the built-in feature instead of building a separate sequence",
+     "correct": true,
+     "explanation": "Correct: use the built-in feature instead of building a separate sequence."
     }
    ]
   }

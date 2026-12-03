@@ -10,27 +10,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Missed-call text-back (about 1–2 out of 5)",
-     "correct": true,
-     "explanation": "Correct. It's often a feature of the phone system."
-    },
-    {
-     "id": "b",
-     "text": "Full WhatsApp API automation",
-     "correct": false,
-     "explanation": "That's one of the harder builds."
-    },
-    {
-     "id": "c",
      "text": "A full AI voice receptionist",
      "correct": false,
      "explanation": "More complex to design safely."
     },
     {
-     "id": "d",
+     "id": "b",
      "text": "A custom CRM",
      "correct": false,
      "explanation": "A large project, not a quick fix."
+    },
+    {
+     "id": "c",
+     "text": "Missed-call text-back (about 1–2 out of 5)",
+     "correct": true,
+     "explanation": "Correct. It's often a feature of the phone system."
+    },
+    {
+     "id": "d",
+     "text": "Full WhatsApp API automation",
+     "correct": false,
+     "explanation": "That's one of the harder builds."
     }
    ]
   },
@@ -41,15 +41,15 @@
    "options": [
     {
      "id": "a",
-     "text": "The client's own price list or estimating software, checked by the owner",
-     "correct": true,
-     "explanation": "Correct. AI writes the words; the firm's own checked rates provide the numbers."
+     "text": "The customer's budget",
+     "correct": false,
+     "explanation": "Budget informs the scope, not the rates."
     },
     {
      "id": "b",
-     "text": "The AI's general knowledge",
-     "correct": false,
-     "explanation": "It doesn't know this firm's costs or market."
+     "text": "The client's own price list or estimating software, checked by the owner",
+     "correct": true,
+     "explanation": "Correct. AI writes the words; the firm's own checked rates provide the numbers."
     },
     {
      "id": "c",
@@ -59,9 +59,9 @@
     },
     {
      "id": "d",
-     "text": "The customer's budget",
+     "text": "The AI's general knowledge",
      "correct": false,
-     "explanation": "Budget informs the scope, not the rates."
+     "explanation": "It doesn't know this firm's costs or market."
     }
    ]
   },
@@ -72,9 +72,9 @@
    "options": [
     {
      "id": "a",
-     "text": "Booking confirmations and reminders",
+     "text": "Sending a review request two days after completion",
      "correct": true,
-     "explanation": "Yes, fixed rules."
+     "explanation": "Yes, a scheduled message."
     },
     {
      "id": "b",
@@ -84,15 +84,15 @@
     },
     {
      "id": "c",
-     "text": "Turning a messy voice note into a job sheet",
-     "correct": false,
-     "explanation": "No. That needs language understanding, so it's an AI task."
+     "text": "Booking confirmations and reminders",
+     "correct": true,
+     "explanation": "Yes, fixed rules."
     },
     {
      "id": "d",
-     "text": "Sending a review request two days after completion",
-     "correct": true,
-     "explanation": "Yes, a scheduled message."
+     "text": "Turning a messy voice note into a job sheet",
+     "correct": false,
+     "explanation": "No. That needs language understanding, so it's an AI task."
     }
    ]
   },
@@ -103,27 +103,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Sending a low-risk acknowledgement, such as 'we've received your request, reference 1234'",
-     "correct": true,
-     "explanation": "Correct. It makes no promises."
+     "text": "Sending AI-drafted replies with prices",
+     "correct": false,
+     "explanation": "These need approval."
     },
     {
      "id": "b",
-     "text": "Auto-deleting emails classified as spam",
-     "correct": false,
-     "explanation": "Never auto-delete; move or label instead."
-    },
-    {
-     "id": "c",
      "text": "Forwarding invoices to an external address",
      "correct": false,
      "explanation": "A leak and fraud risk."
     },
     {
+     "id": "c",
+     "text": "Sending a low-risk acknowledgement, such as 'we've received your request, reference 1234'",
+     "correct": true,
+     "explanation": "Correct. It makes no promises."
+    },
+    {
      "id": "d",
-     "text": "Sending AI-drafted replies with prices",
+     "text": "Auto-deleting emails classified as spam",
      "correct": false,
-     "explanation": "These need approval."
+     "explanation": "Never auto-delete; move or label instead."
     }
    ]
   },
@@ -135,15 +135,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Debtor days and the amount outstanding before vs after, e.g. paid a week faster on average",
-     "correct": true,
-     "explanation": "Correct. Cash-flow wins are measurable (Module 10)."
-    },
-    {
-     "id": "b",
      "text": "The number of automations built",
      "correct": false,
      "explanation": "Activity isn't value."
+    },
+    {
+     "id": "b",
+     "text": "Nothing can be measured",
+     "correct": false,
+     "explanation": "Cash flow is very measurable."
     },
     {
      "id": "c",
@@ -153,9 +153,9 @@
     },
     {
      "id": "d",
-     "text": "Nothing can be measured",
-     "correct": false,
-     "explanation": "Cash flow is very measurable."
+     "text": "Debtor days and the amount outstanding before vs after, e.g. paid a week faster on average",
+     "correct": true,
+     "explanation": "Correct. Cash-flow wins are measurable (Module 10)."
     }
    ]
   },
@@ -166,27 +166,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Banned fake reviews and concealed incentivised reviews, from April 2025",
-     "correct": true,
-     "explanation": "Correct. The CMA has published guidance."
-    },
-    {
-     "id": "b",
      "text": "Banned all reviews",
      "correct": false,
      "explanation": "Genuine reviews are fine."
     },
     {
-     "id": "c",
-     "text": "Required paying for reviews",
-     "correct": false,
-     "explanation": "The opposite."
+     "id": "b",
+     "text": "Banned fake reviews and concealed incentivised reviews, from April 2025",
+     "correct": true,
+     "explanation": "Correct. The CMA has published guidance."
     },
     {
-     "id": "d",
+     "id": "c",
      "text": "Nothing",
      "correct": false,
      "explanation": "It introduced a specific ban."
+    },
+    {
+     "id": "d",
+     "text": "Required paying for reviews",
+     "correct": false,
+     "explanation": "The opposite."
     }
    ]
   },
@@ -197,27 +197,27 @@
    "options": [
     {
      "id": "a",
-     "text": "AI drafts; responsible and competent people decide and sign off",
-     "correct": true,
-     "explanation": "Correct. AI drafts, and competent, responsible people decide and sign off."
-    },
-    {
-     "id": "b",
-     "text": "AI decides; people rubber-stamp",
-     "correct": false,
-     "explanation": "That gives false assurance."
-    },
-    {
-     "id": "c",
      "text": "AI can't be used at all",
      "correct": false,
      "explanation": "It's a strong drafting assistant."
     },
     {
-     "id": "d",
+     "id": "b",
+     "text": "AI drafts; responsible and competent people decide and sign off",
+     "correct": true,
+     "explanation": "Correct. AI drafts, and competent, responsible people decide and sign off."
+    },
+    {
+     "id": "c",
      "text": "Only the AI provider is responsible",
      "correct": false,
      "explanation": "The business remains responsible."
+    },
+    {
+     "id": "d",
+     "text": "AI decides; people rubber-stamp",
+     "correct": false,
+     "explanation": "That gives false assurance."
     }
    ]
   },
@@ -228,27 +228,27 @@
    "options": [
     {
      "id": "a",
-     "text": "The problem and the AI or automation solution",
-     "correct": true,
-     "explanation": "Yes, so the client sees what's being fixed."
-    },
-    {
-     "id": "b",
      "text": "Build difficulty and typical time saved",
      "correct": true,
      "explanation": "Yes, to support prioritisation."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "The risks and where the human sits",
      "correct": true,
      "explanation": "Yes. It builds trust and sets expectations."
     },
     {
-     "id": "d",
+     "id": "c",
      "text": "A guarantee that it will never make mistakes",
      "correct": false,
      "explanation": "No. That's an honest-limits failure."
+    },
+    {
+     "id": "d",
+     "text": "The problem and the AI or automation solution",
+     "correct": true,
+     "explanation": "Yes, so the client sees what's being fixed."
     }
    ]
   },
@@ -260,27 +260,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Set up receipt capture and digital records with their accountant, noting that MTD for Income Tax has applied above £50,000 since April 2026",
-     "correct": true,
-     "explanation": "Correct. Tools and admin are your role; tax advice is the accountant's."
-    },
-    {
-     "id": "b",
-     "text": "Tell them which expenses to claim",
-     "correct": false,
-     "explanation": "That's tax advice, which is the accountant's job."
-    },
-    {
-     "id": "c",
      "text": "Ignore it",
      "correct": false,
      "explanation": "There's a real compliance and time-saving reason to act."
     },
     {
-     "id": "d",
+     "id": "b",
      "text": "File their tax return for them",
      "correct": false,
      "explanation": "That's outside your role."
+    },
+    {
+     "id": "c",
+     "text": "Tell them which expenses to claim",
+     "correct": false,
+     "explanation": "That's tax advice, which is the accountant's job."
+    },
+    {
+     "id": "d",
+     "text": "Set up receipt capture and digital records with their accountant, noting that MTD for Income Tax has applied above £50,000 since April 2026",
+     "correct": true,
+     "explanation": "Correct. Tools and admin are your role; tax advice is the accountant's."
     }
    ]
   },
@@ -291,27 +291,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Switching on proactive messages the job software already supports, cutting 'where are you?' calls",
-     "correct": true,
-     "explanation": "Correct, as in the Okafor example."
+     "text": "More phone lines",
+     "correct": false,
+     "explanation": "That doesn't reduce interruptions."
     },
     {
      "id": "b",
-     "text": "Route optimisation with AI for a two-van firm",
-     "correct": false,
-     "explanation": "Usually a big bet, not the first win."
-    },
-    {
-     "id": "c",
      "text": "A chatbot for scheduling",
      "correct": false,
      "explanation": "Not usually the best first fix."
     },
     {
+     "id": "c",
+     "text": "Switching on proactive messages the job software already supports, cutting 'where are you?' calls",
+     "correct": true,
+     "explanation": "Correct, as in the Okafor example."
+    },
+    {
      "id": "d",
-     "text": "More phone lines",
+     "text": "Route optimisation with AI for a two-van firm",
      "correct": false,
-     "explanation": "That doesn't reduce interruptions."
+     "explanation": "Usually a big bet, not the first win."
     }
    ]
   },
@@ -322,21 +322,21 @@
    "options": [
     {
      "id": "a",
-     "text": "Future customers read the response, and a calm, helpful reply builds trust",
-     "correct": true,
-     "explanation": "Correct. Future customers judge the firm by the tone of its replies."
-    },
-    {
-     "id": "b",
      "text": "To win the argument",
      "correct": false,
      "explanation": "Public arguments look bad."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "It's legally required",
      "correct": false,
      "explanation": "It's good practice, not a legal duty."
+    },
+    {
+     "id": "c",
+     "text": "Future customers read the response, and a calm, helpful reply builds trust",
+     "correct": true,
+     "explanation": "Correct. Future customers judge the firm by the tone of its replies."
     },
     {
      "id": "d",
@@ -353,9 +353,9 @@
    "options": [
     {
      "id": "a",
-     "text": "Deciding VAT treatment and coding of transactions",
-     "correct": true,
-     "explanation": "Correct. AI can suggest, but the bookkeeper or accountant decides."
+     "text": "Explaining a report in plain English",
+     "correct": false,
+     "explanation": "AI can help here, checked where it matters."
     },
     {
      "id": "b",
@@ -371,9 +371,9 @@
     },
     {
      "id": "d",
-     "text": "Explaining a report in plain English",
-     "correct": false,
-     "explanation": "AI can help here, checked where it matters."
+     "text": "Deciding VAT treatment and coding of transactions",
+     "correct": true,
+     "explanation": "Correct. AI can suggest, but the bookkeeper or accountant decides."
     }
    ]
   }

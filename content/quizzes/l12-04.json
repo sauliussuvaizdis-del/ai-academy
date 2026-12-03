@@ -10,15 +10,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Listening, honesty, specifics and a clear next step",
-     "correct": true,
-     "explanation": "Correct: listening, honesty, specifics and a clear next step."
-    },
-    {
-     "id": "b",
      "text": "Jargon",
      "correct": false,
      "explanation": "Scores zero."
+    },
+    {
+     "id": "b",
+     "text": "Listening, honesty, specifics and a clear next step",
+     "correct": true,
+     "explanation": "Correct: listening, honesty, specifics and a clear next step."
     },
     {
      "id": "c",
@@ -41,21 +41,21 @@
    "options": [
     {
      "id": "a",
-     "text": "Copies a prompt so an AI assistant plays the owner live and gives feedback",
-     "correct": true,
-     "explanation": "Correct: copies a prompt so an AI assistant plays the owner live and gives feedback."
-    },
-    {
-     "id": "b",
      "text": "Sends your answers to the owner",
      "correct": false,
      "explanation": "It only copies a prompt."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Books a call",
      "correct": false,
      "explanation": "Not its function."
+    },
+    {
+     "id": "c",
+     "text": "Copies a prompt so an AI assistant plays the owner live and gives feedback",
+     "correct": true,
+     "explanation": "Correct: copies a prompt so an AI assistant plays the owner live and gives feedback."
     },
     {
      "id": "d",
@@ -72,9 +72,9 @@
    "options": [
     {
      "id": "a",
-     "text": "Offer a smaller scope instead of cutting the price",
-     "correct": true,
-     "explanation": "Correct: offer a smaller scope instead of cutting the price."
+     "text": "Ignore it",
+     "correct": false,
+     "explanation": "Unhelpful."
     },
     {
      "id": "b",
@@ -84,15 +84,15 @@
     },
     {
      "id": "c",
-     "text": "Ignore it",
+     "text": "Raise the price",
      "correct": false,
      "explanation": "Unhelpful."
     },
     {
      "id": "d",
-     "text": "Raise the price",
-     "correct": false,
-     "explanation": "Unhelpful."
+     "text": "Offer a smaller scope instead of cutting the price",
+     "correct": true,
+     "explanation": "Correct: offer a smaller scope instead of cutting the price."
     }
    ]
   },
@@ -103,27 +103,27 @@
    "options": [
     {
      "id": "a",
-     "text": "A small, measurable, reversible pilot with clear data documentation",
-     "correct": true,
-     "explanation": "Correct: a small, measurable, reversible pilot with clear data documentation."
+     "text": "Promising perfection",
+     "correct": false,
+     "explanation": "Undermines trust."
     },
     {
      "id": "b",
-     "text": "The biggest package",
-     "correct": false,
-     "explanation": "Too much for a cautious owner."
-    },
-    {
-     "id": "c",
      "text": "No documentation",
      "correct": false,
      "explanation": "He needs reassurance on data."
     },
     {
-     "id": "d",
-     "text": "Promising perfection",
+     "id": "c",
+     "text": "The biggest package",
      "correct": false,
-     "explanation": "Undermines trust."
+     "explanation": "Too much for a cautious owner."
+    },
+    {
+     "id": "d",
+     "text": "A small, measurable, reversible pilot with clear data documentation",
+     "correct": true,
+     "explanation": "Correct: a small, measurable, reversible pilot with clear data documentation."
     }
    ]
   },
@@ -140,21 +140,21 @@
     },
     {
      "id": "b",
+     "text": "No reason",
+     "correct": false,
+     "explanation": "Repetition builds skill."
+    },
+    {
+     "id": "c",
      "text": "To get the same score",
      "correct": false,
      "explanation": "The aim is learning."
     },
     {
-     "id": "c",
+     "id": "d",
      "text": "Because the first attempt doesn't count",
      "correct": false,
      "explanation": "It counts as practice."
-    },
-    {
-     "id": "d",
-     "text": "No reason",
-     "correct": false,
-     "explanation": "Repetition builds skill."
     }
    ]
   }

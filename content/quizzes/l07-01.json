@@ -10,27 +10,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Enquiry handling, quote drafting and quote follow-ups",
-     "correct": true,
-     "explanation": "Correct. They win work and are quick to build."
+     "text": "Payroll, pensions and HR",
+     "correct": false,
+     "explanation": "Low volume and outside the main pain points."
     },
     {
      "id": "b",
-     "text": "A knowledge chatbot, RAMS drafting and route optimisation",
-     "correct": false,
-     "explanation": "These are later, bigger bets once trust exists."
-    },
-    {
-     "id": "c",
      "text": "A new website, a logo and a brochure",
      "correct": false,
      "explanation": "Useful perhaps, but they aren't the core AI opportunities."
     },
     {
+     "id": "c",
+     "text": "Enquiry handling, quote drafting and quote follow-ups",
+     "correct": true,
+     "explanation": "Correct. They win work and are quick to build."
+    },
+    {
      "id": "d",
-     "text": "Payroll, pensions and HR",
+     "text": "A knowledge chatbot, RAMS drafting and route optimisation",
      "correct": false,
-     "explanation": "Low volume and outside the main pain points."
+     "explanation": "These are later, bigger bets once trust exists."
     }
    ]
   },
@@ -41,9 +41,9 @@
    "options": [
     {
      "id": "a",
-     "text": "What their job-management software already includes but hasn't switched on",
-     "correct": true,
-     "explanation": "Correct. Quote and invoice reminders are often already paid for."
+     "text": "Their competitors' websites",
+     "correct": false,
+     "explanation": "Useful context, but not the first check for builds."
     },
     {
      "id": "b",
@@ -53,15 +53,15 @@
     },
     {
      "id": "c",
-     "text": "Their competitors' websites",
-     "correct": false,
-     "explanation": "Useful context, but not the first check for builds."
-    },
-    {
-     "id": "d",
      "text": "Whether they use Linux",
      "correct": false,
      "explanation": "Irrelevant for no-code builds."
+    },
+    {
+     "id": "d",
+     "text": "What their job-management software already includes but hasn't switched on",
+     "correct": true,
+     "explanation": "Correct. Quote and invoice reminders are often already paid for."
     }
    ]
   },
@@ -73,9 +73,9 @@
    "options": [
     {
      "id": "a",
-     "text": "One extra won job a month is worth £1,800 of revenue, often more than all the admin time saved",
-     "correct": true,
-     "explanation": "Correct. Conversion improvements usually dwarf time savings."
+     "text": "It doesn't matter",
+     "correct": false,
+     "explanation": "Even a small conversion rise is valuable."
     },
     {
      "id": "b",
@@ -91,9 +91,9 @@
     },
     {
      "id": "d",
-     "text": "It doesn't matter",
-     "correct": false,
-     "explanation": "Even a small conversion rise is valuable."
+     "text": "One extra won job a month is worth £1,800 of revenue, often more than all the admin time saved",
+     "correct": true,
+     "explanation": "Correct. Conversion improvements usually dwarf time savings."
     }
    ]
   },
@@ -110,21 +110,21 @@
     },
     {
      "id": "b",
-     "text": "Tell them customers prefer robots",
-     "correct": false,
-     "explanation": "Untrue and dismissive."
-    },
-    {
-     "id": "c",
      "text": "Drop the subject",
      "correct": false,
      "explanation": "You can answer the concern honestly."
     },
     {
-     "id": "d",
+     "id": "c",
      "text": "Promise the AI is indistinguishable from them",
      "correct": false,
      "explanation": "That's hype and undermines trust."
+    },
+    {
+     "id": "d",
+     "text": "Tell them customers prefer robots",
+     "correct": false,
+     "explanation": "Untrue and dismissive."
     }
    ]
   },
@@ -141,21 +141,21 @@
     },
     {
      "id": "b",
+     "text": "Too many staff with nothing to do",
+     "correct": false,
+     "explanation": "Rarely the case; most are stretched."
+    },
+    {
+     "id": "c",
      "text": "Variations agreed verbally and not recorded",
      "correct": true,
      "explanation": "Yes. A major cause of final-account disputes."
     },
     {
-     "id": "c",
+     "id": "d",
      "text": "Quotes written late at night, days after the visit",
      "correct": true,
      "explanation": "Yes. Slow quotes lose jobs."
-    },
-    {
-     "id": "d",
-     "text": "Too many staff with nothing to do",
-     "correct": false,
-     "explanation": "Rarely the case; most are stretched."
     }
    ]
   }

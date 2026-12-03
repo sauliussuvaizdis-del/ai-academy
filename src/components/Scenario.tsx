@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { loadScenario } from '../lib/course'
 import type { Scenario as ScenarioData } from '../lib/schemas'
 import { CopyButton } from './CopyButton'
+import { useInBook } from '../lib/book'
 
 interface Step {
   node: string
@@ -12,6 +13,7 @@ export function Scenario({ id }: { id: string }) {
   const [data, setData] = useState<ScenarioData | null>(null)
   const [error, setError] = useState('')
   const [steps, setSteps] = useState<Step[]>([])
+  const inBook = useInBook()
 
   useEffect(() => {
     loadScenario(id).then(
@@ -25,6 +27,20 @@ export function Scenario({ id }: { id: string }) {
 
   if (error) return <p className="text-red-600">{error}</p>
   if (!data) return <div className="h-40 animate-pulse rounded-xl bg-navy-50 dark:bg-navy-800" />
+
+  if (inBook) {
+    return (
+      <section className="scenario not-prose my-6 rounded-xl border border-navy-200 bg-white p-4">
+        <p className="font-bold text-navy-950">🎭 Role-play: {data.title}</p>
+        <p className="mt-1 text-sm text-navy-800">{data.summary}</p>
+        <p className="mt-2 text-sm text-navy-800"><strong>{data.persona.name}</strong>, {data.persona.business}. {data.persona.background}</p>
+        <p className="mt-2 text-sm text-navy-800"><strong>Your goal:</strong> {data.goal}</p>
+        <p className="mt-2 text-sm italic text-navy-700">Opening: “{data.nodes[data.start]?.owner}”</p>
+        <p className="mt-2 text-sm text-navy-800">Play the branching version on the course website (lesson 12.4), or paste this prompt into Claude for live practice:</p>
+        <p className="mt-1 whitespace-pre-wrap rounded-lg bg-navy-50 p-2 font-mono text-[0.8rem] text-navy-900">{data.practisePrompt}</p>
+      </section>
+    )
+  }
 
   const current = steps[steps.length - 1]
   const node = data.nodes[current.node]

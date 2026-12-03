@@ -66,13 +66,6 @@
    "owner": "Look, I've heard the big speeches before. My evenings are already gone on quotes and emails. I don't need more promises.",
    "choices": [
     {
-     "text": "Quotes and emails in the evenings: how many quotes do you do in a typical month, and how long does each take?",
-     "next": "s3",
-     "points": 2,
-     "reaction": "Dave thinks. 'Fifteen, twenty a month. An hour and a half each, sometimes more for the big ones.'",
-     "coaching": "Turning his complaint into numbers gives you a baseline and shows you're practical."
-    },
-    {
      "text": "I can automate all your admin so you never have to work evenings again.",
      "next": "s3r",
      "points": 0,
@@ -85,6 +78,13 @@
      "points": 1,
      "reaction": "Dave nods slowly. 'Maybe. Depends what it'd cost me.'",
      "coaching": "Relevant, but generic. Ask about his numbers to make it concrete."
+    },
+    {
+     "text": "Quotes and emails in the evenings: how many quotes do you do in a typical month, and how long does each take?",
+     "next": "s3",
+     "points": 2,
+     "reaction": "Dave thinks. 'Fifteen, twenty a month. An hour and a half each, sometimes more for the big ones.'",
+     "coaching": "Turning his complaint into numbers gives you a baseline and shows you're practical."
     }
    ]
   },
@@ -118,18 +118,18 @@
    "owner": "And anyway, a computer doesn't know my prices. Every job's different.",
    "choices": [
     {
-     "text": "It wouldn't guess them. It uses your own price list, marks anything it's unsure of for you to check, and you approve every quote. Could you describe a recent small job? I'll show you in two minutes.",
-     "next": "s4",
-     "points": 2,
-     "reaction": "Dave describes a garage conversion. The demo produces a structured scope with [CHECK] markers. 'Huh. That's most of it, to be fair.'",
-     "coaching": "Answering the control worry directly, then demoing with his own job, is the most persuasive move."
-    },
-    {
      "text": "Modern AI has been trained on millions of documents, so it knows typical building prices.",
      "next": "s4r",
      "points": 0,
      "reaction": "Dave frowns. 'Typical prices? I'm not quoting typical prices. I'd go bust.'",
      "coaching": "Never suggest AI sets prices. It's inaccurate and alarming to an owner."
+    },
+    {
+     "text": "It wouldn't guess them. It uses your own price list, marks anything it's unsure of for you to check, and you approve every quote. Could you describe a recent small job? I'll show you in two minutes.",
+     "next": "s4",
+     "points": 2,
+     "reaction": "Dave describes a garage conversion. The demo produces a structured scope with [CHECK] markers. 'Huh. That's most of it, to be fair.'",
+     "coaching": "Answering the control worry directly, then demoing with his own job, is the most persuasive move."
     },
     {
      "text": "You'd need to give it your price list, and you'd check everything before it goes out.",
@@ -170,6 +170,13 @@
    "owner": "I'm still not sure. What happens next, and what does it cost? I'm not getting tied into anything.",
    "choices": [
     {
+     "text": "I could do a free audit of your whole business to show you what's possible.",
+     "next": "end_soft",
+     "points": 1,
+     "reaction": "Dave agrees, but you've just given away your most valuable work for nothing.",
+     "coaching": "Free audits attract time-wasters and devalue your thinking. Offer a paid, credited discovery instead."
+    },
+    {
      "text": "The next step is a 90-minute discovery session: I map how your quotes and enquiries work now and show you what to fix first, with costs and payback. It's £395, credited against the first build if you go ahead, with no ongoing commitment. Tuesday or Thursday next week?",
      "next": "end_win",
      "points": 2,
@@ -182,13 +189,6 @@
      "points": 0,
      "reaction": "Dave nods politely. You both know he won't read it.",
      "coaching": "A vague next step usually means no next step. Offer a specific session, price and date."
-    },
-    {
-     "text": "I could do a free audit of your whole business to show you what's possible.",
-     "next": "end_soft",
-     "points": 1,
-     "reaction": "Dave agrees, but you've just given away your most valuable work for nothing.",
-     "coaching": "Free audits attract time-wasters and devalue your thinking. Offer a paid, credited discovery instead."
     }
    ]
   },

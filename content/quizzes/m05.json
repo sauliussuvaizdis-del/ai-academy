@@ -10,9 +10,9 @@
    "options": [
     {
      "id": "a",
-     "text": "A site survey before quoting: understand before you recommend",
-     "correct": true,
-     "explanation": "Correct, this is the right answer."
+     "text": "A job interview",
+     "correct": false,
+     "explanation": "You're understanding their business, not being assessed."
     },
     {
      "id": "b",
@@ -22,15 +22,15 @@
     },
     {
      "id": "c",
-     "text": "A job interview",
-     "correct": false,
-     "explanation": "You're understanding their business, not being assessed."
-    },
-    {
-     "id": "d",
      "text": "A software demo",
      "correct": false,
      "explanation": "Demos come later, on their real data."
+    },
+    {
+     "id": "d",
+     "text": "A site survey before quoting: understand before you recommend",
+     "correct": true,
+     "explanation": "Correct, this is the right answer."
     }
    ]
   },
@@ -41,27 +41,27 @@
    "options": [
     {
      "id": "a",
-     "text": "They often know better where admin time actually goes",
-     "correct": true,
-     "explanation": "Correct, this is the right answer."
-    },
-    {
-     "id": "b",
-     "text": "To make the meeting bigger",
-     "correct": false,
-     "explanation": "Size isn't the goal."
-    },
-    {
-     "id": "c",
      "text": "To replace the owner",
      "correct": false,
      "explanation": "The owner still decides."
     },
     {
-     "id": "d",
+     "id": "b",
      "text": "It isn't useful",
      "correct": false,
      "explanation": "It's usually very useful."
+    },
+    {
+     "id": "c",
+     "text": "To make the meeting bigger",
+     "correct": false,
+     "explanation": "Size isn't the goal."
+    },
+    {
+     "id": "d",
+     "text": "They often know better where admin time actually goes",
+     "correct": true,
+     "explanation": "Correct, this is the right answer."
     }
    ]
   },
@@ -73,27 +73,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Agree and build a chatbot",
-     "correct": false,
-     "explanation": "It wouldn't address the real problem."
-    },
-    {
-     "id": "b",
-     "text": "Park it politely, walk a real job, quantify the missed calls, and let the numbers set the priorities",
-     "correct": true,
-     "explanation": "Correct. Discovery reveals the real problem."
-    },
-    {
-     "id": "c",
      "text": "Tell them chatbots are useless",
      "correct": false,
      "explanation": "Dismissive, and not always true."
     },
     {
-     "id": "d",
+     "id": "b",
      "text": "End the meeting",
      "correct": false,
      "explanation": "There's valuable work to find."
+    },
+    {
+     "id": "c",
+     "text": "Agree and build a chatbot",
+     "correct": false,
+     "explanation": "It wouldn't address the real problem."
+    },
+    {
+     "id": "d",
+     "text": "Park it politely, walk a real job, quantify the missed calls, and let the numbers set the priorities",
+     "correct": true,
+     "explanation": "Correct. Discovery reveals the real problem."
     }
    ]
   },
@@ -104,15 +104,15 @@
    "options": [
     {
      "id": "a",
-     "text": "About 430 hours a year of quoting time",
-     "correct": true,
-     "explanation": "Correct: 8 × 70 minutes ≈ 9.3 hours a week × 46 ≈ 430 hours."
+     "text": "It can't be calculated",
+     "correct": false,
+     "explanation": "Volume × time × weeks gives it."
     },
     {
      "id": "b",
-     "text": "About 43 hours a year",
-     "correct": false,
-     "explanation": "That's a tenth of the real figure."
+     "text": "About 430 hours a year of quoting time",
+     "correct": true,
+     "explanation": "Correct: 8 × 70 minutes ≈ 9.3 hours a week × 46 ≈ 430 hours."
     },
     {
      "id": "c",
@@ -122,9 +122,9 @@
     },
     {
      "id": "d",
-     "text": "It can't be calculated",
+     "text": "About 43 hours a year",
      "correct": false,
-     "explanation": "Volume × time × weeks gives it."
+     "explanation": "That's a tenth of the real figure."
     }
    ]
   },
@@ -141,21 +141,21 @@
     },
     {
      "id": "b",
-     "text": "Retyping",
-     "correct": true,
-     "explanation": "Yes, marked ✍️ on the map."
-    },
-    {
-     "id": "c",
      "text": "Back-and-forth",
      "correct": true,
      "explanation": "Yes, marked 🔁 on the map."
     },
     {
-     "id": "d",
+     "id": "c",
      "text": "Single points of failure",
      "correct": true,
      "explanation": "Yes, marked 👤 on the map."
+    },
+    {
+     "id": "d",
+     "text": "Retyping",
+     "correct": true,
+     "explanation": "Yes, marked ✍️ on the map."
     }
    ]
   },
@@ -166,27 +166,27 @@
    "options": [
     {
      "id": "a",
+     "text": "Deciding whether a wall is load-bearing",
+     "correct": false,
+     "explanation": "That's a safety-critical judgement for a qualified person."
+    },
+    {
+     "id": "b",
      "text": "Replying to 40 varied web enquiries a week, quickly and in the owner's tone",
      "correct": true,
      "explanation": "Correct: repetitive, text-heavy, rule-based, high volume and delay-sensitive."
     },
     {
-     "id": "b",
+     "id": "c",
      "text": "Booking the van MOT once a year",
      "correct": false,
      "explanation": "Low volume; a calendar reminder is enough."
     },
     {
-     "id": "c",
+     "id": "d",
      "text": "Copying form fields into a sheet",
      "correct": false,
      "explanation": "Fixed rules, so a plain automation is better."
-    },
-    {
-     "id": "d",
-     "text": "Deciding whether a wall is load-bearing",
-     "correct": false,
-     "explanation": "That's a safety-critical judgement for a qualified person."
     }
    ]
   },
@@ -197,21 +197,21 @@
    "options": [
     {
      "id": "a",
+     "text": "Ignore the client",
+     "correct": false,
+     "explanation": "The pain is real; it just needs a different fix."
+    },
+    {
+     "id": "b",
      "text": "Probably not AI: look for a process fix or a simple automation",
      "correct": true,
      "explanation": "Correct, this is the right answer."
     },
     {
-     "id": "b",
+     "id": "c",
      "text": "Definitely build an AI agent",
      "correct": false,
      "explanation": "The score suggests otherwise."
-    },
-    {
-     "id": "c",
-     "text": "Ignore the client",
-     "correct": false,
-     "explanation": "The pain is real; it just needs a different fix."
     },
     {
      "id": "d",
@@ -228,21 +228,21 @@
    "options": [
     {
      "id": "a",
+     "text": "Nice to haves",
+     "correct": false,
+     "explanation": "Those are lower impact and easy."
+    },
+    {
+     "id": "b",
      "text": "Big bets: plan for phase two",
      "correct": true,
      "explanation": "Correct, this is the right answer."
     },
     {
-     "id": "b",
+     "id": "c",
      "text": "Quick wins",
      "correct": false,
      "explanation": "Quick wins are high impact and easy."
-    },
-    {
-     "id": "c",
-     "text": "Nice to haves",
-     "correct": false,
-     "explanation": "Those are lower impact and easy."
     },
     {
      "id": "d",
@@ -260,27 +260,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Correct it to the owner's estimate, and check every other figure",
-     "correct": true,
-     "explanation": "Correct. AI can inflate or invent numbers."
-    },
-    {
-     "id": "b",
-     "text": "Keep it: a bigger number is more persuasive",
-     "correct": false,
-     "explanation": "Inflated numbers destroy trust when the owner reads them."
-    },
-    {
-     "id": "c",
      "text": "Average the two",
      "correct": false,
      "explanation": "Use the real figure."
     },
     {
-     "id": "d",
+     "id": "b",
      "text": "Remove all numbers",
      "correct": false,
      "explanation": "Numbers are what make the case. Just make them accurate."
+    },
+    {
+     "id": "c",
+     "text": "Correct it to the owner's estimate, and check every other figure",
+     "correct": true,
+     "explanation": "Correct. AI can inflate or invent numbers."
+    },
+    {
+     "id": "d",
+     "text": "Keep it: a bigger number is more persuasive",
+     "correct": false,
+     "explanation": "Inflated numbers destroy trust when the owner reads them."
     }
    ]
   },
@@ -297,15 +297,15 @@
     },
     {
      "id": "b",
-     "text": "Old quotes with their site notes",
-     "correct": true,
-     "explanation": "Yes, for testing quote drafting."
-    },
-    {
-     "id": "c",
      "text": "Their passwords",
      "correct": false,
      "explanation": "Never. Accounts are connected properly at build time."
+    },
+    {
+     "id": "c",
+     "text": "Old quotes with their site notes",
+     "correct": true,
+     "explanation": "Yes, for testing quote drafting."
     },
     {
      "id": "d",
@@ -322,9 +322,9 @@
    "options": [
     {
      "id": "a",
-     "text": "It's a common approach that values your expertise while making it easy to go ahead",
-     "correct": true,
-     "explanation": "Correct, and one option covered in Module 11."
+     "text": "Discovery has no value",
+     "correct": false,
+     "explanation": "It has real value, which is why it's paid."
     },
     {
      "id": "b",
@@ -334,15 +334,15 @@
     },
     {
      "id": "c",
-     "text": "Discovery has no value",
-     "correct": false,
-     "explanation": "It has real value, which is why it's paid."
-    },
-    {
-     "id": "d",
      "text": "To lose money",
      "correct": false,
      "explanation": "It's a sales tactic, not a loss."
+    },
+    {
+     "id": "d",
+     "text": "It's a common approach that values your expertise while making it easy to go ahead",
+     "correct": true,
+     "explanation": "Correct, and one option covered in Module 11."
     }
    ]
   },
@@ -353,15 +353,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Reducing the wait time between steps",
-     "correct": true,
-     "explanation": "Correct. Customers feel the wait, not the touch time."
-    },
-    {
-     "id": "b",
      "text": "Using a fancier font on quotes",
      "correct": false,
      "explanation": "Presentation matters less than speed."
+    },
+    {
+     "id": "b",
+     "text": "Reducing the wait time between steps",
+     "correct": true,
+     "explanation": "Correct. Customers feel the wait, not the touch time."
     },
     {
      "id": "c",

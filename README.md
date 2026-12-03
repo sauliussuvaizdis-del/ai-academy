@@ -3,8 +3,10 @@
 A self-study course that teaches you to find, build, sell and support practical AI for small UK businesses. It produces three things from the same lesson files:
 
 1. **A learning website**: lessons, diagrams, quizzes, flashcards, role-plays, calculators and progress tracking.
-2. **A PDF book**, saved in the `output` folder (generated in a later build phase).
-3. **Printable toolkit sheets** (generated in a later build phase).
+2. **A PDF book** (A4, about 450 pages): `output/AI-Practitioner-Academy.pdf`.
+3. **Twelve printable toolkit sheets** as separate PDFs: `output/toolkit/`.
+
+The PDFs are saved in the repository and published with the site, so they can be downloaded from the **Toolkit** page on your phone.
 
 **Live site:** https://sauliussuvaizdis-del.github.io/ai-academy/
 
@@ -51,7 +53,35 @@ You only need these if you ever work on a computer with [Node.js](https://nodejs
 | `npm run build` | Runs the checks, then produces the finished website in the `dist` folder. |
 | `npm run preview` | Shows the finished `dist` website locally, exactly as visitors will see it. |
 | `npm run lint` | Checks the code for common programming mistakes. |
+| `npm run check:content -- --strict` | The full "definition of done" check: also requires the glossary (80+ terms), 3+ role-plays and the 60-question exam. |
+| `npm run build:pdf` | Builds the site, then makes the PDF book and the toolkit PDFs in `output/`. Takes a few minutes. The first time, it may ask you to install the invisible browser it prints with: run `npm install --no-save playwright` then `npx playwright install chromium`. |
+| `npm run pdf:only -- book` or `-- toolkit` | Re-makes just the book or just the toolkit PDFs, using the site already built. |
 
 ## Your progress
 
 Progress (completed lessons, quiz scores, flashcards, checklists) is saved in your phone's browser only. There's no login. Use **My progress → Export progress** to download a backup file, and **Import progress** to restore it, for example on a new phone.
+
+## What's in the site
+
+| Page | What it does |
+|---|---|
+| **Home** | Course map, % complete, time remaining, "continue where you left off", quiz scores per module |
+| **Modules and lessons** | 15 modules (0–14), 68 lessons, each with a diagram, worked example, exercise and 5-question quiz; a 10–15 question quiz per module |
+| **Tools** | Process-mapping worksheet, opportunity scorer (2×2 chart), ROI calculator, pricing calculator |
+| **Glossary** | 90 terms as flip-card flashcards ("know it / review again") and an A–Z list |
+| **Toolkit** | The 12 cheat sheets and templates, readable on screen or downloadable as PDFs, plus the whole book |
+| **Exam** | 60 questions, optional 20-minute timer, 75% pass mark, score by module, review of wrong answers and a printable certificate |
+| **My progress** | Export and import your progress |
+| **Search** | Searches every lesson and the glossary |
+
+## Updating the PDFs after editing content
+
+Edits to lessons update the website automatically, but the PDFs only change when they're rebuilt. On a computer, run `npm run build:pdf`, then commit the changed files in `output/`. Or ask Claude Code to "rebuild the PDF book and push it".
+
+## Keeping facts current
+
+Tool names, features and prices change fast. Every lesson has a `lastChecked` date in its settings, and pricing sections carry a 🔄 "Changes fast: checked [date]" box. Every few months, re-check the Tools sections (and the Tool directory in `content/toolkit/10-tool-directory.mdx`) against suppliers' pricing pages, update the figures and change the dates.
+
+## Deploying somewhere else
+
+The site is fully static: everything is in the `dist` folder after `npm run build`. To host it on Hostinger, Netlify or any other web host, upload the **contents** of `dist` (and copy `output/` into `dist/downloads/` so the PDF links work). No database, server or login is needed. On Netlify, you can instead connect the GitHub repository with build command `npm run build` and publish folder `dist`.

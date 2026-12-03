@@ -16,21 +16,21 @@
     },
     {
      "id": "b",
+     "text": "A red/amber/green rating",
+     "correct": false,
+     "explanation": "Different meaning."
+    },
+    {
+     "id": "c",
      "text": "A type of cleaning cloth",
      "correct": false,
      "explanation": "Not in this context."
     },
     {
-     "id": "c",
+     "id": "d",
      "text": "Training a new AI model",
      "correct": false,
      "explanation": "RAG uses existing models with your documents."
-    },
-    {
-     "id": "d",
-     "text": "A red/amber/green rating",
-     "correct": false,
-     "explanation": "Different meaning."
     }
    ]
   },
@@ -41,27 +41,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Preparing the documents: de-duplicating, dating, owning and writing the FAQ",
-     "correct": true,
-     "explanation": "Correct: preparing the documents: de-duplicating, dating, owning and writing the FAQ."
+     "text": "Uploading every file the company has",
+     "correct": false,
+     "explanation": "That causes contradictions."
     },
     {
      "id": "b",
-     "text": "Choosing the colour scheme",
-     "correct": false,
-     "explanation": "Not important."
-    },
-    {
-     "id": "c",
      "text": "Writing a very long system prompt",
      "correct": false,
      "explanation": "Useful, but documents matter more."
     },
     {
-     "id": "d",
-     "text": "Uploading every file the company has",
+     "id": "c",
+     "text": "Choosing the colour scheme",
      "correct": false,
-     "explanation": "That causes contradictions."
+     "explanation": "Not important."
+    },
+    {
+     "id": "d",
+     "text": "Preparing the documents: de-duplicating, dating, owning and writing the FAQ",
+     "correct": true,
+     "explanation": "Correct: preparing the documents: de-duplicating, dating, owning and writing the FAQ."
     }
    ]
   },
@@ -73,15 +73,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Say it can't find it in the documents and direct them to the responsible person",
-     "correct": true,
-     "explanation": "Correct: say it can't find it in the documents and direct them to the responsible person."
-    },
-    {
-     "id": "b",
      "text": "Answer from general knowledge",
      "correct": false,
      "explanation": "Risky for safety questions."
+    },
+    {
+     "id": "b",
+     "text": "Say it can't find it in the documents and direct them to the responsible person",
+     "correct": true,
+     "explanation": "Correct: say it can't find it in the documents and direct them to the responsible person."
     },
     {
      "id": "c",
@@ -110,15 +110,15 @@
     },
     {
      "id": "b",
-     "text": "Customer lists",
-     "correct": true,
-     "explanation": "Yes. Unnecessary personal data."
-    },
-    {
-     "id": "c",
      "text": "Out-of-date price lists",
      "correct": true,
      "explanation": "Yes. They cause wrong answers."
+    },
+    {
+     "id": "c",
+     "text": "Customer lists",
+     "correct": true,
+     "explanation": "Yes. Unnecessary personal data."
     },
     {
      "id": "d",
@@ -135,15 +135,15 @@
    "options": [
     {
      "id": "a",
-     "text": "All of them get the 'I can't find that' response",
-     "correct": true,
-     "explanation": "Correct. No guessing allowed."
-    },
-    {
-     "id": "b",
      "text": "Half of them",
      "correct": false,
      "explanation": "Too lenient."
+    },
+    {
+     "id": "b",
+     "text": "Any answer is fine",
+     "correct": false,
+     "explanation": "Guessing undermines trust."
     },
     {
      "id": "c",
@@ -153,9 +153,9 @@
     },
     {
      "id": "d",
-     "text": "Any answer is fine",
-     "correct": false,
-     "explanation": "Guessing undermines trust."
+     "text": "All of them get the 'I can't find that' response",
+     "correct": true,
+     "explanation": "Correct. No guessing allowed."
     }
    ]
   }

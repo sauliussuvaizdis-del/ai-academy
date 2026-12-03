@@ -10,27 +10,27 @@
    "options": [
     {
      "id": "a",
-     "text": "A person approves before sending",
-     "correct": true,
-     "explanation": "Correct: a person approves before sending."
-    },
-    {
-     "id": "b",
-     "text": "Fully automatic",
-     "correct": false,
-     "explanation": "Too risky for customer-facing output."
-    },
-    {
-     "id": "c",
      "text": "No AI at all",
      "correct": false,
      "explanation": "AI drafting is fine with approval."
     },
     {
-     "id": "d",
+     "id": "b",
      "text": "Spot checks once a year",
      "correct": false,
      "explanation": "Far too little."
+    },
+    {
+     "id": "c",
+     "text": "A person approves before sending",
+     "correct": true,
+     "explanation": "Correct: a person approves before sending."
+    },
+    {
+     "id": "d",
+     "text": "Fully automatic",
+     "correct": false,
+     "explanation": "Too risky for customer-facing output."
     }
    ]
   },
@@ -41,15 +41,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Approving without really reading, so oversight becomes meaningless",
-     "correct": true,
-     "explanation": "Correct. Design approvals to prevent it."
+     "text": "Signing off a test plan",
+     "correct": false,
+     "explanation": "That's legitimate sign-off."
     },
     {
      "id": "b",
-     "text": "Using a physical stamp",
-     "correct": false,
-     "explanation": "Not in this context."
+     "text": "Approving without really reading, so oversight becomes meaningless",
+     "correct": true,
+     "explanation": "Correct. Design approvals to prevent it."
     },
     {
      "id": "c",
@@ -59,9 +59,9 @@
     },
     {
      "id": "d",
-     "text": "Signing off a test plan",
+     "text": "Using a physical stamp",
      "correct": false,
-     "explanation": "That's legitimate sign-off."
+     "explanation": "Not in this context."
     }
    ]
   },
@@ -72,27 +72,27 @@
    "options": [
     {
      "id": "a",
-     "text": "AI outputs can be inaccurate; client reviews them",
-     "correct": true,
-     "explanation": "Yes: aI outputs can be inaccurate; client reviews them belongs here."
-    },
-    {
-     "id": "b",
      "text": "No legal, tax, H&S or financial advice",
      "correct": true,
      "explanation": "Yes: no legal, tax, H&S or financial advice belongs here."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Limitation of liability",
      "correct": true,
      "explanation": "Yes: limitation of liability belongs here."
     },
     {
-     "id": "d",
+     "id": "c",
      "text": "A promise that AI will never make mistakes",
      "correct": false,
      "explanation": "No. Never promise this."
+    },
+    {
+     "id": "d",
+     "text": "AI outputs can be inaccurate; client reviews them",
+     "correct": true,
+     "explanation": "Yes: aI outputs can be inaccurate; client reviews them belongs here."
     }
    ]
   },
@@ -103,15 +103,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Professional indemnity insurance",
-     "correct": true,
-     "explanation": "Correct. Covers claims from your advice or work."
+     "text": "Pet insurance",
+     "correct": false,
+     "explanation": "Not relevant."
     },
     {
      "id": "b",
-     "text": "Travel insurance only",
-     "correct": false,
-     "explanation": "Doesn't cover professional claims."
+     "text": "Professional indemnity insurance",
+     "correct": true,
+     "explanation": "Correct. Covers claims from your advice or work."
     },
     {
      "id": "c",
@@ -121,9 +121,9 @@
     },
     {
      "id": "d",
-     "text": "Pet insurance",
+     "text": "Travel insurance only",
      "correct": false,
-     "explanation": "Not relevant."
+     "explanation": "Doesn't cover professional claims."
     }
    ]
   },
@@ -135,9 +135,9 @@
    "options": [
     {
      "id": "a",
-     "text": "The business that deployed the chatbot, as the Air Canada case showed",
-     "correct": true,
-     "explanation": "Correct: the business that deployed the chatbot, as the Air Canada case showed."
+     "text": "Nobody",
+     "correct": false,
+     "explanation": "The business is accountable."
     },
     {
      "id": "b",
@@ -147,15 +147,15 @@
     },
     {
      "id": "c",
-     "text": "The customer",
-     "correct": false,
-     "explanation": "They relied on the business's information."
+     "text": "The business that deployed the chatbot, as the Air Canada case showed",
+     "correct": true,
+     "explanation": "Correct: the business that deployed the chatbot, as the Air Canada case showed."
     },
     {
      "id": "d",
-     "text": "Nobody",
+     "text": "The customer",
      "correct": false,
-     "explanation": "The business is accountable."
+     "explanation": "They relied on the business's information."
     }
    ]
   }

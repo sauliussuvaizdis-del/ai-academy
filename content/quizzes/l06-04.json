@@ -1,32 +1,163 @@
-{ "id": "l06-04", "title": "Lesson 6.4 quiz", "kind": "lesson", "questions": [
- { "id": "q1", "type": "single", "prompt": "What's the first layer of email help, before any AI?",
+{
+ "id": "l06-04",
+ "title": "Lesson 6.4 quiz",
+ "kind": "lesson",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "What's the first layer of email help, before any AI?",
    "options": [
-    { "id": "a", "text": "Inbox rules and filters", "correct": true, "explanation": "Correct. They're free, predictable and often overlooked." },
-    { "id": "b", "text": "A custom AI agent", "correct": false, "explanation": "Start simpler." },
-    { "id": "c", "text": "Hiring an assistant", "correct": false, "explanation": "Try rules and tools first." },
-    { "id": "d", "text": "Deleting the inbox", "correct": false, "explanation": "Clearly not." } ] },
- { "id": "q2", "type": "multi", "prompt": "Which hard limits should email automations have? Choose all that apply.",
+    {
+     "id": "a",
+     "text": "Inbox rules and filters",
+     "correct": true,
+     "explanation": "Correct. They're free, predictable and often overlooked."
+    },
+    {
+     "id": "b",
+     "text": "Hiring an assistant",
+     "correct": false,
+     "explanation": "Try rules and tools first."
+    },
+    {
+     "id": "c",
+     "text": "A custom AI agent",
+     "correct": false,
+     "explanation": "Start simpler."
+    },
+    {
+     "id": "d",
+     "text": "Deleting the inbox",
+     "correct": false,
+     "explanation": "Clearly not."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "multi",
+   "prompt": "Which hard limits should email automations have? Choose all that apply.",
    "options": [
-    { "id": "a", "text": "Never auto-delete", "correct": true, "explanation": "Yes. Too easy to lose something important." },
-    { "id": "b", "text": "Never auto-forward outside the business", "correct": true, "explanation": "Yes. It risks data leaks." },
-    { "id": "c", "text": "Never auto-send, except low-risk acknowledgements", "correct": true, "explanation": "Yes. Drafts are reviewed first." },
-    { "id": "d", "text": "Always auto-reply to every email", "correct": false, "explanation": "No. That creates loops and risks." } ] },
- { "id": "q3", "type": "single", "prompt": "What's prompt injection in the context of email AI?",
+    {
+     "id": "a",
+     "text": "Always auto-reply to every email",
+     "correct": false,
+     "explanation": "No. That creates loops and risks."
+    },
+    {
+     "id": "b",
+     "text": "Never auto-send, except low-risk acknowledgements",
+     "correct": true,
+     "explanation": "Yes. Drafts are reviewed first."
+    },
+    {
+     "id": "c",
+     "text": "Never auto-forward outside the business",
+     "correct": true,
+     "explanation": "Yes. It risks data leaks."
+    },
+    {
+     "id": "d",
+     "text": "Never auto-delete",
+     "correct": true,
+     "explanation": "Yes. Too easy to lose something important."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "single",
+   "prompt": "What's prompt injection in the context of email AI?",
    "options": [
-    { "id": "a", "text": "An incoming email containing hidden instructions trying to make the AI do something else, such as forwarding invoices", "correct": true, "explanation": "Correct. Keep AI to classifying and drafting, with people approving actions." },
-    { "id": "b", "text": "A medical procedure", "correct": false, "explanation": "Not in this context." },
-    { "id": "c", "text": "A way to speed up AI", "correct": false, "explanation": "It's an attack, not a feature." },
-    { "id": "d", "text": "Writing a better prompt", "correct": false, "explanation": "That's prompt engineering." } ] },
- { "id": "q4", "type": "scenario", "scenario": "A lettings agency's info@ inbox gets 70 emails a day, about a third of them newsletters and portal notifications.", "prompt": "What's the best first step?",
+    {
+     "id": "a",
+     "text": "Writing a better prompt",
+     "correct": false,
+     "explanation": "That's prompt engineering."
+    },
+    {
+     "id": "b",
+     "text": "An incoming email containing hidden instructions trying to make the AI do something else, such as forwarding invoices",
+     "correct": true,
+     "explanation": "Correct. Keep AI to classifying and drafting, with people approving actions."
+    },
+    {
+     "id": "c",
+     "text": "A way to speed up AI",
+     "correct": false,
+     "explanation": "It's an attack, not a feature."
+    },
+    {
+     "id": "d",
+     "text": "A medical procedure",
+     "correct": false,
+     "explanation": "Not in this context."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "scenario",
+   "scenario": "A lettings agency's info@ inbox gets 70 emails a day, about a third of them newsletters and portal notifications.",
+   "prompt": "What's the best first step?",
    "options": [
-    { "id": "a", "text": "Rules to move newsletters and notifications out of the inbox, then AI triage on what's left", "correct": true, "explanation": "Correct. Cheap rules first, AI where language understanding is needed." },
-    { "id": "b", "text": "AI triage on everything", "correct": false, "explanation": "You'd pay to classify things a free rule could filter." },
-    { "id": "c", "text": "Unsubscribe from all email", "correct": false, "explanation": "Some notifications are needed." },
-    { "id": "d", "text": "Do nothing", "correct": false, "explanation": "There's a clear opportunity." } ] },
- { "id": "q5", "type": "single", "prompt": "Most general admin (letters, meeting actions, agendas) is best handled by...",
+    {
+     "id": "a",
+     "text": "Unsubscribe from all email",
+     "correct": false,
+     "explanation": "Some notifications are needed."
+    },
+    {
+     "id": "b",
+     "text": "AI triage on everything",
+     "correct": false,
+     "explanation": "You'd pay to classify things a free rule could filter."
+    },
+    {
+     "id": "c",
+     "text": "Do nothing",
+     "correct": false,
+     "explanation": "There's a clear opportunity."
+    },
+    {
+     "id": "d",
+     "text": "Rules to move newsletters and notifications out of the inbox, then AI triage on what's left",
+     "correct": true,
+     "explanation": "Correct. Cheap rules first, AI where language understanding is needed."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "single",
+   "prompt": "Most general admin (letters, meeting actions, agendas) is best handled by...",
    "options": [
-    { "id": "a", "text": "An AI assistant and a good prompt library: no build needed", "correct": true, "explanation": "Correct. These are occasional, varied tasks." },
-    { "id": "b", "text": "A custom automation for each one", "correct": false, "explanation": "The volume rarely justifies it." },
-    { "id": "c", "text": "Doing them all by hand", "correct": false, "explanation": "An assistant saves real time." },
-    { "id": "d", "text": "A chatbot on the website", "correct": false, "explanation": "That's not relevant to internal admin." } ] }
-]}
+    {
+     "id": "a",
+     "text": "A chatbot on the website",
+     "correct": false,
+     "explanation": "That's not relevant to internal admin."
+    },
+    {
+     "id": "b",
+     "text": "Doing them all by hand",
+     "correct": false,
+     "explanation": "An assistant saves real time."
+    },
+    {
+     "id": "c",
+     "text": "An AI assistant and a good prompt library: no build needed",
+     "correct": true,
+     "explanation": "Correct. These are occasional, varied tasks."
+    },
+    {
+     "id": "d",
+     "text": "A custom automation for each one",
+     "correct": false,
+     "explanation": "The volume rarely justifies it."
+    }
+   ]
+  }
+ ]
+}

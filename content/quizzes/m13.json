@@ -16,15 +16,15 @@
     },
     {
      "id": "b",
-     "text": "Not answering the phone",
-     "correct": false,
-     "explanation": "Unprofessional."
-    },
-    {
-     "id": "c",
      "text": "No handover",
      "correct": false,
      "explanation": "Makes it worse."
+    },
+    {
+     "id": "c",
+     "text": "Not answering the phone",
+     "correct": false,
+     "explanation": "Unprofessional."
     },
     {
      "id": "d",
@@ -47,21 +47,21 @@
     },
     {
      "id": "b",
+     "text": "Handover",
+     "correct": false,
+     "explanation": "Handover's gate is training and documents."
+    },
+    {
+     "id": "c",
      "text": "Kickoff",
      "correct": false,
      "explanation": "Kickoff's gate is inputs and accounts."
     },
     {
-     "id": "c",
+     "id": "d",
      "text": "Build",
      "correct": false,
      "explanation": "Build's gate is end-to-end with test data."
-    },
-    {
-     "id": "d",
-     "text": "Handover",
-     "correct": false,
-     "explanation": "Handover's gate is training and documents."
     }
    ]
   },
@@ -109,15 +109,15 @@
     },
     {
      "id": "b",
-     "text": "A full week",
-     "correct": false,
-     "explanation": "Too much for small builds."
-    },
-    {
-     "id": "c",
      "text": "Zero",
      "correct": false,
      "explanation": "Monitoring needs some time."
+    },
+    {
+     "id": "c",
+     "text": "A full week",
+     "correct": false,
+     "explanation": "Too much for small builds."
     },
     {
      "id": "d",
@@ -141,21 +141,21 @@
     },
     {
      "id": "b",
-     "text": "The customers",
-     "correct": false,
-     "explanation": "They wouldn't know."
-    },
-    {
-     "id": "c",
      "text": "Nothing could",
      "correct": false,
      "explanation": "Monitoring catches it."
     },
     {
-     "id": "d",
+     "id": "c",
      "text": "The annual review",
      "correct": false,
      "explanation": "Too late: problems need same-day detection."
+    },
+    {
+     "id": "d",
+     "text": "The customers",
+     "correct": false,
+     "explanation": "They wouldn't know."
     }
    ]
   },
@@ -166,9 +166,9 @@
    "options": [
     {
      "id": "a",
-     "text": "Suggesting improvements that grow the retainer and create new work",
-     "correct": true,
-     "explanation": "Correct: suggesting improvements that grow the retainer and create new work."
+     "text": "Nothing",
+     "correct": false,
+     "explanation": "It's how retainers grow."
     },
     {
      "id": "b",
@@ -178,15 +178,15 @@
     },
     {
      "id": "c",
-     "text": "Selling unrelated products",
-     "correct": false,
-     "explanation": "Keep it relevant."
+     "text": "Suggesting improvements that grow the retainer and create new work",
+     "correct": true,
+     "explanation": "Correct: suggesting improvements that grow the retainer and create new work."
     },
     {
      "id": "d",
-     "text": "Nothing",
+     "text": "Selling unrelated products",
      "correct": false,
-     "explanation": "It's how retainers grow."
+     "explanation": "Keep it relevant."
     }
    ]
   },
@@ -203,13 +203,13 @@
     },
     {
      "id": "b",
-     "text": "Prompt instructions",
+     "text": "Test plans",
      "correct": false,
      "explanation": "Keep those."
     },
     {
      "id": "c",
-     "text": "Test plans",
+     "text": "Prompt instructions",
      "correct": false,
      "explanation": "Keep those."
     },
@@ -259,27 +259,27 @@
    "options": [
     {
      "id": "a",
-     "text": "The client's own figures against the baseline",
-     "correct": true,
-     "explanation": "Correct: the client's own figures against the baseline."
-    },
-    {
-     "id": "b",
-     "text": "A long technical log",
-     "correct": false,
-     "explanation": "Too detailed for owners."
-    },
-    {
-     "id": "c",
      "text": "Your hours worked",
      "correct": false,
      "explanation": "Outcomes matter more."
     },
     {
-     "id": "d",
+     "id": "b",
      "text": "Nothing",
      "correct": false,
      "explanation": "Show value monthly."
+    },
+    {
+     "id": "c",
+     "text": "A long technical log",
+     "correct": false,
+     "explanation": "Too detailed for owners."
+    },
+    {
+     "id": "d",
+     "text": "The client's own figures against the baseline",
+     "correct": true,
+     "explanation": "Correct: the client's own figures against the baseline."
     }
    ]
   },
@@ -290,27 +290,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Done, next, and waiting on",
-     "correct": true,
-     "explanation": "Correct: done, next, and waiting on."
-    },
-    {
-     "id": "b",
      "text": "Nothing until handover",
      "correct": false,
      "explanation": "Clients need visibility."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "A full technical report",
      "correct": false,
      "explanation": "Too much detail for a weekly update."
     },
     {
-     "id": "d",
+     "id": "c",
      "text": "Only problems",
      "correct": false,
      "explanation": "Progress matters too."
+    },
+    {
+     "id": "d",
+     "text": "Done, next, and waiting on",
+     "correct": true,
+     "explanation": "Correct: done, next, and waiting on."
     }
    ]
   }

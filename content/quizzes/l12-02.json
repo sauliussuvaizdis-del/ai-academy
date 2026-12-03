@@ -47,21 +47,21 @@
     },
     {
      "id": "b",
-     "text": "A generic AI video",
-     "correct": false,
-     "explanation": "Less relevant."
-    },
-    {
-     "id": "c",
      "text": "A slide deck on AI history",
      "correct": false,
      "explanation": "Not persuasive."
     },
     {
-     "id": "d",
+     "id": "c",
      "text": "A live demo with a real customer's personal details",
      "correct": false,
      "explanation": "Never use real personal data."
+    },
+    {
+     "id": "d",
+     "text": "A generic AI video",
+     "correct": false,
+     "explanation": "Less relevant."
     }
    ]
   },
@@ -72,21 +72,21 @@
    "options": [
     {
      "id": "a",
+     "text": "Send a 40-page brochure",
+     "correct": false,
+     "explanation": "Won't be read."
+    },
+    {
+     "id": "b",
      "text": "Offer the paid discovery with a date and a price",
      "correct": true,
      "explanation": "Correct: offer the paid discovery with a date and a price."
     },
     {
-     "id": "b",
+     "id": "c",
      "text": "'Let me know'",
      "correct": false,
      "explanation": "Vague next steps go nowhere."
-    },
-    {
-     "id": "c",
-     "text": "Send a 40-page brochure",
-     "correct": false,
-     "explanation": "Won't be read."
     },
     {
      "id": "d",
@@ -103,9 +103,9 @@
    "options": [
     {
      "id": "a",
-     "text": "What AI is good at, in plain words",
+     "text": "A link to their specific pain",
      "correct": true,
-     "explanation": "Yes: what AI is good at, in plain words belongs here."
+     "explanation": "Yes: a link to their specific pain belongs here."
     },
     {
      "id": "b",
@@ -115,9 +115,9 @@
     },
     {
      "id": "c",
-     "text": "A link to their specific pain",
+     "text": "What AI is good at, in plain words",
      "correct": true,
-     "explanation": "Yes: a link to their specific pain belongs here."
+     "explanation": "Yes: what AI is good at, in plain words belongs here."
     },
     {
      "id": "d",

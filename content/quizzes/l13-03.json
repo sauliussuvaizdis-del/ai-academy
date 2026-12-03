@@ -10,15 +10,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Your support inbox",
-     "correct": true,
-     "explanation": "Correct: your support inbox."
-    },
-    {
-     "id": "b",
      "text": "Nowhere",
      "correct": false,
      "explanation": "Problems go unnoticed."
+    },
+    {
+     "id": "b",
+     "text": "Social media",
+     "correct": false,
+     "explanation": "Inappropriate."
     },
     {
      "id": "c",
@@ -28,9 +28,9 @@
     },
     {
      "id": "d",
-     "text": "Social media",
-     "correct": false,
-     "explanation": "Inappropriate."
+     "text": "Your support inbox",
+     "correct": true,
+     "explanation": "Correct: your support inbox."
     }
    ]
   },
@@ -41,9 +41,9 @@
    "options": [
     {
      "id": "a",
-     "text": "A scheduled check that a build is still producing activity, e.g. log rows",
-     "correct": true,
-     "explanation": "Correct: a scheduled check that a build is still producing activity, e.g. log rows."
+     "text": "A price review",
+     "correct": false,
+     "explanation": "Not this meaning."
     },
     {
      "id": "b",
@@ -53,13 +53,13 @@
     },
     {
      "id": "c",
-     "text": "A customer survey",
-     "correct": false,
-     "explanation": "Not this meaning."
+     "text": "A scheduled check that a build is still producing activity, e.g. log rows",
+     "correct": true,
+     "explanation": "Correct: a scheduled check that a build is still producing activity, e.g. log rows."
     },
     {
      "id": "d",
-     "text": "A price review",
+     "text": "A customer survey",
      "correct": false,
      "explanation": "Not this meaning."
     }
@@ -72,27 +72,27 @@
    "options": [
     {
      "id": "a",
+     "text": "Rebuilding everything from scratch",
+     "correct": false,
+     "explanation": "No. Unnecessary."
+    },
+    {
+     "id": "b",
      "text": "Error review and fixes",
      "correct": true,
      "explanation": "Yes: error review and fixes belongs here."
     },
     {
-     "id": "b",
+     "id": "c",
      "text": "Cost and usage check",
      "correct": true,
      "explanation": "Yes: cost and usage check belongs here."
     },
     {
-     "id": "c",
+     "id": "d",
      "text": "Sample of 10 AI outputs",
      "correct": true,
      "explanation": "Yes: sample of 10 AI outputs belongs here."
-    },
-    {
-     "id": "d",
-     "text": "Rebuilding everything from scratch",
-     "correct": false,
-     "explanation": "No. Unnecessary."
     }
    ]
   },
@@ -103,27 +103,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Clients renew when they see value in their own figures",
-     "correct": true,
-     "explanation": "Correct: clients renew when they see value in their own figures."
-    },
-    {
-     "id": "b",
-     "text": "Legal requirement",
-     "correct": false,
-     "explanation": "Good practice."
-    },
-    {
-     "id": "c",
      "text": "To fill their inbox",
      "correct": false,
      "explanation": "Not the aim."
     },
     {
-     "id": "d",
+     "id": "b",
      "text": "No reason",
      "correct": false,
      "explanation": "It protects the retainer."
+    },
+    {
+     "id": "c",
+     "text": "Clients renew when they see value in their own figures",
+     "correct": true,
+     "explanation": "Correct: clients renew when they see value in their own figures."
+    },
+    {
+     "id": "d",
+     "text": "Legal requirement",
+     "correct": false,
+     "explanation": "Good practice."
     }
    ]
   },
@@ -134,27 +134,27 @@
    "options": [
     {
      "id": "a",
+     "text": "They never change",
+     "correct": false,
+     "explanation": "They do: models are retired regularly."
+    },
+    {
+     "id": "b",
      "text": "Older models get retired, and builds must be updated before they stop working",
      "correct": true,
      "explanation": "Correct: older models get retired, and builds must be updated before they stop working."
     },
     {
-     "id": "b",
+     "id": "c",
      "text": "For fun",
      "correct": false,
      "explanation": "It's essential maintenance."
     },
     {
-     "id": "c",
+     "id": "d",
      "text": "To change prices",
      "correct": false,
      "explanation": "Not the main reason."
-    },
-    {
-     "id": "d",
-     "text": "They never change",
-     "correct": false,
-     "explanation": "They do: models are retired regularly."
     }
    ]
   }

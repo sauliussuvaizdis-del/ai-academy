@@ -1,32 +1,163 @@
-{ "id": "l06-06", "title": "Lesson 6.6 quiz", "kind": "lesson", "questions": [
- { "id": "q1", "type": "single", "prompt": "Since April 2025, what does UK law (the DMCC Act 2024) ban?",
+{
+ "id": "l06-06",
+ "title": "Lesson 6.6 quiz",
+ "kind": "lesson",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "Since April 2025, what does UK law (the DMCC Act 2024) ban?",
    "options": [
-    { "id": "a", "text": "Fake reviews, concealed incentivised reviews, and publishing reviews in a misleading way", "correct": true, "explanation": "Correct. Check the CMA's fake reviews guidance." },
-    { "id": "b", "text": "All online reviews", "correct": false, "explanation": "Genuine reviews are fine." },
-    { "id": "c", "text": "Replying to reviews", "correct": false, "explanation": "Replying is encouraged." },
-    { "id": "d", "text": "Asking customers for reviews", "correct": false, "explanation": "Asking genuine customers is fine." } ] },
- { "id": "q2", "type": "single", "prompt": "What's 'review gating'?",
+    {
+     "id": "a",
+     "text": "Asking customers for reviews",
+     "correct": false,
+     "explanation": "Asking genuine customers is fine."
+    },
+    {
+     "id": "b",
+     "text": "Fake reviews, concealed incentivised reviews, and publishing reviews in a misleading way",
+     "correct": true,
+     "explanation": "Correct. Check the CMA's fake reviews guidance."
+    },
+    {
+     "id": "c",
+     "text": "All online reviews",
+     "correct": false,
+     "explanation": "Genuine reviews are fine."
+    },
+    {
+     "id": "d",
+     "text": "Replying to reviews",
+     "correct": false,
+     "explanation": "Replying is encouraged."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "What's 'review gating'?",
    "options": [
-    { "id": "a", "text": "Only asking customers you expect to be happy to leave a review", "correct": true, "explanation": "Correct. It breaches platform rules and can mislead; ask everyone." },
-    { "id": "b", "text": "Putting a gate on your driveway", "correct": false, "explanation": "Not this kind of gate." },
-    { "id": "c", "text": "Replying to every review", "correct": false, "explanation": "That's good practice, not gating." },
-    { "id": "d", "text": "Deleting fake reviews", "correct": false, "explanation": "That's moderation." } ] },
- { "id": "q3", "type": "single", "prompt": "What makes the best social content for a trades business?",
+    {
+     "id": "a",
+     "text": "Replying to every review",
+     "correct": false,
+     "explanation": "That's good practice, not gating."
+    },
+    {
+     "id": "b",
+     "text": "Only asking customers you expect to be happy to leave a review",
+     "correct": true,
+     "explanation": "Correct. It breaches platform rules and can mislead; ask everyone."
+    },
+    {
+     "id": "c",
+     "text": "Putting a gate on your driveway",
+     "correct": false,
+     "explanation": "Not this kind of gate."
+    },
+    {
+     "id": "d",
+     "text": "Deleting fake reviews",
+     "correct": false,
+     "explanation": "That's moderation."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "single",
+   "prompt": "What makes the best social content for a trades business?",
    "options": [
-    { "id": "a", "text": "Real photos of real jobs with specific captions in the owner's voice", "correct": true, "explanation": "Correct. Proof beats clever copy." },
-    { "id": "b", "text": "AI-generated images of perfect projects", "correct": false, "explanation": "These mislead if presented as real work." },
-    { "id": "c", "text": "Generic motivational quotes", "correct": false, "explanation": "These don't win local work." },
-    { "id": "d", "text": "Competitors' photos", "correct": false, "explanation": "Misleading, and probably copyright infringement." } ] },
- { "id": "q4", "type": "scenario", "scenario": "An owner wants to offer a £20 discount to customers who leave a 5-star review.", "prompt": "What's your advice?",
+    {
+     "id": "a",
+     "text": "Generic motivational quotes",
+     "correct": false,
+     "explanation": "These don't win local work."
+    },
+    {
+     "id": "b",
+     "text": "AI-generated images of perfect projects",
+     "correct": false,
+     "explanation": "These mislead if presented as real work."
+    },
+    {
+     "id": "c",
+     "text": "Competitors' photos",
+     "correct": false,
+     "explanation": "Misleading, and probably copyright infringement."
+    },
+    {
+     "id": "d",
+     "text": "Real photos of real jobs with specific captions in the owner's voice",
+     "correct": true,
+     "explanation": "Correct. Proof beats clever copy."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "scenario",
+   "scenario": "An owner wants to offer a £20 discount to customers who leave a 5-star review.",
+   "prompt": "What's your advice?",
    "options": [
-    { "id": "a", "text": "Don't. Conditioning an incentive on a positive review is misleading and risks breaching the rules. Ask every customer without incentives instead", "correct": true, "explanation": "Correct. Check the CMA guidance for detail on incentives." },
-    { "id": "b", "text": "Great idea, do it", "correct": false, "explanation": "It risks breaching UK consumer law and platform policies." },
-    { "id": "c", "text": "Do it but keep it secret", "correct": false, "explanation": "Concealed incentives are specifically banned." },
-    { "id": "d", "text": "Write the reviews with AI instead", "correct": false, "explanation": "Fake reviews are banned." } ] },
- { "id": "q5", "type": "multi", "prompt": "Before publishing AI-drafted website content, what must be checked? Choose all that apply.",
+    {
+     "id": "a",
+     "text": "Do it but keep it secret",
+     "correct": false,
+     "explanation": "Concealed incentives are specifically banned."
+    },
+    {
+     "id": "b",
+     "text": "Don't. Conditioning an incentive on a positive review is misleading and risks breaching the rules. Ask every customer without incentives instead",
+     "correct": true,
+     "explanation": "Correct. Check the CMA guidance for detail on incentives."
+    },
+    {
+     "id": "c",
+     "text": "Write the reviews with AI instead",
+     "correct": false,
+     "explanation": "Fake reviews are banned."
+    },
+    {
+     "id": "d",
+     "text": "Great idea, do it",
+     "correct": false,
+     "explanation": "It risks breaching UK consumer law and platform policies."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "multi",
+   "prompt": "Before publishing AI-drafted website content, what must be checked? Choose all that apply.",
    "options": [
-    { "id": "a", "text": "Accreditations and memberships claimed", "correct": true, "explanation": "Yes, e.g. Gas Safe, NICEIC, TrustMark." },
-    { "id": "b", "text": "Guarantees and insurance claims", "correct": true, "explanation": "Yes. They must be accurate." },
-    { "id": "c", "text": "Service areas and services offered", "correct": true, "explanation": "Yes. Out-of-date lists waste everyone's time." },
-    { "id": "d", "text": "Nothing: AI content is accurate", "correct": false, "explanation": "AI can invent or exaggerate." } ] }
-]}
+    {
+     "id": "a",
+     "text": "Service areas and services offered",
+     "correct": true,
+     "explanation": "Yes. Out-of-date lists waste everyone's time."
+    },
+    {
+     "id": "b",
+     "text": "Accreditations and memberships claimed",
+     "correct": true,
+     "explanation": "Yes, e.g. Gas Safe, NICEIC, TrustMark."
+    },
+    {
+     "id": "c",
+     "text": "Guarantees and insurance claims",
+     "correct": true,
+     "explanation": "Yes. They must be accurate."
+    },
+    {
+     "id": "d",
+     "text": "Nothing: AI content is accurate",
+     "correct": false,
+     "explanation": "AI can invent or exaggerate."
+    }
+   ]
+  }
+ ]
+}

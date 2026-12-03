@@ -10,21 +10,21 @@
    "options": [
     {
      "id": "a",
+     "text": "Speed, colour, size and weight",
+     "correct": false,
+     "explanation": "Not relevant."
+    },
+    {
+     "id": "b",
      "text": "Time, cost, errors and missed revenue",
      "correct": true,
      "explanation": "Correct: time, cost, errors and missed revenue."
     },
     {
-     "id": "b",
+     "id": "c",
      "text": "Likes, shares, views and clicks",
      "correct": false,
      "explanation": "Not business outcomes."
-    },
-    {
-     "id": "c",
-     "text": "Speed, colour, size and weight",
-     "correct": false,
-     "explanation": "Not relevant."
     },
     {
      "id": "d",
@@ -41,21 +41,21 @@
    "options": [
     {
      "id": "a",
+     "text": "To make the proposal longer",
+     "correct": false,
+     "explanation": "Not the purpose."
+    },
+    {
+     "id": "b",
      "text": "So the before-and-after comparison is trusted by both sides",
      "correct": true,
      "explanation": "Correct: so the before-and-after comparison is trusted by both sides."
     },
     {
-     "id": "b",
+     "id": "c",
      "text": "It's a legal requirement",
      "correct": false,
      "explanation": "Good practice, not law."
-    },
-    {
-     "id": "c",
-     "text": "To make the proposal longer",
-     "correct": false,
-     "explanation": "Not the purpose."
     },
     {
      "id": "d",
@@ -73,15 +73,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Lead with the cautious case, show the range, and explain assumptions",
-     "correct": true,
-     "explanation": "Correct: lead with the cautious case, show the range, and explain assumptions."
+     "text": "Don't show figures",
+     "correct": false,
+     "explanation": "Owners want numbers."
     },
     {
      "id": "b",
-     "text": "Only show 3 weeks",
-     "correct": false,
-     "explanation": "Looks like overselling."
+     "text": "Lead with the cautious case, show the range, and explain assumptions",
+     "correct": true,
+     "explanation": "Correct: lead with the cautious case, show the range, and explain assumptions."
     },
     {
      "id": "c",
@@ -91,9 +91,9 @@
     },
     {
      "id": "d",
-     "text": "Don't show figures",
+     "text": "Only show 3 weeks",
      "correct": false,
-     "explanation": "Owners want numbers."
+     "explanation": "Looks like overselling."
     }
    ]
   },
@@ -104,27 +104,27 @@
    "options": [
     {
      "id": "a",
-     "text": "You say what the time will be used for, such as more site visits or evenings back",
-     "correct": true,
-     "explanation": "Correct: you say what the time will be used for, such as more site visits or evenings back."
-    },
-    {
-     "id": "b",
      "text": "It's multiplied by ten",
      "correct": false,
      "explanation": "Exaggeration."
     },
     {
-     "id": "c",
-     "text": "It's ignored",
-     "correct": false,
-     "explanation": "It's part of the case."
-    },
-    {
-     "id": "d",
+     "id": "b",
      "text": "The AI says so",
      "correct": false,
      "explanation": "Not a basis for value."
+    },
+    {
+     "id": "c",
+     "text": "You say what the time will be used for, such as more site visits or evenings back",
+     "correct": true,
+     "explanation": "Correct: you say what the time will be used for, such as more site visits or evenings back."
+    },
+    {
+     "id": "d",
+     "text": "It's ignored",
+     "correct": false,
+     "explanation": "It's part of the case."
     }
    ]
   },
@@ -135,9 +135,9 @@
    "options": [
     {
      "id": "a",
-     "text": "Their own numbers",
-     "correct": true,
-     "explanation": "Yes: their own numbers belongs here."
+     "text": "Claims that AI never makes mistakes",
+     "correct": false,
+     "explanation": "No. Destroys credibility."
     },
     {
      "id": "b",
@@ -153,9 +153,9 @@
     },
     {
      "id": "d",
-     "text": "Claims that AI never makes mistakes",
-     "correct": false,
-     "explanation": "No. Destroys credibility."
+     "text": "Their own numbers",
+     "correct": true,
+     "explanation": "Yes: their own numbers belongs here."
     }
    ]
   },
@@ -166,25 +166,25 @@
    "options": [
     {
      "id": "a",
-     "text": "First-year net gain ÷ (build cost + annual running costs) × 100%",
-     "correct": true,
-     "explanation": "Correct: first-year net gain ÷ (build cost + annual running costs) × 100%."
-    },
-    {
-     "id": "b",
      "text": "Benefit × 100",
      "correct": false,
      "explanation": "Ignores costs."
     },
     {
-     "id": "c",
-     "text": "Build cost ÷ benefit",
+     "id": "b",
+     "text": "Payback × 12",
      "correct": false,
      "explanation": "That isn't the ROI formula."
     },
     {
+     "id": "c",
+     "text": "First-year net gain ÷ (build cost + annual running costs) × 100%",
+     "correct": true,
+     "explanation": "Correct: first-year net gain ÷ (build cost + annual running costs) × 100%."
+    },
+    {
      "id": "d",
-     "text": "Payback × 12",
+     "text": "Build cost ÷ benefit",
      "correct": false,
      "explanation": "That isn't the ROI formula."
     }
@@ -203,9 +203,9 @@
     },
     {
      "id": "b",
-     "text": "Present it as certain",
+     "text": "Ignore the cautious case",
      "correct": false,
-     "explanation": "Misleading."
+     "explanation": "Dishonest."
     },
     {
      "id": "c",
@@ -215,9 +215,9 @@
     },
     {
      "id": "d",
-     "text": "Ignore the cautious case",
+     "text": "Present it as certain",
      "correct": false,
-     "explanation": "Dishonest."
+     "explanation": "Misleading."
     }
    ]
   },
@@ -234,21 +234,21 @@
     },
     {
      "id": "b",
-     "text": "On day one",
-     "correct": false,
-     "explanation": "Too soon to see any change."
-    },
-    {
-     "id": "c",
      "text": "Never",
      "correct": false,
      "explanation": "You need the comparison."
     },
     {
-     "id": "d",
+     "id": "c",
      "text": "After five years",
      "correct": false,
      "explanation": "Too late to be useful."
+    },
+    {
+     "id": "d",
+     "text": "On day one",
+     "correct": false,
+     "explanation": "Too soon to see any change."
     }
    ]
   },
@@ -290,15 +290,15 @@
    "options": [
     {
      "id": "a",
-     "text": "The ROI calculator on the Tools page",
-     "correct": true,
-     "explanation": "Correct: the ROI calculator on the Tools page."
+     "text": "The exam",
+     "correct": false,
+     "explanation": "Not a calculator."
     },
     {
      "id": "b",
-     "text": "The glossary",
-     "correct": false,
-     "explanation": "Not a calculator."
+     "text": "The ROI calculator on the Tools page",
+     "correct": true,
+     "explanation": "Correct: the ROI calculator on the Tools page."
     },
     {
      "id": "c",
@@ -308,7 +308,7 @@
     },
     {
      "id": "d",
-     "text": "The exam",
+     "text": "The glossary",
      "correct": false,
      "explanation": "Not a calculator."
     }

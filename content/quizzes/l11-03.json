@@ -16,21 +16,21 @@
     },
     {
      "id": "b",
-     "text": "Done free to keep the client happy",
-     "correct": false,
-     "explanation": "Scope creep kills profit."
-    },
-    {
-     "id": "c",
      "text": "Refused always",
      "correct": false,
      "explanation": "Extras can be good business."
     },
     {
-     "id": "d",
+     "id": "c",
      "text": "Done first and invoiced later without warning",
      "correct": false,
      "explanation": "Causes disputes."
+    },
+    {
+     "id": "d",
+     "text": "Done free to keep the client happy",
+     "correct": false,
+     "explanation": "Scope creep kills profit."
     }
    ]
   },
@@ -41,9 +41,9 @@
    "options": [
     {
      "id": "a",
-     "text": "Deliverables",
-     "correct": true,
-     "explanation": "Yes: deliverables belongs here."
+     "text": "Your personal hobbies",
+     "correct": false,
+     "explanation": "No. Not relevant."
     },
     {
      "id": "b",
@@ -59,9 +59,9 @@
     },
     {
      "id": "d",
-     "text": "Your personal hobbies",
-     "correct": false,
-     "explanation": "No. Not relevant."
+     "text": "Deliverables",
+     "correct": true,
+     "explanation": "Yes: deliverables belongs here."
     }
    ]
   },
@@ -72,21 +72,21 @@
    "options": [
     {
      "id": "a",
-     "text": "So everyone knows when the project is finished",
-     "correct": true,
-     "explanation": "Correct: so everyone knows when the project is finished."
-    },
-    {
-     "id": "b",
      "text": "To make it longer",
      "correct": false,
      "explanation": "Not the purpose."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Legal requirement",
      "correct": false,
      "explanation": "Good practice."
+    },
+    {
+     "id": "c",
+     "text": "So everyone knows when the project is finished",
+     "correct": true,
+     "explanation": "Correct: so everyone knows when the project is finished."
     },
     {
      "id": "d",
@@ -109,9 +109,9 @@
     },
     {
      "id": "b",
-     "text": "100% after a year",
+     "text": "Payment in gift cards",
      "correct": false,
-     "explanation": "Too risky for you."
+     "explanation": "Not professional."
     },
     {
      "id": "c",
@@ -121,9 +121,9 @@
     },
     {
      "id": "d",
-     "text": "Payment in gift cards",
+     "text": "100% after a year",
      "correct": false,
-     "explanation": "Not professional."
+     "explanation": "Too risky for you."
     }
    ]
   },
@@ -134,15 +134,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Changes and fixes come under the retainer or a new quote",
-     "correct": true,
-     "explanation": "Correct: changes and fixes come under the retainer or a new quote."
-    },
-    {
-     "id": "b",
      "text": "Everything is free forever",
      "correct": false,
      "explanation": "Unsustainable."
+    },
+    {
+     "id": "b",
+     "text": "The client must rebuild it",
+     "correct": false,
+     "explanation": "Not necessary."
     },
     {
      "id": "c",
@@ -152,9 +152,9 @@
     },
     {
      "id": "d",
-     "text": "The client must rebuild it",
-     "correct": false,
-     "explanation": "Not necessary."
+     "text": "Changes and fixes come under the retainer or a new quote",
+     "correct": true,
+     "explanation": "Correct: changes and fixes come under the retainer or a new quote."
     }
    ]
   }

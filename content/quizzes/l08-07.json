@@ -10,21 +10,21 @@
    "options": [
     {
      "id": "a",
+     "text": "Zero",
+     "correct": false,
+     "explanation": "Zero looks like a real value."
+    },
+    {
+     "id": "b",
      "text": "null",
      "correct": true,
      "explanation": "Correct. Never guess."
     },
     {
-     "id": "b",
+     "id": "c",
      "text": "Its best guess",
      "correct": false,
      "explanation": "Guesses create silent errors."
-    },
-    {
-     "id": "c",
-     "text": "Zero",
-     "correct": false,
-     "explanation": "Zero looks like a real value."
     },
     {
      "id": "d",
@@ -47,15 +47,15 @@
     },
     {
      "id": "b",
-     "text": "Supplier is on the known list",
-     "correct": true,
-     "explanation": "Yes. Catches misreads and fraud."
-    },
-    {
-     "id": "c",
      "text": "Invoice number not already logged",
      "correct": true,
      "explanation": "Yes. Duplicate check."
+    },
+    {
+     "id": "c",
+     "text": "Supplier is on the known list",
+     "correct": true,
+     "explanation": "Yes. Catches misreads and fraud."
     },
     {
      "id": "d",
@@ -72,27 +72,27 @@
    "options": [
     {
      "id": "a",
-     "text": "They're added with a Check flag and the reason, for a person to review",
-     "correct": true,
-     "explanation": "Correct: they're added with a Check flag and the reason, for a person to review."
-    },
-    {
-     "id": "b",
-     "text": "They're deleted",
-     "correct": false,
-     "explanation": "Never lose documents."
-    },
-    {
-     "id": "c",
      "text": "They're ignored",
      "correct": false,
      "explanation": "Errors must be visible."
     },
     {
-     "id": "d",
+     "id": "b",
      "text": "They're sent to the supplier",
      "correct": false,
      "explanation": "Not appropriate."
+    },
+    {
+     "id": "c",
+     "text": "They're deleted",
+     "correct": false,
+     "explanation": "Never lose documents."
+    },
+    {
+     "id": "d",
+     "text": "They're added with a Check flag and the reason, for a person to review",
+     "correct": true,
+     "explanation": "Correct: they're added with a Check flag and the reason, for a person to review."
     }
    ]
   },
@@ -103,27 +103,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Whether the client's accounting tools (Dext, Hubdoc, Xero, QuickBooks) already do it",
-     "correct": true,
-     "explanation": "Correct: whether the client's accounting tools (Dext, Hubdoc, Xero, QuickBooks) already do it."
-    },
-    {
-     "id": "b",
-     "text": "The supplier's website",
-     "correct": false,
-     "explanation": "Not the first check."
-    },
-    {
-     "id": "c",
      "text": "The weather",
      "correct": false,
      "explanation": "Not relevant."
     },
     {
-     "id": "d",
+     "id": "b",
+     "text": "Whether the client's accounting tools (Dext, Hubdoc, Xero, QuickBooks) already do it",
+     "correct": true,
+     "explanation": "Correct: whether the client's accounting tools (Dext, Hubdoc, Xero, QuickBooks) already do it."
+    },
+    {
+     "id": "c",
      "text": "Nothing",
      "correct": false,
      "explanation": "Always check existing tools."
+    },
+    {
+     "id": "d",
+     "text": "The supplier's website",
+     "correct": false,
+     "explanation": "Not the first check."
     }
    ]
   },
@@ -141,15 +141,15 @@
     },
     {
      "id": "b",
-     "text": "Accept the errors",
-     "correct": false,
-     "explanation": "They affect stock."
-    },
-    {
-     "id": "c",
      "text": "Stop using photos",
      "correct": false,
      "explanation": "Photos work when taken well."
+    },
+    {
+     "id": "c",
+     "text": "Accept the errors",
+     "correct": false,
+     "explanation": "They affect stock."
     },
     {
      "id": "d",

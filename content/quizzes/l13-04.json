@@ -10,21 +10,21 @@
    "options": [
     {
      "id": "a",
-     "text": "Blueprint, prompts, information-sheet template, test plan and handover note",
-     "correct": true,
-     "explanation": "Correct: blueprint, prompts, information-sheet template, test plan and handover note."
-    },
-    {
-     "id": "b",
      "text": "Client passwords",
      "correct": false,
      "explanation": "Never keep passwords in templates."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Customer data",
      "correct": false,
      "explanation": "Strip all client data."
+    },
+    {
+     "id": "c",
+     "text": "Blueprint, prompts, information-sheet template, test plan and handover note",
+     "correct": true,
+     "explanation": "Correct: blueprint, prompts, information-sheet template, test plan and handover note."
     },
     {
      "id": "d",
@@ -41,27 +41,27 @@
    "options": [
     {
      "id": "a",
-     "text": "It rises, because each build takes less time",
-     "correct": true,
-     "explanation": "Correct: it rises, because each build takes less time."
-    },
-    {
-     "id": "b",
-     "text": "It falls",
-     "correct": false,
-     "explanation": "The opposite."
-    },
-    {
-     "id": "c",
      "text": "It stays the same",
      "correct": false,
      "explanation": "Time drops, so rate rises."
     },
     {
-     "id": "d",
+     "id": "b",
      "text": "It doesn't matter",
      "correct": false,
      "explanation": "It matters a lot."
+    },
+    {
+     "id": "c",
+     "text": "It falls",
+     "correct": false,
+     "explanation": "The opposite."
+    },
+    {
+     "id": "d",
+     "text": "It rises, because each build takes less time",
+     "correct": true,
+     "explanation": "Correct: it rises, because each build takes less time."
     }
    ]
   },
@@ -72,15 +72,15 @@
    "options": [
     {
      "id": "a",
-     "text": "A written agreement covering confidentiality, data and IP",
-     "correct": true,
-     "explanation": "Yes: a written agreement covering confidentiality, data and IP belongs here."
-    },
-    {
-     "id": "b",
      "text": "Limited access in client accounts",
      "correct": true,
      "explanation": "Yes: limited access in client accounts belongs here."
+    },
+    {
+     "id": "b",
+     "text": "Giving them your clients outright",
+     "correct": false,
+     "explanation": "No. Keep the relationship."
     },
     {
      "id": "c",
@@ -90,9 +90,9 @@
     },
     {
      "id": "d",
-     "text": "Giving them your clients outright",
-     "correct": false,
-     "explanation": "No. Keep the relationship."
+     "text": "A written agreement covering confidentiality, data and IP",
+     "correct": true,
+     "explanation": "Yes: a written agreement covering confidentiality, data and IP belongs here."
     }
    ]
   },
@@ -103,9 +103,9 @@
    "options": [
     {
      "id": "a",
-     "text": "Productise: templates and checklists first",
-     "correct": true,
-     "explanation": "Correct: productise: templates and checklists first."
+     "text": "Raise prices tenfold",
+     "correct": false,
+     "explanation": "Not the prerequisite."
     },
     {
      "id": "b",
@@ -115,15 +115,15 @@
     },
     {
      "id": "c",
-     "text": "Raise prices tenfold",
-     "correct": false,
-     "explanation": "Not the prerequisite."
-    },
-    {
-     "id": "d",
      "text": "Stop doing discovery",
      "correct": false,
      "explanation": "Keep discovery yourself."
+    },
+    {
+     "id": "d",
+     "text": "Productise: templates and checklists first",
+     "correct": true,
+     "explanation": "Correct: productise: templates and checklists first."
     }
    ]
   },
@@ -135,27 +135,27 @@
    "options": [
     {
      "id": "a",
-     "text": "It rose from about £88 to about £159 an hour",
-     "correct": true,
-     "explanation": "Correct: £795 ÷ 9 vs £795 ÷ 5."
-    },
-    {
-     "id": "b",
      "text": "It fell",
      "correct": false,
      "explanation": "Less time at the same price raises it."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Unchanged",
      "correct": false,
      "explanation": "Time changed."
     },
     {
-     "id": "d",
+     "id": "c",
      "text": "It doubled to £1,590",
      "correct": false,
      "explanation": "That's the price doubled, not the rate."
+    },
+    {
+     "id": "d",
+     "text": "It rose from about £88 to about £159 an hour",
+     "correct": true,
+     "explanation": "Correct: £795 ÷ 9 vs £795 ÷ 5."
     }
    ]
   }

@@ -10,27 +10,27 @@
    "options": [
     {
      "id": "a",
-     "text": "The event that starts an automation, such as a form being submitted",
-     "correct": true,
-     "explanation": "Correct. Everything else follows from it."
-    },
-    {
-     "id": "b",
-     "text": "The last step of an automation",
-     "correct": false,
-     "explanation": "The trigger is the first step."
-    },
-    {
-     "id": "c",
      "text": "An error message",
      "correct": false,
      "explanation": "A trigger is an event, not an error."
     },
     {
-     "id": "d",
+     "id": "b",
+     "text": "The event that starts an automation, such as a form being submitted",
+     "correct": true,
+     "explanation": "Correct. Everything else follows from it."
+    },
+    {
+     "id": "c",
      "text": "A type of AI model",
      "correct": false,
      "explanation": "Triggers aren't AI."
+    },
+    {
+     "id": "d",
+     "text": "The last step of an automation",
+     "correct": false,
+     "explanation": "The trigger is the first step."
     }
    ]
   },
@@ -41,27 +41,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Bugs in Zapier or Make",
-     "correct": false,
-     "explanation": "Platforms are generally reliable. Data is the usual culprit."
-    },
-    {
-     "id": "b",
      "text": "Data problems: missing, badly formatted or wrongly mapped information",
      "correct": true,
      "explanation": "Correct. Fix data at the source with structured form fields."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Slow internet",
      "correct": false,
      "explanation": "These run in the cloud, so the client's broadband rarely matters."
     },
     {
-     "id": "d",
+     "id": "c",
      "text": "Too many automations",
      "correct": false,
      "explanation": "The number of automations isn't the usual cause."
+    },
+    {
+     "id": "d",
+     "text": "Bugs in Zapier or Make",
+     "correct": false,
+     "explanation": "Platforms are generally reliable. Data is the usual culprit."
     }
    ]
   },
@@ -104,9 +104,9 @@
    "options": [
     {
      "id": "a",
-     "text": "Switch the trigger from polling to a webhook, so the phone system notifies the automation instantly",
-     "correct": true,
-     "explanation": "Correct. Webhooks are the doorbell; polling is checking the door every 15 minutes."
+     "text": "Use a bigger AI model",
+     "correct": false,
+     "explanation": "The delay is in the trigger, not the AI."
     },
     {
      "id": "b",
@@ -116,15 +116,15 @@
     },
     {
      "id": "c",
-     "text": "Use a bigger AI model",
-     "correct": false,
-     "explanation": "The delay is in the trigger, not the AI."
-    },
-    {
-     "id": "d",
      "text": "Nothing can be done",
      "correct": false,
      "explanation": "Webhooks are designed for this."
+    },
+    {
+     "id": "d",
+     "text": "Switch the trigger from polling to a webhook, so the phone system notifies the automation instantly",
+     "correct": true,
+     "explanation": "Correct. Webhooks are the doorbell; polling is checking the door every 15 minutes."
     }
    ]
   },
@@ -135,27 +135,27 @@
    "options": [
     {
      "id": "a",
-     "text": "What starts it?",
-     "correct": true,
-     "explanation": "Yes. That's the trigger."
-    },
-    {
-     "id": "b",
      "text": "What data arrives, and in what state?",
      "correct": true,
      "explanation": "Yes. Data quality decides reliability."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Who signs it off?",
      "correct": true,
      "explanation": "Yes. That's the approval step."
     },
     {
-     "id": "d",
+     "id": "c",
      "text": "What happens when it fails?",
      "correct": true,
      "explanation": "Yes. That's error handling (lesson 4.4)."
+    },
+    {
+     "id": "d",
+     "text": "What starts it?",
+     "correct": true,
+     "explanation": "Yes. That's the trigger."
     }
    ]
   }

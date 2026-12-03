@@ -16,9 +16,9 @@
     },
     {
      "id": "b",
-     "text": "Producing finished, signed documents",
+     "text": "Replacing the H&S adviser",
      "correct": false,
-     "explanation": "AI doesn't know the site and can't take responsibility."
+     "explanation": "The adviser's expertise is still needed."
     },
     {
      "id": "c",
@@ -28,9 +28,9 @@
     },
     {
      "id": "d",
-     "text": "Replacing the H&S adviser",
+     "text": "Producing finished, signed documents",
      "correct": false,
-     "explanation": "The adviser's expertise is still needed."
+     "explanation": "AI doesn't know the site and can't take responsibility."
     }
    ]
   },
@@ -47,15 +47,15 @@
     },
     {
      "id": "b",
-     "text": "It's too slow",
-     "correct": false,
-     "explanation": "Speed isn't the issue."
-    },
-    {
-     "id": "c",
      "text": "AI can't read CVs",
      "correct": false,
      "explanation": "It can, but shouldn't make the decision."
+    },
+    {
+     "id": "c",
+     "text": "It's too slow",
+     "correct": false,
+     "explanation": "Speed isn't the issue."
     },
     {
      "id": "d",
@@ -78,21 +78,21 @@
     },
     {
      "id": "b",
-     "text": "The Highway Code",
-     "correct": false,
-     "explanation": "That's not relevant to job ads."
-    },
-    {
-     "id": "c",
      "text": "The Building Regulations",
      "correct": false,
      "explanation": "These cover building work, not recruitment."
     },
     {
-     "id": "d",
+     "id": "c",
      "text": "No law applies",
      "correct": false,
      "explanation": "Equality law applies to recruitment."
+    },
+    {
+     "id": "d",
+     "text": "The Highway Code",
+     "correct": false,
+     "explanation": "That's not relevant to job ads."
     }
    ]
   },
@@ -104,27 +104,27 @@
    "options": [
     {
      "id": "a",
-     "text": "Don't. This is sensitive personal data; keep it out of general AI tools unless there's a clear lawful basis and proper safeguards, and take HR advice",
-     "correct": true,
-     "explanation": "Correct (Module 9)."
+     "text": "Email it to yourself first",
+     "correct": false,
+     "explanation": "That spreads the data further."
     },
     {
      "id": "b",
-     "text": "Upload everything",
-     "correct": false,
-     "explanation": "A serious data-protection risk."
-    },
-    {
-     "id": "c",
      "text": "Upload it to a personal account",
      "correct": false,
      "explanation": "Even worse."
     },
     {
+     "id": "c",
+     "text": "Don't. This is sensitive personal data; keep it out of general AI tools unless there's a clear lawful basis and proper safeguards, and take HR advice",
+     "correct": true,
+     "explanation": "Correct (Module 9)."
+    },
+    {
      "id": "d",
-     "text": "Email it to yourself first",
+     "text": "Upload everything",
      "correct": false,
-     "explanation": "That spreads the data further."
+     "explanation": "A serious data-protection risk."
     }
    ]
   },
@@ -147,15 +147,15 @@
     },
     {
      "id": "c",
-     "text": "By asking the AI if it's correct",
-     "correct": false,
-     "explanation": "Self-checking isn't enough for safety content."
-    },
-    {
-     "id": "d",
      "text": "By counting the words",
      "correct": false,
      "explanation": "Length says nothing about accuracy."
+    },
+    {
+     "id": "d",
+     "text": "By asking the AI if it's correct",
+     "correct": false,
+     "explanation": "Self-checking isn't enough for safety content."
     }
    ]
   }
