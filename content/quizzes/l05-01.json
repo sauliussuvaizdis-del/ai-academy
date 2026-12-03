@@ -1,0 +1,162 @@
+{
+ "id": "l05-01",
+ "title": "Lesson 5.1 quiz",
+ "kind": "lesson",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "What's the biggest mistake new consultants make in discovery meetings?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Asking too many questions about the business",
+     "correct": false,
+     "explanation": "Good questions are the point of discovery."
+    },
+    {
+     "id": "b",
+     "text": "Pitching tools and solutions in the first ten minutes",
+     "correct": true,
+     "explanation": "Correct. Understand first, and recommend in the report."
+    },
+    {
+     "id": "c",
+     "text": "Arriving on time",
+     "correct": false,
+     "explanation": "Punctuality is good practice, not a mistake."
+    },
+    {
+     "id": "d",
+     "text": "Taking notes",
+     "correct": false,
+     "explanation": "Notes (with permission) are essential."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "What's the best way to understand how the business really works?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ask the owner to describe their process in general",
+     "correct": false,
+     "explanation": "People describe their intended process in general terms, not what actually happens."
+    },
+    {
+     "id": "b",
+     "text": "Walk a real, recent job from first enquiry to final payment and review",
+     "correct": true,
+     "explanation": "Correct. Stories reveal the actual process, including workarounds."
+    },
+    {
+     "id": "c",
+     "text": "Read their website",
+     "correct": false,
+     "explanation": "Useful preparation, but it won't show the internal workflow."
+    },
+    {
+     "id": "d",
+     "text": "Send a 50-question survey",
+     "correct": false,
+     "explanation": "Owners won't complete it, and you lose the follow-up questions."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "single",
+   "prompt": "The owner says 'quoting is a pain'. What should you ask next?",
+   "options": [
+    {
+     "id": "a",
+     "text": "'Shall I build you an AI quoting tool?'",
+     "correct": false,
+     "explanation": "That's pitching before you understand the problem."
+    },
+    {
+     "id": "b",
+     "text": "'How often? How long each time? What does it cost when it goes wrong?'",
+     "correct": true,
+     "explanation": "Correct. Quantify the pain in time and money."
+    },
+    {
+     "id": "c",
+     "text": "Nothing: move to the next topic",
+     "correct": false,
+     "explanation": "You'd miss the business case."
+    },
+    {
+     "id": "d",
+     "text": "'Everyone finds quoting a pain'",
+     "correct": false,
+     "explanation": "Dismissive, and it gathers no information."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "multi",
+   "prompt": "Which phrases signal pain worth exploring? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "'I do them on Sunday nights'",
+     "correct": true,
+     "explanation": "Yes. Time words point to owner hours being lost."
+    },
+    {
+     "id": "b",
+     "text": "'They went with someone else'",
+     "correct": true,
+     "explanation": "Yes. Loss words point to revenue at risk."
+    },
+    {
+     "id": "c",
+     "text": "'Only Sarah knows how'",
+     "correct": true,
+     "explanation": "Yes. Fear words reveal a single point of failure."
+    },
+    {
+     "id": "d",
+     "text": "'We keep it all on sticky notes'",
+     "correct": true,
+     "explanation": "Yes. Workarounds show where the system is missing."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "single",
+   "prompt": "How should a discovery meeting end?",
+   "options": [
+    {
+     "id": "a",
+     "text": "With a signed contract for a full build",
+     "correct": false,
+     "explanation": "Too early. The report comes first."
+    },
+    {
+     "id": "b",
+     "text": "With a playback of what you heard, a dated next step, and a request for real examples to test with",
+     "correct": true,
+     "explanation": "Correct, this is the right answer."
+    },
+    {
+     "id": "c",
+     "text": "With a live demo of every tool you know",
+     "correct": false,
+     "explanation": "That turns discovery into a sales pitch."
+    },
+    {
+     "id": "d",
+     "text": "With no follow-up agreed",
+     "correct": false,
+     "explanation": "Without a next step, momentum is lost."
+    }
+   ]
+  }
+ ]
+}

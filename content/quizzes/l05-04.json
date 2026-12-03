@@ -1,0 +1,163 @@
+{
+ "id": "l05-04",
+ "title": "Lesson 5.4 quiz",
+ "kind": "lesson",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "Which quadrant should a first engagement usually start with?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Big bets",
+     "correct": false,
+     "explanation": "Risky as a first project, before trust is built."
+    },
+    {
+     "id": "b",
+     "text": "Quick wins: high impact and easy to deliver",
+     "correct": true,
+     "explanation": "Correct. They prove value fast and build trust."
+    },
+    {
+     "id": "c",
+     "text": "Avoid for now",
+     "correct": false,
+     "explanation": "As the name suggests, park these."
+    },
+    {
+     "id": "d",
+     "text": "Nice to haves",
+     "correct": false,
+     "explanation": "Bundle these in later; they're not the lead."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "multi",
+   "prompt": "Which factors lower an 'ease' score? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Messy or scattered data",
+     "correct": true,
+     "explanation": "Yes. Data readiness is a big part of ease."
+    },
+    {
+     "id": "b",
+     "text": "Many systems to connect",
+     "correct": true,
+     "explanation": "Yes, it increases build effort."
+    },
+    {
+     "id": "c",
+     "text": "Staff having to change how they work",
+     "correct": true,
+     "explanation": "Yes. Change takes effort and time."
+    },
+    {
+     "id": "d",
+     "text": "High risk needing careful review",
+     "correct": true,
+     "explanation": "Yes, it adds design and running effort."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "single",
+   "prompt": "Why do quick wins come before big bets, even when the big bet has more total value?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Quick wins build trust and cash flow, which funds and justifies the bigger project",
+     "correct": true,
+     "explanation": "Correct, this is the right answer."
+    },
+    {
+     "id": "b",
+     "text": "Big bets are never worth doing",
+     "correct": false,
+     "explanation": "They are, once trust and data are ready."
+    },
+    {
+     "id": "c",
+     "text": "Clients prefer cheap things",
+     "correct": false,
+     "explanation": "The reason is trust and evidence, not just cost."
+    },
+    {
+     "id": "d",
+     "text": "It's required by law",
+     "correct": false,
+     "explanation": "It's good sequencing, not a legal rule."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "scenario",
+   "scenario": "Every opportunity you scored landed in 'quick wins'.",
+   "prompt": "What's most likely?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Your ease scores are optimistic. Re-check data readiness, risk and staff change",
+     "correct": true,
+     "explanation": "Correct. Real businesses rarely have only quick wins."
+    },
+    {
+     "id": "b",
+     "text": "The business is perfect",
+     "correct": false,
+     "explanation": "Unlikely, and worth double-checking."
+    },
+    {
+     "id": "c",
+     "text": "Do them all in week one",
+     "correct": false,
+     "explanation": "That overloads the client."
+    },
+    {
+     "id": "d",
+     "text": "The matrix is broken",
+     "correct": false,
+     "explanation": "The inputs need checking, not the method."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "single",
+   "prompt": "How often should the matrix be reviewed?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Never: it's fixed once agreed",
+     "correct": false,
+     "explanation": "Tools and businesses change."
+    },
+    {
+     "id": "b",
+     "text": "Quarterly, because tools change and big bets can become quick wins",
+     "correct": true,
+     "explanation": "Correct, and it's a natural part of a retainer."
+    },
+    {
+     "id": "c",
+     "text": "Every day",
+     "correct": false,
+     "explanation": "Too often to be useful."
+    },
+    {
+     "id": "d",
+     "text": "Only if the client complains",
+     "correct": false,
+     "explanation": "A planned review is better."
+    }
+   ]
+  }
+ ]
+}

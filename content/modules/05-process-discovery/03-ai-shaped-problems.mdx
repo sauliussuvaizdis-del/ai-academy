@@ -1,0 +1,135 @@
+---
+title: "Spotting AI-shaped problems"
+module: 5
+lesson: "5.3"
+minutes: 10
+objectives:
+  - Apply the five AI-shape criteria to any business task
+  - Tell apart problems that need AI, simple automation, a process fix or nothing
+  - Score a task quickly and explain the score to an owner
+lastChecked: 2026-12-03
+quiz: l05-03
+---
+
+## Why this matters
+
+After a discovery meeting you'll have a list of 10–20 frustrations. Some are perfect for AI, some need a plain automation, some need a process change, and some just need a conversation with a member of staff. Telling them apart quickly, and honestly, is what makes your recommendations credible. Recommending AI where a spreadsheet rule would do is how consultants lose trust.
+
+## Core explanation
+
+### The five AI-shape criteria
+
+A task is **AI-shaped** when it scores well on these five criteria. They're also built into the process-mapping worksheet on the Tools page.
+
+| Criterion | Ask | Strong signal |
+|---|---|---|
+| **1. Repetitive** | Does it happen the same way again and again? | Every enquiry, every invoice, every week |
+| **2. Text-heavy** (or voice, image, document) | Does it involve reading, writing or understanding language, speech or documents? | Emails, notes, quotes, forms, photos of paperwork |
+| **3. Rule-based (with judgement)** | Can you explain how a good person does it, with examples? | "We always ask for photos and the postcode, never mention prices" |
+| **4. High-volume** | Does it happen often enough for time savings to add up? | Dozens a week, not twice a year |
+| **5. Delay-sensitive** | Does speed matter to the customer or cash flow? | Enquiries, quotes, payment chasing |
+
+The more criteria a task meets, the stronger the case. Tasks meeting **four or five** are usually excellent AI candidates. **Two or fewer** usually aren't worth building for.
+
+```mermaid
+flowchart TB
+  P["A pain point from discovery"] --> Q1["Step 1: is it really a process,<br/>people or data problem?<br/>YES → fix the process first<br/>(one price list, clear owner, better form)"]
+  Q1 -->|"No"| Q2["Step 2: fixed rules only,<br/>no reading or writing needed?<br/>YES → plain automation<br/>(reminders, copying data, notifications)"]
+  Q2 -->|"No: it needs to understand<br/>text, voice or images"| Q3["Step 3: how many AI-shape<br/>criteria does it meet?"]
+  Q3 -->|"4–5"| AI["Strong AI<br/>candidate"]
+  Q3 -->|"2–3"| M["Assistant and a<br/>good prompt,<br/>not a build"]
+```
+
+### Four kinds of answer
+
+**1. A process fix, not technology.** "Quotes are slow because prices are in three places" is solved by one up-to-date price list. "Nobody follows up enquiries" might be solved by naming who's responsible. Always ask "what's really causing this?" before reaching for tools.
+
+**2. A plain automation (no AI).** If the rules are fixed and no language needs understanding, use a simple automation or a built-in feature: invoice reminders at 7, 14 and 21 days; copying form responses into a sheet; a text when a job is booked. Cheaper, more predictable, and no AI risk.
+
+**3. An AI assistant and a good prompt.** Occasional, varied tasks with judgement: the odd tricky letter, summarising a tender, a one-off marketing plan. A prompt library (lesson 3.4) is enough; no build needed.
+
+**4. An AI-powered automation.** Repetitive, high-volume tasks that need language understanding: reading and sorting enquiries, extracting data from documents, drafting replies in the owner's tone, turning voice notes into job sheets.
+
+<Callout type="trades">
+Think of it like deciding between a skilled tradesperson, a labourer, a jig and a machine. You wouldn't send a skilled joiner to sweep up, or buy a CNC router to cut one shelf. Match the tool to the job, and the cheapest reliable option usually wins.
+</Callout>
+
+### Warning signs: AI-shaped but not AI-suitable
+
+Some tasks meet the criteria but fail the traffic-light check (lesson 1.3):
+- **High consequence of error with no realistic review:** auto-sending legal notices or final account figures.
+- **Safety-critical judgement:** diagnosing structural defects, sign-off of gas or electrical safety.
+- **Sensitive personal data without a lawful basis or safeguards:** health information, staff disciplinary matters (Module 9).
+- **Garbage data:** if the source data is a mess, fix the data first.
+
+AI can still *assist* with some of these: drafting for a competent person to review, or flagging gaps. Be explicit about where the human sits.
+
+### Quick scoring
+
+During your post-meeting review, score each pain point 0–2 on each criterion (0 = no, 1 = partly, 2 = strongly), for a total out of 10:
+- **8–10:** strong AI candidate
+- **5–7:** possible; check whether a plain automation or a prompt would do
+- **0–4:** probably not AI; look at process fixes or simple automations
+
+This isn't a precise science. It's a consistent way to explain your recommendations, so the owner sees *why* one thing comes before another.
+
+## Worked example: Bright Spark Electrical
+
+*Fictional business; figures are an illustrative example.*
+
+**Bright Spark Electrical** in Southampton (eight staff) gave the consultant eight frustrations in discovery. Scored out of 10:
+
+| Pain point | Score | Verdict |
+|---|---|---|
+| Replying to 40 web and Facebook enquiries a week | 9 | AI automation: classify, extract, draft for approval |
+| Turning engineers' notes into job reports and certificates' supporting notes | 8 | AI: voice note to job report (the certificates themselves stay with the qualified electrician) |
+| Chasing unpaid invoices | 5 | Plain automation: switch on Xero reminders |
+| Writing the occasional complaint response | 4 | Prompt library, no build |
+| "Our price list is out of date" | 2 | Process fix: the owner reviews it quarterly |
+| Booking the van MOT and services | 2 | Calendar reminders |
+| Recruitment ads twice a year | 3 | Prompt library |
+| "Lads forget to send photos" | 1 | People and process: a simple rule and a shared album |
+
+**Outcome (illustrative):** the owner, Gemma, expected "lots of AI". The report recommended two AI builds, one plain automation, a prompt library and three process changes. Gemma said it was the first time anyone had told her *not* to buy something, and signed off the two builds the same week.
+
+## Tools
+
+<Callout type="changes" title="Changes fast: checked 3 December 2026">
+Scoring frameworks don't change, but which tasks AI handles well does. Tasks marked "maybe" today (such as some voice and agent tasks) may become strong candidates within months. Re-check at each review.
+</Callout>
+
+| Tool | Use for | Approximate UK cost 🔄 |
+|---|---|---|
+| **Process-mapping worksheet (Tools page of this course)** | Listing steps and flagging AI-suitable ones with the five criteria | Free |
+| **Spreadsheet (Google Sheets or Excel)** | Scoring pain points 0–2 per criterion | Free–included |
+| **AI assistant** | A second opinion on scoring and alternatives | Included in assistant plans |
+
+## Hands-on exercise
+
+<Exercise minutes={10} title="Score ten pain points">
+
+1. **List ten pain points (3 minutes)** from your lesson 5.1 role-play, your lesson 5.2 map, or a business you know.
+2. **Score each (4 minutes)** 0–2 on the five criteria, total out of 10, and pick a verdict: process fix / plain automation / prompt / AI automation.
+3. **Challenge your scores (3 minutes):**
+
+<PromptBox text={"I'm assessing a small UK [type of business] for AI opportunities. For each pain point below, score 0–2 on: repetitive, text/voice/document-heavy, rule-based with judgement, high volume, delay-sensitive. Then say whether the best fix is a process change, a plain (non-AI) automation, an AI assistant with a prompt, or an AI-powered automation, and flag any that fail on risk or data protection. Pain points: [paste list]"} />
+
+**Expected result:** a ten-row table with scores and verdicts, where typically only 2–4 items are AI automations, and at least two are process fixes or plain automations. Where the AI's view differs from yours, note who's right and why. Keep this table: you'll plot it on the impact–ease matrix in lesson 5.4.
+
+</Exercise>
+
+## Common mistakes
+
+1. **Seeing AI everywhere.** Many pains are process, people or data problems.
+2. **Using AI for fixed rules.** Reminders and data copying don't need AI; a plain automation is cheaper and more predictable.
+3. **Building for low-volume tasks.** A twice-a-year task rarely justifies a build; a good prompt is enough.
+4. **Ignoring risk.** A high score doesn't override the traffic-light check.
+5. **Not explaining the reasoning.** Show the owner the scores, so the recommendations make sense to them.
+
+## Key takeaways
+
+- A task is **AI-shaped** when it's **repetitive, text-heavy, rule-based with judgement, high-volume and delay-sensitive**.
+- There are four kinds of answer: **process fix, plain automation, prompt, or AI automation**. Pick the simplest that works.
+- **Score 0–2 per criterion**; 8–10 is a strong candidate, 0–4 usually isn't.
+- AI-shaped isn't always AI-suitable: apply the **traffic-light check** for risk and data.
+- Telling an owner what *not* to build is one of the fastest ways to earn their trust.

@@ -1,0 +1,162 @@
+{
+ "id": "l05-02",
+ "title": "Lesson 5.2 quiz",
+ "kind": "lesson",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "In a swimlane diagram, what does an arrow crossing from one lane to another represent?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A handoff, where work often waits, gets lost or is retyped",
+     "correct": true,
+     "explanation": "Correct. Handoffs are prime opportunities."
+    },
+    {
+     "id": "b",
+     "text": "A mistake in the drawing",
+     "correct": false,
+     "explanation": "Lane crossings are expected; they show handoffs."
+    },
+    {
+     "id": "c",
+     "text": "An AI step",
+     "correct": false,
+     "explanation": "AI steps aren't shown by lane crossings."
+    },
+    {
+     "id": "d",
+     "text": "The end of the process",
+     "correct": false,
+     "explanation": "The end is the final step, not a crossing."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "A quote takes 70 minutes to write but reaches the customer 6 days after the visit. What does this tell you?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Wait time dwarfs touch time, so removing waits may matter more than speeding up the writing",
+     "correct": true,
+     "explanation": "Correct. Customers feel the wait, not the work."
+    },
+    {
+     "id": "b",
+     "text": "The quote is too long",
+     "correct": false,
+     "explanation": "Length isn't the main issue."
+    },
+    {
+     "id": "c",
+     "text": "Nothing useful",
+     "correct": false,
+     "explanation": "It's one of the most useful insights a map gives."
+    },
+    {
+     "id": "d",
+     "text": "The customer is slow",
+     "correct": false,
+     "explanation": "The delay is on the business side."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "multi",
+   "prompt": "Which measurements should be added to each step of a map? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Touch time",
+     "correct": true,
+     "explanation": "Yes, active working time."
+    },
+    {
+     "id": "b",
+     "text": "Wait time",
+     "correct": true,
+     "explanation": "Yes, time sitting idle."
+    },
+    {
+     "id": "c",
+     "text": "Volume per week or month",
+     "correct": true,
+     "explanation": "Yes, so time savings can be totalled."
+    },
+    {
+     "id": "d",
+     "text": "Who does it",
+     "correct": true,
+     "explanation": "Yes, because different people's hours cost different amounts."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "single",
+   "prompt": "Why map the 'as-is' process before proposing the 'to-be'?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Capturing reality first, workarounds included, avoids redesigning around a process that doesn't exist, and makes the comparison persuasive",
+     "correct": true,
+     "explanation": "Correct, this is the right answer."
+    },
+    {
+     "id": "b",
+     "text": "It's quicker",
+     "correct": false,
+     "explanation": "Speed isn't the reason; accuracy and persuasion are."
+    },
+    {
+     "id": "c",
+     "text": "The to-be isn't needed",
+     "correct": false,
+     "explanation": "The to-be goes in the report."
+    },
+    {
+     "id": "d",
+     "text": "Clients prefer long meetings",
+     "correct": false,
+     "explanation": "They don't."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "single",
+   "prompt": "What does the ✍️ marker on a map indicate?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Data being typed in twice, which wastes time and causes errors",
+     "correct": true,
+     "explanation": "Correct. Retyping is a classic automation opportunity."
+    },
+    {
+     "id": "b",
+     "text": "A signature is needed",
+     "correct": false,
+     "explanation": "In this course's markers it means retyping."
+    },
+    {
+     "id": "c",
+     "text": "A long wait",
+     "correct": false,
+     "explanation": "A long wait is marked ⏱, not ✍️."
+    },
+    {
+     "id": "d",
+     "text": "A single point of failure",
+     "correct": false,
+     "explanation": "A single point of failure is marked 👤."
+    }
+   ]
+  }
+ ]
+}

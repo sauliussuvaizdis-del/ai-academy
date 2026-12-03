@@ -1,0 +1,161 @@
+---
+title: "Mapping workflows: swimlane diagrams, time-per-task and handoffs"
+module: 5
+lesson: "5.2"
+minutes: 12
+objectives:
+  - Draw a swimlane map of a business workflow from discovery notes
+  - Record time per task, waiting time and volume for each step
+  - Spot handoffs, duplicate data entry and bottlenecks on the map
+  - Use the map to show the owner where time and money leak
+lastChecked: 2026-12-03
+quiz: l05-02
+---
+
+## Why this matters
+
+Owners rarely see their own process from end to end. They see the bit they're doing right now. A simple map, with who does what and how long it takes, often produces the moment where the owner says "I didn't realise it took that long". That moment sells the project. The map also becomes the blueprint for your builds: every automation is just a redrawn section of it.
+
+## Core explanation
+
+### What a swimlane map is
+
+A **swimlane diagram** is a flowchart split into lanes, one per person, role or system. Each step sits in the lane of whoever does it. Whenever the flow crosses from one lane to another, that's a **handoff**, and handoffs are where work waits, gets lost or gets retyped.
+
+It's the same idea as a programme of works with trades on separate rows: you instantly see who's waiting on whom.
+
+On paper or a whiteboard you'd draw the lanes as rows side by side. On a phone screen, a version that colours each step by lane and labels every handoff is easier to read, so this course uses that style:
+
+```mermaid
+flowchart TB
+  C1["CUSTOMER<br/>Fills in web form"] -->|"handoff"| C2["OFFICE (Kelly)<br/>Reads shared inbox next morning<br/>⏱ wait ~16h"]
+  C2 --> C3["OFFICE (Kelly)<br/>Types enquiry into job sheet<br/>⏱ 5 min · ✍️ retyped"]
+  C3 -->|"handoff"| C4["OWNER (Dean)<br/>Site visit<br/>⏱ 60 min"]
+  C4 --> C5["OWNER (Dean)<br/>Writes quote on Sunday<br/>⏱ 70 min · wait ~4 days"]
+  C5 -->|"handoff"| C6["CUSTOMER<br/>Receives quote on day 6"]
+  classDef cust fill:#fef3c7,stroke:#b45309,color:#1e293b
+  classDef office fill:#dbeafe,stroke:#1d4ed8,color:#1e293b
+  classDef owner fill:#dcfce7,stroke:#15803d,color:#1e293b
+  class C1,C6 cust
+  class C2,C3 office
+  class C4,C5 owner
+```
+
+### How to build the map
+
+**1. Pick one workflow** with a clear start and end: "enquiry received → quote sent", or "job complete → paid". Don't try to map the whole business at once.
+
+**2. List the steps** from your discovery notes, in order, using a verb for each: *receive, read, type, call, visit, write, send, chase*.
+
+**3. Assign each step to a lane:** a person (owner, office, site team), the customer, or a system (website, Xero).
+
+**4. Add the numbers** to each step. These are the measurements that turn a drawing into a business case:
+
+| Measure | Question to ask | Example |
+|---|---|---|
+| **Touch time** | How long does someone actively work on it? | 70 minutes writing a quote |
+| **Wait time** | How long does it sit before the next step? | 4 days until Sunday |
+| **Volume** | How often per week or month? | 8 quotes a week |
+| **Who** | Whose time is it? (Rates differ) | Owner at £50/hour |
+| **Error rate** | How often does it go wrong? | 1 in 10 quotes needs re-issuing |
+
+**5. Mark the problems** with simple symbols:
+- **⏱ long wait:** work sitting idle
+- **✍️ retyping:** the same data entered twice
+- **🔁 back-and-forth:** clarifying, chasing, correcting
+- **👤 single point of failure:** only one person knows how
+- **❗ errors:** mistakes that cause rework or cost
+
+<Callout type="tip">
+**Wait time usually dwarfs touch time.** In the example, the quote takes 70 minutes of work but 6 days to reach the customer. Customers feel the wait, not the work. Many of the best automations don't make tasks faster; they remove the waiting between them.
+</Callout>
+
+### "As is" and "to be"
+
+Draw the **as-is** map (how it works today) first, with the client. Then, in your report, draw the **to-be** map: the same workflow with your proposed changes. Putting them side by side is one of the most persuasive things in a proposal: "6 days becomes 1 day; 3 handoffs become 1."
+
+Don't redesign during the meeting. Capture reality first, including the awkward workarounds. Owners are often slightly embarrassed by them, so be matter-of-fact: every business has them.
+
+### Mapping on paper, whiteboard or screen
+
+In the meeting, use sticky notes on a table or a whiteboard. It's fast, and the client can move things around and correct you. Afterwards, redraw it neatly. Tools like draw.io, Miro, Lucidchart, Microsoft Visio or even PowerPoint work. AI assistants can also turn your notes into a Mermaid diagram (the format used in this course), which renders as a flowchart.
+
+<Callout type="trades">
+Do the mapping on the client's kitchen table or site-office whiteboard with sticky notes. Trades owners engage far more with something physical they can point at and say "no, that bit's wrong, Kelly does that" than with a diagram on your laptop.
+</Callout>
+
+### Totalling up the cost of a workflow
+
+Once the map has numbers, total it. For each step: **touch time × volume × hourly cost**. Add the cost of errors and lost work where you can estimate them.
+
+*Illustrative example for the map above (8 quotes a week, 46 working weeks):*
+- Typing enquiries: 5 min × 10 enquiries × 46 weeks ≈ 38 hours a year of office time
+- Writing quotes: 70 min × 8 × 46 ≈ 430 hours a year of the owner's time, mostly evenings and weekends
+- Slow quotes: if 1 in 10 quotes is lost because a faster competitor got there first, and an average job is worth £6,000 at a 20% margin, that's significant lost profit
+
+You'll turn these into a full ROI case in Module 10.
+
+## Worked example: Chen Kitchens
+
+*Fictional business; figures are an illustrative example.*
+
+**Chen Kitchens** in Manchester (five staff) designs and fits kitchens. The consultant mapped "design visit → signed order" with the owner, Lily Chen, and her office manager on a whiteboard.
+
+**The as-is map revealed:**
+- 11 steps across 4 lanes (customer, Lily, office, supplier portal), with **6 handoffs**
+- the customer's measurements written on paper at the visit, typed into the design software, then retyped into the supplier portal (**✍️ twice**)
+- the design proposal emailed as a PDF, then **🔁 three rounds** of changes on average, each taking about 4 days
+- only Lily could price a design (**👤 single point of failure**)
+- total elapsed time from visit to signed order: **about 3 weeks**; Lily's touch time about **5 hours** per order
+
+**What the map led to:** a voice-note-and-photo capture at the visit (feeding the design brief), a standard change-request form to cut back-and-forth, and a pricing sheet the office manager could use for standard ranges. AI was used in two places; the other fixes were simply process changes.
+
+**Outcome (illustrative):** visit-to-order time fell to about 10 days, and Lily's time per order to about 3 hours. With about 6 orders a month, that's roughly 12 hours a month back.
+
+## Tools
+
+<Callout type="changes" title="Changes fast: checked 3 December 2026">
+Diagramming tools add AI features regularly ("generate a diagram from text"). Free-plan limits on boards and diagrams vary.
+</Callout>
+
+| Tool | Use for | Approximate UK cost 🔄 |
+|---|---|---|
+| **Sticky notes and a whiteboard** | Mapping live with the client | A few pounds |
+| **draw.io (diagrams.net)** | Neat swimlane diagrams; works in the browser | Free |
+| **Miro or Lucidchart** | Online whiteboards and swimlane templates | Free tiers; paid about £8–£12/user/month |
+| **Microsoft Visio or PowerPoint** | Diagrams for Microsoft 365 clients | Visio Plan 1 about £4–£5/user/month; PowerPoint included in Microsoft 365 |
+| **AI assistant + Mermaid** | Turning notes into a flowchart quickly | Included in assistant plans |
+
+## Hands-on exercise
+
+<Exercise minutes={15} title="Map a real workflow with numbers">
+
+1. **Choose a workflow (1 minute)** you know well, from your own work or a business on your prospect list. "Enquiry → quote sent" or "job complete → paid" are ideal.
+2. **List the steps (4 minutes)** with a verb each, the lane (who), touch time, wait time and weekly volume.
+3. **Mark the problems (3 minutes)** with ⏱ ✍️ 🔁 👤 ❗.
+4. **Draw it with AI (5 minutes):**
+
+<PromptBox text={"Turn this workflow into a Mermaid flowchart (flowchart TB) with one subgraph per lane. Put each step in its lane, connect them in order, and include the touch time and wait time in each box on a second line. Keep labels short. Steps: [paste your list]"} />
+
+Paste the result into mermaid.live (free) to see the diagram.
+5. **Total it (2 minutes):** touch time × volume × hourly cost for the year, plus the total elapsed time from start to finish.
+
+**Expected result:** a swimlane diagram with 6–12 steps in 3–4 lanes, the handoffs visible as arrows crossing lanes, at least two problem markers, and two headline numbers: hours per year of touch time, and the total elapsed time. Usually the elapsed time is several times the touch time. Highlight that.
+
+</Exercise>
+
+## Common mistakes
+
+1. **Mapping the whole business at once.** Map one workflow with a clear start and end.
+2. **Mapping how it *should* work.** Capture what actually happens, workarounds included.
+3. **No numbers.** A map without times and volumes is a drawing, not a business case.
+4. **Ignoring wait time.** The delay between steps is often the biggest problem, and the customer feels it most.
+5. **Redesigning in the meeting.** Capture the as-is first; propose the to-be in the report.
+
+## Key takeaways
+
+- A **swimlane map** shows each step in the lane of whoever does it; arrows crossing lanes are **handoffs**.
+- Record **touch time, wait time, volume, who and error rate** for every step.
+- Mark **waits, retyping, back-and-forth, single points of failure and errors**: that's where the opportunities are.
+- **Wait time usually dwarfs touch time**, and removing waits is often the biggest win.
+- Show **as-is next to to-be** in the report; it's one of the most persuasive things you can present.

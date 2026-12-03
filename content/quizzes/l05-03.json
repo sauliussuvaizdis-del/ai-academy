@@ -1,0 +1,163 @@
+{
+ "id": "l05-03",
+ "title": "Lesson 5.3 quiz",
+ "kind": "lesson",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "multi",
+   "prompt": "Which are the five AI-shape criteria? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Repetitive",
+     "correct": true,
+     "explanation": "Yes, it happens the same way again and again."
+    },
+    {
+     "id": "b",
+     "text": "Text-heavy (or voice, image, document)",
+     "correct": true,
+     "explanation": "Yes, AI's strength is language and documents."
+    },
+    {
+     "id": "c",
+     "text": "High-volume and delay-sensitive",
+     "correct": true,
+     "explanation": "Yes, these are two of the criteria."
+    },
+    {
+     "id": "d",
+     "text": "Rule-based with judgement",
+     "correct": true,
+     "explanation": "Yes, you can explain how a good person does it."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "Quotes are slow because prices are kept in three different places. What's the best first fix?",
+   "options": [
+    {
+     "id": "a",
+     "text": "An AI quoting assistant",
+     "correct": false,
+     "explanation": "AI would just pull from inconsistent data."
+    },
+    {
+     "id": "b",
+     "text": "A process fix: one current price list with an owner",
+     "correct": true,
+     "explanation": "Correct. Fix the data first; AI may help later."
+    },
+    {
+     "id": "c",
+     "text": "Hire another estimator",
+     "correct": false,
+     "explanation": "That doesn't fix the root cause."
+    },
+    {
+     "id": "d",
+     "text": "Nothing",
+     "correct": false,
+     "explanation": "It's a real, fixable problem."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "single",
+   "prompt": "Sending invoice reminders at 7, 14 and 21 days is best handled by...",
+   "options": [
+    {
+     "id": "a",
+     "text": "An AI agent",
+     "correct": false,
+     "explanation": "Overkill for fixed rules."
+    },
+    {
+     "id": "b",
+     "text": "A plain automation or built-in feature, such as Xero reminders",
+     "correct": true,
+     "explanation": "Correct: fixed rules, no language understanding needed."
+    },
+    {
+     "id": "c",
+     "text": "A website chatbot",
+     "correct": false,
+     "explanation": "The wrong tool for this job."
+    },
+    {
+     "id": "d",
+     "text": "Manual chasing",
+     "correct": false,
+     "explanation": "A free built-in feature does it better."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "scenario",
+   "scenario": "A task scores 9/10 on the AI-shape criteria: assessing photos of cracks to decide whether they're structural, then emailing the customer the verdict.",
+   "prompt": "What's your recommendation?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Build it: the score is high",
+     "correct": false,
+     "explanation": "A high score doesn't override the traffic-light check."
+    },
+    {
+     "id": "b",
+     "text": "Don't automate the judgement; AI could help organise photos or draft a booking message, but a qualified person must assess and advise",
+     "correct": true,
+     "explanation": "Correct. It's AI-shaped, but safety-critical."
+    },
+    {
+     "id": "c",
+     "text": "Use a bigger AI model",
+     "correct": false,
+     "explanation": "Model size doesn't change who's responsible for structural advice."
+    },
+    {
+     "id": "d",
+     "text": "Let the customer decide",
+     "correct": false,
+     "explanation": "That avoids the issue rather than solving it."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "single",
+   "prompt": "A task happens twice a year and involves writing. What's usually the right answer?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A custom AI build",
+     "correct": false,
+     "explanation": "The volume's too low to justify building."
+    },
+    {
+     "id": "b",
+     "text": "An AI assistant and a good saved prompt",
+     "correct": true,
+     "explanation": "Correct. Low volume rarely justifies a build."
+    },
+    {
+     "id": "c",
+     "text": "A full-time hire",
+     "correct": false,
+     "explanation": "Clearly excessive."
+    },
+    {
+     "id": "d",
+     "text": "A voice agent",
+     "correct": false,
+     "explanation": "That's not relevant to the task."
+    }
+   ]
+  }
+ ]
+}

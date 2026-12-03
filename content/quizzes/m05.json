@@ -1,0 +1,381 @@
+{
+ "id": "m05",
+ "title": "Module 5 quiz: Process Discovery",
+ "kind": "module",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "What's the best analogy for discovery?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A site survey before quoting: understand before you recommend",
+     "correct": true,
+     "explanation": "Correct, this is the right answer."
+    },
+    {
+     "id": "b",
+     "text": "A sales pitch",
+     "correct": false,
+     "explanation": "Pitching too early is the classic mistake."
+    },
+    {
+     "id": "c",
+     "text": "A job interview",
+     "correct": false,
+     "explanation": "You're understanding their business, not being assessed."
+    },
+    {
+     "id": "d",
+     "text": "A software demo",
+     "correct": false,
+     "explanation": "Demos come later, on their real data."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "Why invite the office manager as well as the owner?",
+   "options": [
+    {
+     "id": "a",
+     "text": "They often know better where admin time actually goes",
+     "correct": true,
+     "explanation": "Correct, this is the right answer."
+    },
+    {
+     "id": "b",
+     "text": "To make the meeting bigger",
+     "correct": false,
+     "explanation": "Size isn't the goal."
+    },
+    {
+     "id": "c",
+     "text": "To replace the owner",
+     "correct": false,
+     "explanation": "The owner still decides."
+    },
+    {
+     "id": "d",
+     "text": "It isn't useful",
+     "correct": false,
+     "explanation": "It's usually very useful."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "scenario",
+   "scenario": "An owner opens with 'I want an AI chatbot'. The website gets little traffic and most enquiries are phone calls missed while on site.",
+   "prompt": "What should you do?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Agree and build a chatbot",
+     "correct": false,
+     "explanation": "It wouldn't address the real problem."
+    },
+    {
+     "id": "b",
+     "text": "Park it politely, walk a real job, quantify the missed calls, and let the numbers set the priorities",
+     "correct": true,
+     "explanation": "Correct. Discovery reveals the real problem."
+    },
+    {
+     "id": "c",
+     "text": "Tell them chatbots are useless",
+     "correct": false,
+     "explanation": "Dismissive, and not always true."
+    },
+    {
+     "id": "d",
+     "text": "End the meeting",
+     "correct": false,
+     "explanation": "There's valuable work to find."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "single",
+   "prompt": "Turn this into a business case: 8 quotes a week, about 70 minutes each, 46 weeks a year.",
+   "options": [
+    {
+     "id": "a",
+     "text": "About 430 hours a year of quoting time",
+     "correct": true,
+     "explanation": "Correct: 8 × 70 minutes ≈ 9.3 hours a week × 46 ≈ 430 hours."
+    },
+    {
+     "id": "b",
+     "text": "About 43 hours a year",
+     "correct": false,
+     "explanation": "That's a tenth of the real figure."
+    },
+    {
+     "id": "c",
+     "text": "About 4,300 hours a year",
+     "correct": false,
+     "explanation": "That's ten times too high."
+    },
+    {
+     "id": "d",
+     "text": "It can't be calculated",
+     "correct": false,
+     "explanation": "Volume × time × weeks gives it."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "multi",
+   "prompt": "Which problems should be marked on a process map? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Long waits",
+     "correct": true,
+     "explanation": "Yes, marked ⏱ on the map."
+    },
+    {
+     "id": "b",
+     "text": "Retyping",
+     "correct": true,
+     "explanation": "Yes, marked ✍️ on the map."
+    },
+    {
+     "id": "c",
+     "text": "Back-and-forth",
+     "correct": true,
+     "explanation": "Yes, marked 🔁 on the map."
+    },
+    {
+     "id": "d",
+     "text": "Single points of failure",
+     "correct": true,
+     "explanation": "Yes, marked 👤 on the map."
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "type": "single",
+   "prompt": "Which task is the strongest AI candidate?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Replying to 40 varied web enquiries a week, quickly and in the owner's tone",
+     "correct": true,
+     "explanation": "Correct: repetitive, text-heavy, rule-based, high volume and delay-sensitive."
+    },
+    {
+     "id": "b",
+     "text": "Booking the van MOT once a year",
+     "correct": false,
+     "explanation": "Low volume; a calendar reminder is enough."
+    },
+    {
+     "id": "c",
+     "text": "Copying form fields into a sheet",
+     "correct": false,
+     "explanation": "Fixed rules, so a plain automation is better."
+    },
+    {
+     "id": "d",
+     "text": "Deciding whether a wall is load-bearing",
+     "correct": false,
+     "explanation": "That's a safety-critical judgement for a qualified person."
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "type": "single",
+   "prompt": "A pain point scores 3/10 on the AI-shape criteria. What's the likely verdict?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Probably not AI: look for a process fix or a simple automation",
+     "correct": true,
+     "explanation": "Correct, this is the right answer."
+    },
+    {
+     "id": "b",
+     "text": "Definitely build an AI agent",
+     "correct": false,
+     "explanation": "The score suggests otherwise."
+    },
+    {
+     "id": "c",
+     "text": "Ignore the client",
+     "correct": false,
+     "explanation": "The pain is real; it just needs a different fix."
+    },
+    {
+     "id": "d",
+     "text": "Raise the score",
+     "correct": false,
+     "explanation": "Scores should be honest."
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "type": "single",
+   "prompt": "Which quadrant is 'high impact, hard to deliver'?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Big bets: plan for phase two",
+     "correct": true,
+     "explanation": "Correct, this is the right answer."
+    },
+    {
+     "id": "b",
+     "text": "Quick wins",
+     "correct": false,
+     "explanation": "Quick wins are high impact and easy."
+    },
+    {
+     "id": "c",
+     "text": "Nice to haves",
+     "correct": false,
+     "explanation": "Those are lower impact and easy."
+    },
+    {
+     "id": "d",
+     "text": "Avoid for now",
+     "correct": false,
+     "explanation": "Those are lower impact and hard."
+    }
+   ]
+  },
+  {
+   "id": "q9",
+   "type": "scenario",
+   "scenario": "Your AI-drafted discovery report says 'you're losing about 20 jobs a month'. Your notes say the owner estimated 'a couple a month'.",
+   "prompt": "What do you do?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Correct it to the owner's estimate, and check every other figure",
+     "correct": true,
+     "explanation": "Correct. AI can inflate or invent numbers."
+    },
+    {
+     "id": "b",
+     "text": "Keep it: a bigger number is more persuasive",
+     "correct": false,
+     "explanation": "Inflated numbers destroy trust when the owner reads them."
+    },
+    {
+     "id": "c",
+     "text": "Average the two",
+     "correct": false,
+     "explanation": "Use the real figure."
+    },
+    {
+     "id": "d",
+     "text": "Remove all numbers",
+     "correct": false,
+     "explanation": "Numbers are what make the case. Just make them accurate."
+    }
+   ]
+  },
+  {
+   "id": "q10",
+   "type": "multi",
+   "prompt": "What should you ask the client for at the end of discovery? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Recent real enquiries",
+     "correct": true,
+     "explanation": "Yes, for testing and demos."
+    },
+    {
+     "id": "b",
+     "text": "Old quotes with their site notes",
+     "correct": true,
+     "explanation": "Yes, for testing quote drafting."
+    },
+    {
+     "id": "c",
+     "text": "Their passwords",
+     "correct": false,
+     "explanation": "Never. Accounts are connected properly at build time."
+    },
+    {
+     "id": "d",
+     "text": "Agreement on the next step and its date",
+     "correct": true,
+     "explanation": "Yes, to keep momentum."
+    }
+   ]
+  },
+  {
+   "id": "q11",
+   "type": "single",
+   "prompt": "Why should the paid discovery fee be credited against the build?",
+   "options": [
+    {
+     "id": "a",
+     "text": "It's a common approach that values your expertise while making it easy to go ahead",
+     "correct": true,
+     "explanation": "Correct, and one option covered in Module 11."
+    },
+    {
+     "id": "b",
+     "text": "It's legally required",
+     "correct": false,
+     "explanation": "It's a commercial choice, not law."
+    },
+    {
+     "id": "c",
+     "text": "Discovery has no value",
+     "correct": false,
+     "explanation": "It has real value, which is why it's paid."
+    },
+    {
+     "id": "d",
+     "text": "To lose money",
+     "correct": false,
+     "explanation": "It's a sales tactic, not a loss."
+    }
+   ]
+  },
+  {
+   "id": "q12",
+   "type": "single",
+   "prompt": "What usually makes the biggest difference to the customer's experience in a quoting process?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Reducing the wait time between steps",
+     "correct": true,
+     "explanation": "Correct. Customers feel the wait, not the touch time."
+    },
+    {
+     "id": "b",
+     "text": "Using a fancier font on quotes",
+     "correct": false,
+     "explanation": "Presentation matters less than speed."
+    },
+    {
+     "id": "c",
+     "text": "Adding more steps",
+     "correct": false,
+     "explanation": "More steps add more waits."
+    },
+    {
+     "id": "d",
+     "text": "Longer quotes",
+     "correct": false,
+     "explanation": "Longer isn't better."
+    }
+   ]
+  }
+ ]
+}

@@ -24,11 +24,10 @@ An automation is a **sequence on a programme of works**. Something happens (the 
 
 ```mermaid
 flowchart TB
-  T["TRIGGER<br/>New enquiry form submitted"] --> F{"FILTER<br/>Postcode in our area?"}
-  F -->|"No"| N["ACTION<br/>Send polite<br/>'not our area' reply"]
-  F -->|"Yes"| R{"ROUTER<br/>Job type?"}
-  R -->|"Emergency"| E["ACTION<br/>Text the owner now"]
-  R -->|"Quote"| Q["ACTION<br/>Add to quotes sheet<br/>and draft a reply"]
+  T["TRIGGER<br/>New enquiry form submitted"] --> F["FILTER: postcode in our area?<br/>If not: polite 'not our area' reply"]
+  F -->|"In our area"| R{"ROUTER<br/>Job type?"}
+  R -->|"Emergency"| E["ACTION<br/>Text the<br/>owner now"]
+  R -->|"Quote"| Q["ACTION<br/>Add to quotes<br/>sheet, draft reply"]
 ```
 
 ### The building blocks
