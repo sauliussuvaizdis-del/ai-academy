@@ -1,0 +1,115 @@
+---
+title: "HR and compliance: recruitment, onboarding, H&S documents and RAMS drafting"
+module: 6
+lesson: "6.7"
+minutes: 5
+objectives:
+  - Identify safe AI use cases for recruitment, onboarding and health and safety paperwork
+  - Explain where AI must only assist a competent or responsible person
+  - Avoid the legal and safety risks of AI in HR and compliance
+lastChecked: 2026-12-03
+quiz: l06-07
+---
+
+## Why this matters
+
+Paperwork for people and safety takes a surprising amount of a small firm's time: job ads, inductions, toolbox talks, RAMS for every main contractor. AI can produce strong first drafts in minutes. But these are areas with legal duties and real consequences, so the line between "AI helps" and "AI decides" must be very clear.
+
+## Core explanation
+
+```mermaid
+flowchart TB
+  A["AI drafts<br/>job ads, onboarding packs,<br/>toolbox talks, RAMS structure"] --> B["Responsible person<br/>reviews and adapts to<br/>the real role or site"]
+  B --> C["Competent person signs off<br/>(H&S) or owner approves (HR)"]
+  C --> D["Records kept;<br/>reviewed when things change"]
+```
+
+### The use cases
+
+| Use case | AI helps with | Difficulty | Typical saving *(illustrative)* | Must stay with a person |
+|---|---|---|---|---|
+| **Recruitment ads** | Clear, inclusive job ads from a few notes | 1 | 30–60 min per ad | Final wording; avoiding discriminatory requirements (Equality Act 2010) |
+| **Screening applications** | Summarising CVs against stated criteria | 2 | Varies | **Decisions**: no automated rejections; check for bias |
+| **Onboarding packs** | Turning procedures into a starter's guide and checklist | 2 | Hours per new starter | Right-to-work checks; contracts; policies |
+| **Toolbox talks** | Short, plain-English talks on a topic (working at height, silica dust, manual handling) | 1 | 20–30 min each | Accuracy against HSE guidance; delivery by a competent person |
+| **RAMS and method statements** | Structure and first draft from site details (lesson 3.4 template) | 2 | 30–60 min each | **Site-specific assessment and sign-off by a competent person** |
+| **Policy documents** | Drafting from templates (e.g. AI use policy, Module 9) | 1 | 1–2 hours each | Legal review where needed |
+
+### Health and safety: AI as a drafting assistant only
+
+Under UK health and safety law, employers must assess risks and put controls in place, and on construction sites the Construction (Design and Management) Regulations 2015 add specific duties. A RAMS document is only as good as the assessment behind it. AI doesn't know:
+- the actual site conditions, access, services or neighbours
+- the specific plant, materials and people being used
+- what's changed since yesterday
+
+So AI can **structure, draft and check for gaps** against a checklist, but a **competent person must assess the real site, adapt the document and sign it off**. Make this explicit in your scope and handover (lesson 9.4).
+
+<Callout type="warning">
+Never present AI-generated RAMS, risk assessments or safety documents as finished. A generic document that doesn't match the site can be worse than none: it gives false assurance. Mark AI drafts "DRAFT: for competent person review" until signed off.
+</Callout>
+
+### HR: fairness and data
+
+- **Job ads:** AI can help remove biased wording ("young, energetic team"), but the owner checks the final ad against the Equality Act 2010.
+- **Screening:** keep **humans making decisions** about people. Automated decisions about individuals raise UK GDPR issues and fairness risks (Module 9). AI can summarise, but shouldn't reject.
+- **Staff data** (health, disciplinary, pay) is sensitive. Keep it out of general AI tools unless there's a clear lawful basis and proper safeguards.
+
+<Callout type="trades">
+Main contractors increasingly ask subcontractors for tailored RAMS for every package. A template library (excavation, working at height, hot works, demolition) plus AI drafting from site notes can cut preparation time a lot, with the supervisor reviewing on site and signing.
+</Callout>
+
+## Worked example: Lowe & Sons Groundworks (continued)
+
+*Fictional business; figures are an illustrative example.*
+
+**Lowe & Sons** (lessons 3.4 and 6.2) produced about 4 RAMS a month for main contractors, each taking Mark about 90 minutes, plus a toolbox talk most weeks.
+
+**What was set up:**
+1. A **RAMS template library** for their five most common activities, written and checked by Mark and their external H&S adviser.
+2. A **Claude Project** with those templates as knowledge files; Mark records a site memo, and AI drafts the RAMS in the right template, marking site-specific gaps [CHECK].
+3. Mark (with the H&S adviser for unusual work) **reviews, adapts and signs** every RAMS.
+4. **Toolbox talks** drafted from HSE guidance topics, checked by the supervisor before delivery.
+
+**Outcome (illustrative):** RAMS preparation time fell from about 90 to about 35 minutes each, which is about 3.5 hours a month, and documents became more consistent. The H&S adviser noted they were now better tailored than before, because the time saved went into site-specific detail.
+
+## Tools
+
+<Callout type="changes" title="Changes fast: checked 3 December 2026">
+Employment and health and safety guidance is updated periodically. Check HSE, ACAS and gov.uk guidance for current requirements, and involve the client's H&S adviser or HR adviser.
+</Callout>
+
+| Tool | Use | Approximate UK cost 🔄 |
+|---|---|---|
+| **AI assistant with a Project** | Drafting ads, onboarding packs, toolbox talks, RAMS from templates | About £15–£20/user/month on business plans |
+| **HSE website** | Free guidance on construction risks and toolbox talk topics | Free |
+| **ACAS website** | Free guidance on recruitment, contracts and employment | Free |
+| **H&S software and template providers** | Managed RAMS, permits and records | Varies widely |
+| **Job boards** (Indeed, LinkedIn, local trade groups) | Posting AI-assisted ads | Free to paid |
+
+## Hands-on exercise
+
+<Exercise minutes={6} title="Draft a toolbox talk safely">
+
+1. **Draft (3 minutes):**
+
+<PromptBox text={"Draft a 5-minute toolbox talk for a small UK building firm on [topic, e.g. silica dust when cutting blocks]. Plain English for site operatives. Include: why it matters, the main risks, the controls we use (leave [CHECK] where our specific controls need confirming), what to do if something goes wrong, and 3 questions to check understanding. Base it on generally accepted UK practice and HSE guidance; flag anything I should verify on the HSE website."} />
+
+2. **Check (3 minutes):** compare its key points with the HSE's guidance page on the topic. Mark anything missing or wrong.
+
+**Expected result:** a short talk in plain English with [CHECK] markers where your firm's own controls need adding, three understanding questions, and a note of at least one point you verified on the HSE website. The talk is a draft until a competent person has checked it.
+
+</Exercise>
+
+## Common mistakes
+
+1. **AI-generated RAMS presented as finished.** A competent person assesses the real site and signs off.
+2. **Automated rejection of job applicants.** Humans make decisions about people.
+3. **Biased job ads.** Check wording against the Equality Act 2010.
+4. **Sensitive staff data in general AI tools.** Keep it out without a lawful basis and safeguards.
+
+## Key takeaways
+
+- AI is a strong **drafting assistant** for job ads, onboarding, toolbox talks and RAMS.
+- **People decisions and safety sign-off stay with responsible, competent people.**
+- Use **templates checked by experts**, then let AI draft site- or role-specific versions marked DRAFT.
+- Check against **HSE, ACAS and gov.uk** guidance, and involve the client's advisers.

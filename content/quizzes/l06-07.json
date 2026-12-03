@@ -1,0 +1,163 @@
+{
+ "id": "l06-07",
+ "title": "Lesson 6.7 quiz",
+ "kind": "lesson",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "What's AI's proper role in producing RAMS?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Structuring and drafting from templates and site notes, for a competent person to assess, adapt and sign off",
+     "correct": true,
+     "explanation": "Correct. AI saves drafting time; the competent person owns the assessment."
+    },
+    {
+     "id": "b",
+     "text": "Producing finished, signed documents",
+     "correct": false,
+     "explanation": "AI doesn't know the site and can't take responsibility."
+    },
+    {
+     "id": "c",
+     "text": "None at all",
+     "correct": false,
+     "explanation": "It's a useful drafting assistant."
+    },
+    {
+     "id": "d",
+     "text": "Replacing the H&S adviser",
+     "correct": false,
+     "explanation": "The adviser's expertise is still needed."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "Why shouldn't AI automatically reject job applicants?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Decisions about people should stay with humans; automated decisions raise fairness and UK GDPR issues",
+     "correct": true,
+     "explanation": "Correct. AI can summarise, but people decide."
+    },
+    {
+     "id": "b",
+     "text": "It's too slow",
+     "correct": false,
+     "explanation": "Speed isn't the issue."
+    },
+    {
+     "id": "c",
+     "text": "AI can't read CVs",
+     "correct": false,
+     "explanation": "It can, but shouldn't make the decision."
+    },
+    {
+     "id": "d",
+     "text": "There's no reason",
+     "correct": false,
+     "explanation": "There are legal and fairness reasons."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "single",
+   "prompt": "Which law should job ads be checked against for discriminatory wording?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The Equality Act 2010",
+     "correct": true,
+     "explanation": "Correct. Avoid phrases like 'young, energetic team'."
+    },
+    {
+     "id": "b",
+     "text": "The Highway Code",
+     "correct": false,
+     "explanation": "That's not relevant to job ads."
+    },
+    {
+     "id": "c",
+     "text": "The Building Regulations",
+     "correct": false,
+     "explanation": "These cover building work, not recruitment."
+    },
+    {
+     "id": "d",
+     "text": "No law applies",
+     "correct": false,
+     "explanation": "Equality law applies to recruitment."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "scenario",
+   "scenario": "A client asks you to load all staff health and disciplinary records into a general AI assistant 'so it can answer HR questions'.",
+   "prompt": "What do you advise?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Don't. This is sensitive personal data; keep it out of general AI tools unless there's a clear lawful basis and proper safeguards, and take HR advice",
+     "correct": true,
+     "explanation": "Correct (Module 9)."
+    },
+    {
+     "id": "b",
+     "text": "Upload everything",
+     "correct": false,
+     "explanation": "A serious data-protection risk."
+    },
+    {
+     "id": "c",
+     "text": "Upload it to a personal account",
+     "correct": false,
+     "explanation": "Even worse."
+    },
+    {
+     "id": "d",
+     "text": "Email it to yourself first",
+     "correct": false,
+     "explanation": "That spreads the data further."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "single",
+   "prompt": "How should an AI-drafted toolbox talk be checked?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Against current HSE guidance, by a competent person, before delivery",
+     "correct": true,
+     "explanation": "Correct. Safety content must be checked against HSE guidance by someone competent."
+    },
+    {
+     "id": "b",
+     "text": "It doesn't need checking",
+     "correct": false,
+     "explanation": "AI can be wrong on safety detail."
+    },
+    {
+     "id": "c",
+     "text": "By asking the AI if it's correct",
+     "correct": false,
+     "explanation": "Self-checking isn't enough for safety content."
+    },
+    {
+     "id": "d",
+     "text": "By counting the words",
+     "correct": false,
+     "explanation": "Length says nothing about accuracy."
+    }
+   ]
+  }
+ ]
+}

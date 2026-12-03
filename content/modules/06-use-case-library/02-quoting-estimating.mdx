@@ -1,0 +1,159 @@
+---
+title: "Quoting, estimating and proposals"
+module: 6
+lesson: "6.2"
+minutes: 10
+objectives:
+  - Describe the AI use cases across the quoting process, from site notes to follow-up
+  - Explain why prices must come from the client's own data, never from the AI
+  - Rate each quoting use case for difficulty, time saved and risk
+lastChecked: 2026-12-03
+quiz: l06-02
+---
+
+## Why this matters
+
+Quoting is where trades owners lose their evenings and weekends, and where slow turnaround loses jobs. It's also high-stakes: a wrong price or a missing exclusion costs real money. Done carefully, AI can cut quote-writing time dramatically while making quotes clearer and more consistent. Done carelessly, it invents prices. Knowing the difference is what makes you valuable.
+
+## Core explanation
+
+### Where AI fits in the quoting process
+
+```mermaid
+flowchart TB
+  A["Site visit<br/>voice notes, photos, measurements"] --> B["AI: notes → structured<br/>scope of works"]
+  B --> C["Prices from the client's<br/>own price list or estimating tool<br/>(not from AI)"]
+  C --> D["AI: cover letter, clear<br/>inclusions and exclusions"]
+  D --> E["Owner checks and approves"]
+  E --> F["Send quote<br/>AI drafts a follow-up<br/>if there is no reply"]
+```
+
+The golden rule: **AI writes the words; the client's own data provides the numbers.** Quantities may be calculated from measurements by formulas the client checks, and rates come from their price list or estimating software. The AI never "estimates" a price from its general knowledge.
+
+### The use cases
+
+**1. Site notes or voice memo → scope of works**
+
+| | |
+|---|---|
+| **Problem** | Scribbled notes and memory turned into a scope late at night |
+| **AI solution** | The owner records a voice memo on site (or photographs notes); AI transcribes it and turns it into a structured scope by trade or stage, with [CHECK] markers for anything unclear |
+| **Tools** | Phone voice recorder or assistant app, AI assistant with a Project (lesson 3.2), or an automation (lesson 8.2) |
+| **Difficulty** | 2 (assistant and prompt) to 3 (automated) |
+| **Typical saving** | 30–60 minutes per quote *(illustrative)* |
+| **Risks** | Missed items, so the owner must review; site-specific details must come from the visit, not AI assumptions |
+
+**2. Pricing assistance from the client's own data**
+
+| | |
+|---|---|
+| **Problem** | Looking up rates in several places; arithmetic errors |
+| **AI solution** | A spreadsheet or estimating tool holds the rates; AI matches scope lines to price-list items and flags anything without a match, but never invents a rate |
+| **Tools** | Google Sheets or Excel price list; trades quoting tools (Tradify, Fergus, ServiceM8 and similar); estimating software for larger firms |
+| **Difficulty** | 3–4 out of 5 (depends on how clean the price data is) |
+| **Typical saving** | 15–30 minutes per quote *(illustrative)* |
+| **Risks** | Out-of-date price lists; wrong matches. Totals must be checked |
+
+**3. Quote cover letters and clear exclusions**
+
+| | |
+|---|---|
+| **Problem** | Quotes that are just a number, with unclear exclusions that cause disputes later |
+| **AI solution** | AI drafts a cover letter in the firm's tone, a plain-English explanation of the scope, and a standard list of inclusions, exclusions and assumptions from a template |
+| **Tools** | AI assistant with the prompt library (lesson 3.4) |
+| **Difficulty** | 1–2 out of 5 |
+| **Typical saving** | 15–20 minutes per quote, plus fewer disputes *(illustrative)* |
+| **Risks** | Generic exclusions that don't fit the job; a human must tailor them |
+
+**4. Tender and specification summaries**
+
+| | |
+|---|---|
+| **Problem** | Long tender packs and specs that take hours to read before deciding whether to bid |
+| **AI solution** | Summarise scope, key dates, contract terms, retentions, insurances and unusual risks, quoting exact clauses (lesson 3.3) |
+| **Tools** | AI assistant that handles long documents (Claude, ChatGPT, Gemini, Copilot) |
+| **Difficulty** | 1 out of 5 |
+| **Typical saving** | 1–3 hours per tender *(illustrative)* |
+| **Risks** | Missing a critical clause, so read the original for anything the decision depends on |
+
+**5. Variations and change orders**
+
+| | |
+|---|---|
+| **Problem** | Variations agreed verbally on site and never written down, then disputed at final account |
+| **AI solution** | A voice note on site becomes a short written variation note (what changed, why, cost or time impact, needs the customer's approval) sent the same day |
+| **Tools** | AI assistant or automation; e-signature tools for approval |
+| **Difficulty** | 2 out of 5 |
+| **Typical saving** | Disputes avoided; 10–15 minutes per variation |
+| **Risks** | The cost and time impact must be confirmed by the owner |
+
+<Callout type="warning">
+Never let AI produce a final price from its general knowledge ("a loft conversion in Bristol costs about…"). It may sound confident and be badly wrong for this job, this firm and this market. Prices come from the client's own rates, checked by the owner. Say this plainly in every quoting proposal (lesson 9.4).
+</Callout>
+
+### Proposals for bigger jobs
+
+For larger projects (extensions, refurbishments, commercial fit-outs), AI can help assemble a proposal: an introduction, an understanding of the client's goals, the approach and programme, relevant past projects (from a library the client maintains) and terms. The same rules apply: real case studies only, real prices, human review.
+
+<Callout type="trades">
+Many trades firms lose margin on poorly described exclusions, not wrong prices. "Excludes making good" means different things to different people. AI is very good at turning your standard exclusions into plain English a homeowner understands, which prevents arguments at the end of the job.
+</Callout>
+
+## Worked example: Lowe & Sons Groundworks (continued)
+
+*Fictional business; figures are an illustrative example.*
+
+**Lowe & Sons** (lesson 3.4) quoted about 6 jobs a week. Mark Lowe's process: site visit, notes in a notebook, and quote written on the weekend, with rates looked up in an old spreadsheet and two supplier price lists.
+
+**What was built, in stages:**
+1. **Price data first:** one Google Sheet of rates (labour, plant, materials, typical items) with a "last updated" date and Mark as owner. This took two evenings, and was the most valuable step.
+2. **Voice memo to scope:** Mark records a 2–3 minute memo after each visit; a Claude Project with his scope template turns it into a structured scope with [CHECK] markers.
+3. **Matching to rates:** the scope is pasted into the sheet, where formulas calculate quantities and totals. AI suggests which rate lines apply, and flags lines with no match. Mark checks every total.
+4. **Cover letter and exclusions** from the prompt library.
+
+**Outcome (illustrative):** time per quote fell from about 80 minutes to about 30 minutes, which is about 5 hours a week. Visit-to-quote time fell from about 6 days to about 2. Mark noted that the exclusions section prevented two arguments about "making good" in the first quarter.
+
+## Tools
+
+<Callout type="changes" title="Changes fast: checked 3 December 2026">
+Trades quoting tools are adding AI features (quote text, scope suggestions) quickly. Check what the client's existing job-management software already offers before building anything.
+</Callout>
+
+| Tool | Use | Approximate UK cost 🔄 |
+|---|---|---|
+| **AI assistant with a Project** (Claude, ChatGPT, Gemini, Copilot) | Notes to scope, cover letters, tender summaries | About £15–£20/user/month on business plans |
+| **Google Sheets or Excel** | Price list, quantities and totals | Included in Workspace or Microsoft 365 |
+| **Trades job-management and quoting tools** (Tradify, Fergus, ServiceM8, Jobber and similar) | Quote templates, price books, sending and tracking quotes | Typically about £30–£60+/user/month |
+| **E-signature** (DocuSign, Adobe Acrobat Sign, Dropbox Sign, or built into job tools) | Quote and variation acceptance | Free tiers to about £10–£25/month |
+| **Make or Zapier** | Automating memo → scope → draft (lesson 8.2) | Platform plan plus AI usage |
+
+## Hands-on exercise
+
+<Exercise minutes={12} title="From voice memo to scope, without prices">
+
+1. **Record or write a site memo (3 minutes)** for an imaginary job: for example, a bathroom refit in a 1960s semi with a boxed-in soil stack, an uneven floor, new electric underfloor heating requested, and the customer supplying the tiles.
+2. **Turn it into a scope (4 minutes):**
+
+<PromptBox text={"Turn my site memo into a scope of works for a homeowner. Sections by trade or stage (Strip-out, Plumbing, Electrical, Floor, Walls, Finishes). Plain English. Then list Inclusions, Exclusions and Assumptions separately. Do NOT include any prices, rates or quantities I haven't given. Mark anything unclear [CHECK]. Memo: [paste]"} />
+
+3. **Review like an estimator (5 minutes):** what did it miss? What did it assume? Did it add anything you didn't say? Add the corrections to your saved prompt.
+
+**Expected result:** a scope organised by trade with no prices, [CHECK] markers on anything unclear (such as the floor-levelling method), and exclusions that include customer-supplied tiles. Note at least one thing the AI assumed or missed. That's exactly why the owner's review stays in the process.
+
+</Exercise>
+
+## Common mistakes
+
+1. **Letting AI estimate prices.** Words from AI, numbers from the client's own data.
+2. **Building on a messy price list.** Clean and date the price data first; it's often the most valuable step.
+3. **Generic exclusions.** Tailor them to the job; vague exclusions cause disputes.
+4. **Skipping the owner's check.** Every quote is reviewed and approved before sending.
+5. **Ignoring variations.** Undocumented variations cost more than slow quotes.
+
+## Key takeaways
+
+- **AI writes the words; the client's data provides the numbers.**
+- Core use cases: **memo → scope, pricing from the client's own rates, cover letters and exclusions, tender summaries, variation notes**.
+- Clean, dated **price data** is often the most valuable first step.
+- Clear **exclusions and assumptions** prevent disputes as much as accurate prices do.
+- Every quote gets the **owner's review** before it goes out.

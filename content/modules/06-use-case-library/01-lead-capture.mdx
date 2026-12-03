@@ -1,0 +1,163 @@
+---
+title: "Lead capture and enquiry handling"
+module: 6
+lesson: "6.1"
+minutes: 10
+objectives:
+  - Describe the main AI use cases for capturing and responding to enquiries
+  - Rate each use case by build difficulty, typical time saved and risk
+  - Choose the right enquiry fixes for a business based on where its enquiries come from
+lastChecked: 2026-12-03
+quiz: l06-01
+---
+
+## Why this matters
+
+For most small service businesses, enquiries are the lifeblood, and speed of response often decides who wins the job. A homeowner who contacts three builders will usually go with the one who replies first and properly. Enquiry handling is also the easiest place to show a quick, visible return, which makes it the most common first project you'll sell.
+
+## Core explanation
+
+### Where enquiries leak
+
+Before choosing a fix, find out **where enquiries come from** and **where they leak**:
+
+- **Phone calls** missed while on site or after hours. In the trades, this is often the biggest leak.
+- **Website forms** going to an inbox nobody checks during the day.
+- **Social media and WhatsApp messages** answered late, or forgotten.
+- **Directories and lead platforms** (Checkatrade, MyBuilder, Rated People, Bark and similar), where speed of response matters because other firms see the same lead.
+- **Email** buried among supplier and admin messages.
+
+```mermaid
+flowchart TB
+  S["Enquiry arrives: phone, form,<br/>social, WhatsApp, directory, email"] --> A["Acknowledge instantly<br/>(text-back or auto-reply)"]
+  A --> B["Capture details into one place<br/>(sheet or CRM)"]
+  B --> C["Qualify: area, job type,<br/>budget, urgency"]
+  C --> D["Draft a personal reply<br/>for owner approval"]
+  D --> E["Book a call or visit;<br/>follow up if no response"]
+```
+
+### The use cases
+
+**1. Missed-call text-back**
+
+| | |
+|---|---|
+| **Problem** | Calls missed on site; most callers don't leave voicemail and ring the next firm |
+| **AI solution** | An automatic text within a minute ("Sorry we missed you, what can we help with?"); AI can then classify the reply and draft a callback note |
+| **Tools** | Business phone apps with text-back, CRMs, job-management tools; Make or Zapier with an SMS provider |
+| **Difficulty** | 1–2 out of 5 |
+| **Typical saving** | Recovers a share of missed-call enquiries; little time saved, but revenue protected |
+| **Risks** | Texting the wrong numbers (such as suppliers); texts must be relevant and give a way to opt out of marketing |
+
+**2. Instant, personalised reply to form and email enquiries**
+
+| | |
+|---|---|
+| **Problem** | Replies take hours or days; generic auto-replies feel cold |
+| **AI solution** | Classify → extract details → draft a personal reply in the owner's tone, asking the right questions (photos, postcode, timescale) → owner approves on their phone |
+| **Tools** | Make or Zapier, an AI step, Gmail or Outlook drafts (lessons 4.3, 4.4, 8.1) |
+| **Difficulty** | 2–3 out of 5 |
+| **Typical saving** | 5–10 minutes per enquiry, plus much faster response *(illustrative)* |
+| **Risks** | Invented prices or dates if not constrained; approval needed |
+
+**3. Lead qualification**
+
+| | |
+|---|---|
+| **Problem** | Time wasted on enquiries outside the area, budget or specialism |
+| **AI solution** | Extract postcode, job type, budget and urgency; flag "good fit", "needs a question" or "not for us"; draft a polite decline with a referral where appropriate |
+| **Tools** | Same as above, plus a CRM or a simple sheet |
+| **Difficulty** | 2 out of 5 |
+| **Typical saving** | Fewer wasted site visits; each avoided visit can save 1–2 hours *(illustrative)* |
+| **Risks** | Unfair or inconsistent rules; always let a human override |
+
+**4. Social and WhatsApp messages**
+
+| | |
+|---|---|
+| **Problem** | Messages answered hours or days later, or lost in personal phones |
+| **AI solution** | Quick replies and saved answers in WhatsApp Business; AI-drafted replies for common questions; routing to a shared inbox |
+| **Tools** | WhatsApp Business app (free), Meta Business Suite, shared inbox tools; the WhatsApp Business Platform (API) for automation, which is charged per message or conversation |
+| **Difficulty** | 1 (quick replies) to 4 (full API automation) |
+| **Typical saving** | Varies; mainly faster response |
+| **Risks** | Business messages on staff's personal phones; data protection; platform rules on automated messaging |
+
+**5. Follow-up of unanswered quotes and enquiries**
+
+| | |
+|---|---|
+| **Problem** | Nobody follows up, so warm leads go cold |
+| **AI solution** | Scheduled reminders to the owner, plus AI-drafted, personal follow-ups referencing the original enquiry |
+| **Tools** | Make or Zapier with delays, CRM sequences |
+| **Difficulty** | 2 out of 5 |
+| **Typical saving** | Recovers some lost quotes; minutes per follow-up |
+| **Risks** | Too many follow-ups annoy people; stop when they reply |
+
+<Callout type="money">
+When working out the value of enquiry handling, time saved is usually the smaller part. The bigger part is **jobs won that would otherwise be lost**. If an owner believes they lose "a couple of jobs a month" to slow replies, use their own estimate and their average job margin. Even one extra job a year often pays for the build (Module 10).
+</Callout>
+
+### Choosing the fix
+
+Match the fix to the **leak**, not to the most impressive technology. If 70% of enquiries are phone calls, start with missed-call text-back. If they're mostly directory leads, speed of first reply is everything. If they're web forms, the AI auto-responder with approval is the classic first build.
+
+<Callout type="trades">
+On directory lead platforms, several firms usually get the same lead. Replying quickly with a specific, helpful message ("Thanks Dan. For a 4 × 5 m extension on a 1930s semi, we'd want to see the rear access and drainage. Could you send two photos?") stands out against generic replies.
+</Callout>
+
+## Worked example: Kowalski Roofing (continued)
+
+*Fictional business; figures are an illustrative example.*
+
+**Kowalski Roofing** (lesson 2.3) got enquiries from three places: phone (about 60%), the website form (about 25%) and a directory (about 15%). Discovery showed about 10 missed calls a week and a website-form reply time of 1–2 days.
+
+**The enquiry package:**
+1. **Missed-call text-back** through their phone system: difficulty 1, live in a day.
+2. **AI auto-responder** for web and directory emails: classify, extract, draft in the owner's tone, approval as Outlook drafts. Difficulty 3, about 6 hours to build and test.
+3. **Follow-up reminders:** if a quote has no reply after 5 days, the owner gets a reminder plus a drafted follow-up. Difficulty 2.
+
+**Outcome (illustrative):** web replies went from 1–2 days to under 2 hours on working days. About half of missed callers now reply to the text with their details. The owner estimated 2–3 extra jobs in the first quarter that would previously have gone elsewhere, at an average job value of around £4,000.
+
+## Tools
+
+<Callout type="changes" title="Changes fast: checked 3 December 2026">
+WhatsApp Business Platform pricing and messaging rules change periodically, and SMS costs vary by provider. Directory platforms change how leads are shared. Check current terms before designing a build.
+</Callout>
+
+| Tool | Use | Approximate UK cost 🔄 |
+|---|---|---|
+| **Business phone (VoIP) apps with text-back** | Missed-call text-back | Often included, or about £10–£30/month |
+| **Make or Zapier + AI step** | Auto-responder, qualification, follow-ups | Platform plan plus small AI usage |
+| **WhatsApp Business app** | Quick replies, labels, greeting and away messages | Free |
+| **WhatsApp Business Platform (API)** | Automated messaging at scale | Charged per message or conversation, via a provider |
+| **CRM** (HubSpot free, Pipedrive, trades job-management tools) | One place for all leads and follow-ups | Free tiers to about £15–£60/user/month |
+| **SMS providers** (e.g. Twilio, or UK SMS gateways) | Sending texts from automations | A few pence per text |
+
+## Hands-on exercise
+
+<Exercise minutes={10} title="Design an enquiry package for a real business">
+
+1. **Find the leaks (3 minutes).** For a business on your prospect list, estimate the share of enquiries by channel (phone, form, social, directory, email) and where each one leaks.
+2. **Choose fixes (4 minutes).** For each leaking channel, pick a use case from this lesson, with its difficulty and risks.
+3. **Test the reply quality (3 minutes):**
+
+<PromptBox text={"You're replying to an enquiry for a small [trade] firm in [town]. Draft a reply under 120 words that thanks them by name, shows you've understood their specific job, asks the two most useful questions to qualify it (e.g. photos, postcode, timescale), and offers a call or visit. Don't mention prices or start dates. UK spelling, friendly and professional. Enquiry: 'Hi, our flat roof over the kitchen is leaking again after the last storm, it was redone about 8 years ago by another firm. Can someone take a look? Thanks, Priya'"} />
+
+**Expected result:** a one-page enquiry package (channels, leaks, chosen fixes with difficulty and risks, in priority order), plus a sample reply that's specific to Priya's flat-roof leak, asks about photos or access and urgency, and contains no prices. The package's first item should match the biggest leak, which for most trades is missed calls.
+
+</Exercise>
+
+## Common mistakes
+
+1. **Fixing the wrong channel.** Find where enquiries actually come from before building anything.
+2. **Generic auto-replies.** "We've received your message" doesn't stand out. Personal and specific does.
+3. **Auto-sending AI replies with prices or dates.** Constrain the prompt and keep approval.
+4. **Qualification rules nobody can override.** Always let a human make the final call.
+5. **No follow-up.** Many leads are lost not to competitors, but to silence.
+
+## Key takeaways
+
+- **Speed and specificity** of the first reply often decide who wins the job.
+- Core use cases: **missed-call text-back, AI auto-responder with approval, qualification, social and WhatsApp replies, and follow-ups**.
+- Match the fix to **where enquiries actually leak**: usually phone first in the trades.
+- Value comes mostly from **jobs won**, not just minutes saved.

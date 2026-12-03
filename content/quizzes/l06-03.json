@@ -1,0 +1,163 @@
+{
+ "id": "l06-03",
+ "title": "Lesson 6.3 quiz",
+ "kind": "lesson",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "Booking confirmations and day-before reminders are best handled by...",
+   "options": [
+    {
+     "id": "a",
+     "text": "Plain automation or built-in job-software features",
+     "correct": true,
+     "explanation": "Correct: fixed rules, no AI needed."
+    },
+    {
+     "id": "b",
+     "text": "An AI agent",
+     "correct": false,
+     "explanation": "Overkill for fixed-rule messages."
+    },
+    {
+     "id": "c",
+     "text": "The owner phoning each customer",
+     "correct": false,
+     "explanation": "That's the time drain you're removing."
+    },
+    {
+     "id": "d",
+     "text": "Nothing",
+     "correct": false,
+     "explanation": "Reminders reduce no-shows."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "Which customer messages should usually be approved before sending?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Delay messages, because they involve judgement and promises",
+     "correct": true,
+     "explanation": "Correct. Delays involve judgement and new promises, so a person checks them."
+    },
+    {
+     "id": "b",
+     "text": "Booking confirmations",
+     "correct": false,
+     "explanation": "Low risk; these can be automatic."
+    },
+    {
+     "id": "c",
+     "text": "Day-before reminders",
+     "correct": false,
+     "explanation": "Low risk; these can be automatic."
+    },
+    {
+     "id": "d",
+     "text": "None of them",
+     "correct": false,
+     "explanation": "Delay messages need a human check."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "single",
+   "prompt": "Where does AI genuinely add value in scheduling and job management?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Where language is involved: voice notes to job records, summarising job histories, drafting delay messages",
+     "correct": true,
+     "explanation": "Correct. Messy language is where AI adds value; fixed messages are plain automation."
+    },
+    {
+     "id": "b",
+     "text": "Sending fixed reminders",
+     "correct": false,
+     "explanation": "That's plain automation."
+    },
+    {
+     "id": "c",
+     "text": "Choosing the van colour",
+     "correct": false,
+     "explanation": "That's not a scheduling task."
+    },
+    {
+     "id": "d",
+     "text": "Nowhere",
+     "correct": false,
+     "explanation": "Language tasks are a strong fit."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "scenario",
+   "scenario": "A firm's job-management software already includes 'on my way' texts, but nobody has switched them on.",
+   "prompt": "What do you do?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Switch on and set up the existing feature as a quick win",
+     "correct": true,
+     "explanation": "Correct. Use what they already pay for."
+    },
+    {
+     "id": "b",
+     "text": "Build a custom Make scenario instead",
+     "correct": false,
+     "explanation": "That's unnecessary duplication."
+    },
+    {
+     "id": "c",
+     "text": "Recommend new software",
+     "correct": false,
+     "explanation": "There's no need."
+    },
+    {
+     "id": "d",
+     "text": "Ignore it",
+     "correct": false,
+     "explanation": "It's an easy win."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "multi",
+   "prompt": "Which are risks of automated customer updates? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Promising times that then slip",
+     "correct": true,
+     "explanation": "Yes. Keep messages honest."
+    },
+    {
+     "id": "b",
+     "text": "Out-of-date job data producing wrong messages",
+     "correct": true,
+     "explanation": "Yes. Data must be current."
+    },
+    {
+     "id": "c",
+     "text": "Customer data on staff's personal phones",
+     "correct": true,
+     "explanation": "Yes. Use business tools."
+    },
+    {
+     "id": "d",
+     "text": "Customers being better informed",
+     "correct": false,
+     "explanation": "That's the benefit, not a risk."
+    }
+   ]
+  }
+ ]
+}

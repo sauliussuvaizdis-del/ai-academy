@@ -1,0 +1,144 @@
+---
+title: "Scheduling, job management and customer updates"
+module: 6
+lesson: "6.3"
+minutes: 8
+objectives:
+  - Identify AI and automation use cases in booking, scheduling and job delivery
+  - Design proactive customer updates that cut down "where are you?" calls
+  - Turn site information (voice notes, photos) into job records reliably
+lastChecked: 2026-12-03
+quiz: l06-03
+---
+
+## Why this matters
+
+Once a job is won, the pain shifts to coordination: booking visits, keeping the team in the right place, telling customers what's happening, and getting site information back to the office. Much of this is simple automation rather than AI, and that's fine. The best consultants combine both and keep customers informed without the owner lifting a finger.
+
+## Core explanation
+
+### The job journey
+
+```mermaid
+flowchart TB
+  A["Booking<br/>survey or job date agreed"] --> B["Confirmation and reminders<br/>to the customer"]
+  B --> C["Daily schedule<br/>to the team"]
+  C --> D["On-the-way and<br/>progress updates"]
+  D --> E["Site notes and photos<br/>back to the office"]
+  E --> F["Completion message,<br/>invoice, review request"]
+```
+
+### The use cases
+
+**1. Online booking for surveys and appointments**
+
+| | |
+|---|---|
+| **Problem** | Phone and email back-and-forth to find a time |
+| **Solution** | A booking link with the owner's real availability; automatic confirmations and reminders. Mostly plain automation; AI can draft personalised confirmations |
+| **Tools** | Calendly, Microsoft Bookings, Google Calendar appointment schedules, booking features in job-management tools |
+| **Difficulty** | 1 out of 5 |
+| **Typical saving** | 5–10 minutes per booking; fewer no-shows *(illustrative)* |
+| **Risks** | Double bookings if calendars aren't connected; travel time between visits must be blocked out |
+
+**2. Proactive customer updates**
+
+| | |
+|---|---|
+| **Problem** | "Where are you?" and "When will it be finished?" calls interrupt the team all day |
+| **Solution** | Automatic messages at key points: booking confirmed, the day before, on the way, delays, completion. AI can turn a quick voice note ("tiles delayed, back Thursday") into a polite, clear customer message for approval |
+| **Tools** | Job-management tools with SMS or email notifications, Make or Zapier with an SMS provider, AI step for drafting |
+| **Difficulty** | 2 out of 5 |
+| **Typical saving** | Fewer interruptions; higher customer satisfaction *(illustrative)* |
+| **Risks** | Promising times that slip; messages must be honest, with a human approving delay messages |
+
+**3. Site notes and photos → job records**
+
+| | |
+|---|---|
+| **Problem** | Information stays on site in the engineer's head, phone or notebook |
+| **Solution** | Voice note plus photos → AI-structured job sheet (work done, materials, follow-ups) → saved to the job record after office review (lesson 1.4's Okafor example) |
+| **Tools** | Phone voice notes, AI step in Make or Zapier, job-management system or shared drive |
+| **Difficulty** | 3 out of 5 |
+| **Typical saving** | 5–15 minutes per job, plus better records *(illustrative)* |
+| **Risks** | Transcription errors on part numbers and addresses; AI adding details that weren't said |
+
+**4. Daily schedule and job packs for the team**
+
+| | |
+|---|---|
+| **Problem** | Operatives arrive without access details, materials lists or the customer's preferences |
+| **Solution** | Each evening, an automation compiles tomorrow's jobs into a short message per person: address, contact, access notes, materials, special instructions. AI summarises long job histories into three lines |
+| **Tools** | Job-management tool or calendar plus Make or Zapier; messages by email, SMS or WhatsApp |
+| **Difficulty** | 3 out of 5 |
+| **Typical saving** | Fewer wasted trips and calls *(illustrative)* |
+| **Risks** | Out-of-date job data; personal data on staff phones |
+
+<Callout type="tip">
+Ask the client's existing job-management software first. Tradify, Fergus, ServiceM8, Jobber, simPRO and similar tools often already include booking, reminders and "on my way" texts. Switching these on is a quick win; your automations fill the gaps.
+</Callout>
+
+### What AI genuinely adds here
+
+Most scheduling is rules (dates, times, reminders), so automation does most of the work. AI adds value where **language** is involved: summarising a messy job history, turning voice notes into clear records, drafting delay messages that are honest and polite, and answering routine "when?" questions from the job data. Fully automated **scheduling optimisation** (routing several vans around a region) exists in some specialist tools, but it's usually a big bet for small firms.
+
+<Callout type="trades">
+A message saying "Your electrician Tom is on his way, ETA 9:20" costs pennies and saves a phone call, a doorstep wait and a grumpy review. Customers forgive delays far more readily when they're told before they have to ask.
+</Callout>
+
+## Worked example: Okafor Plumbing & Heating (continued)
+
+*Fictional business; figures are an illustrative example.*
+
+After the job-sheet build in lesson 1.4, **Okafor Plumbing & Heating** looked at customer updates. Grace, the office manager, was taking about 20 "when are you coming?" calls a week.
+
+**What was set up:**
+1. Their job-management tool's built-in **booking confirmation and day-before reminder** texts were switched on (they'd never been used).
+2. An **"on my way"** button for engineers, which sends a text with their first name and an ETA.
+3. **Delay messages:** the engineer records a 20-second voice note, AI drafts a short honest message with the new time, and Grace approves it.
+
+**Outcome (illustrative):** "when are you coming?" calls fell from about 20 to about 5 a week, saving Grace roughly 1.5 hours a week. No-shows (customers not home) dropped noticeably thanks to the day-before reminder. Only the delay messages used AI; the rest was switching on features they already paid for.
+
+## Tools
+
+<Callout type="changes" title="Changes fast: checked 3 December 2026">
+Booking and job-management tools change their plans and included SMS allowances often. SMS is sometimes charged per message on top of the subscription.
+</Callout>
+
+| Tool | Use | Approximate UK cost 🔄 |
+|---|---|---|
+| **Calendly** | Booking links for surveys and calls | Free tier; paid about £8–£15/user/month |
+| **Microsoft Bookings** | Booking for Microsoft 365 businesses | Included in many Microsoft 365 business plans |
+| **Google Calendar appointment schedules** | Booking for Google Workspace businesses | Included in Workspace plans |
+| **Trades job-management tools** (Tradify, Fergus, ServiceM8, Jobber, simPRO) | Scheduling, job records, customer notifications | About £30–£60+/user/month; SMS may cost extra |
+| **Make or Zapier + SMS provider + AI step** | Custom updates and voice-note job records | Platform plan plus pence per SMS and small AI usage |
+
+## Hands-on exercise
+
+<Exercise minutes={8} title="Design a customer update sequence">
+
+1. **List the moments (3 minutes)** in a typical job for a business you know where a customer might wonder "what's happening?": booking, the day before, the morning of, mid-job, delays, completion, invoice.
+2. **Write the messages (3 minutes)** with AI:
+
+<PromptBox text={"Write a set of short customer text messages (under 160 characters each, friendly, UK spelling) for a small [trade] firm at these moments: booking confirmed, the day before, on the way (with an ETA field), a delay (with reason and new time fields), job complete (with thanks and next steps). Use [NAME], [DATE], [TIME], [ENGINEER] as fill-in fields. No promises beyond what the fields say."} />
+
+3. **Decide automation vs approval (2 minutes):** mark each message "automatic" or "approve first".
+
+**Expected result:** five or six short messages, each under 160 characters, with clear fill-in fields. Booking, reminder, on-the-way and completion messages are marked automatic, and **delay** messages are marked "approve first", because they involve judgement and promises.
+
+</Exercise>
+
+## Common mistakes
+
+1. **Building what the job software already does.** Check for built-in reminders and notifications first.
+2. **Over-promising in automatic messages.** Keep timings honest; approve delay messages.
+3. **Using AI for fixed-rule scheduling.** Reminders and confirmations are plain automation.
+4. **Ignoring travel time and double bookings.** Connect calendars and block travel.
+5. **Business data on personal phones.** Use business accounts and apps for customer details.
+
+## Key takeaways
+
+- Most scheduling is **plain automation**; AI adds value where **language** is involved.
+- **Proactive updates** cut "where are you?" calls and improve reviews.
+- **Voice notes and photos → job records** is a high-value AI use case for site teams.
+- Switch on **existing job-software features** first, then fill the gaps.

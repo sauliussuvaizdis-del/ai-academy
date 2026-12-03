@@ -1,0 +1,381 @@
+{
+ "id": "m06",
+ "title": "Module 6 quiz: Use-Case Library",
+ "kind": "module",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "Which enquiry fix has the lowest build difficulty?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Missed-call text-back (about 1–2 out of 5)",
+     "correct": true,
+     "explanation": "Correct. It's often a feature of the phone system."
+    },
+    {
+     "id": "b",
+     "text": "Full WhatsApp API automation",
+     "correct": false,
+     "explanation": "That's one of the harder builds."
+    },
+    {
+     "id": "c",
+     "text": "A full AI voice receptionist",
+     "correct": false,
+     "explanation": "More complex to design safely."
+    },
+    {
+     "id": "d",
+     "text": "A custom CRM",
+     "correct": false,
+     "explanation": "A large project, not a quick fix."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "Where should prices in an AI-assisted quote come from?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The client's own price list or estimating software, checked by the owner",
+     "correct": true,
+     "explanation": "Correct. AI writes the words; the firm's own checked rates provide the numbers."
+    },
+    {
+     "id": "b",
+     "text": "The AI's general knowledge",
+     "correct": false,
+     "explanation": "It doesn't know this firm's costs or market."
+    },
+    {
+     "id": "c",
+     "text": "A competitor's website",
+     "correct": false,
+     "explanation": "Not reliable for this firm's costs."
+    },
+    {
+     "id": "d",
+     "text": "The customer's budget",
+     "correct": false,
+     "explanation": "Budget informs the scope, not the rates."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "multi",
+   "prompt": "Which tasks are usually plain automation rather than AI? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Booking confirmations and reminders",
+     "correct": true,
+     "explanation": "Yes, fixed rules."
+    },
+    {
+     "id": "b",
+     "text": "Invoice reminders at set intervals",
+     "correct": true,
+     "explanation": "Yes, often built into accounting software."
+    },
+    {
+     "id": "c",
+     "text": "Turning a messy voice note into a job sheet",
+     "correct": false,
+     "explanation": "No. That needs language understanding, so it's an AI task."
+    },
+    {
+     "id": "d",
+     "text": "Sending a review request two days after completion",
+     "correct": true,
+     "explanation": "Yes, a scheduled message."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "single",
+   "prompt": "Which email automation action is acceptable without human approval?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sending a low-risk acknowledgement, such as 'we've received your request, reference 1234'",
+     "correct": true,
+     "explanation": "Correct. It makes no promises."
+    },
+    {
+     "id": "b",
+     "text": "Auto-deleting emails classified as spam",
+     "correct": false,
+     "explanation": "Never auto-delete; move or label instead."
+    },
+    {
+     "id": "c",
+     "text": "Forwarding invoices to an external address",
+     "correct": false,
+     "explanation": "A leak and fraud risk."
+    },
+    {
+     "id": "d",
+     "text": "Sending AI-drafted replies with prices",
+     "correct": false,
+     "explanation": "These need approval."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "scenario",
+   "scenario": "A firm typically has £40,000 outstanding and invoices weeks after jobs finish.",
+   "prompt": "Which outcome best shows the value of your finance work?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Debtor days and the amount outstanding before vs after, e.g. paid a week faster on average",
+     "correct": true,
+     "explanation": "Correct. Cash-flow wins are measurable (Module 10)."
+    },
+    {
+     "id": "b",
+     "text": "The number of automations built",
+     "correct": false,
+     "explanation": "Activity isn't value."
+    },
+    {
+     "id": "c",
+     "text": "How modern the software looks",
+     "correct": false,
+     "explanation": "Not a business outcome."
+    },
+    {
+     "id": "d",
+     "text": "Nothing can be measured",
+     "correct": false,
+     "explanation": "Cash flow is very measurable."
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "type": "single",
+   "prompt": "What did the DMCC Act 2024 do about reviews?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Banned fake reviews and concealed incentivised reviews, from April 2025",
+     "correct": true,
+     "explanation": "Correct. The CMA has published guidance."
+    },
+    {
+     "id": "b",
+     "text": "Banned all reviews",
+     "correct": false,
+     "explanation": "Genuine reviews are fine."
+    },
+    {
+     "id": "c",
+     "text": "Required paying for reviews",
+     "correct": false,
+     "explanation": "The opposite."
+    },
+    {
+     "id": "d",
+     "text": "Nothing",
+     "correct": false,
+     "explanation": "It introduced a specific ban."
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "type": "single",
+   "prompt": "In HR and H&S, what's the consistent rule for AI?",
+   "options": [
+    {
+     "id": "a",
+     "text": "AI drafts; responsible and competent people decide and sign off",
+     "correct": true,
+     "explanation": "Correct. AI drafts, and competent, responsible people decide and sign off."
+    },
+    {
+     "id": "b",
+     "text": "AI decides; people rubber-stamp",
+     "correct": false,
+     "explanation": "That gives false assurance."
+    },
+    {
+     "id": "c",
+     "text": "AI can't be used at all",
+     "correct": false,
+     "explanation": "It's a strong drafting assistant."
+    },
+    {
+     "id": "d",
+     "text": "Only the AI provider is responsible",
+     "correct": false,
+     "explanation": "The business remains responsible."
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "type": "multi",
+   "prompt": "Which details should every use case in a proposal state? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The problem and the AI or automation solution",
+     "correct": true,
+     "explanation": "Yes, so the client sees what's being fixed."
+    },
+    {
+     "id": "b",
+     "text": "Build difficulty and typical time saved",
+     "correct": true,
+     "explanation": "Yes, to support prioritisation."
+    },
+    {
+     "id": "c",
+     "text": "The risks and where the human sits",
+     "correct": true,
+     "explanation": "Yes. It builds trust and sets expectations."
+    },
+    {
+     "id": "d",
+     "text": "A guarantee that it will never make mistakes",
+     "correct": false,
+     "explanation": "No. That's an honest-limits failure."
+    }
+   ]
+  },
+  {
+   "id": "q9",
+   "type": "scenario",
+   "scenario": "A sole-trader electrician with income of about £60,000 still keeps paper receipts in a box.",
+   "prompt": "What's a useful, in-lane recommendation?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Set up receipt capture and digital records with their accountant, noting that MTD for Income Tax has applied above £50,000 since April 2026",
+     "correct": true,
+     "explanation": "Correct. Tools and admin are your role; tax advice is the accountant's."
+    },
+    {
+     "id": "b",
+     "text": "Tell them which expenses to claim",
+     "correct": false,
+     "explanation": "That's tax advice, which is the accountant's job."
+    },
+    {
+     "id": "c",
+     "text": "Ignore it",
+     "correct": false,
+     "explanation": "There's a real compliance and time-saving reason to act."
+    },
+    {
+     "id": "d",
+     "text": "File their tax return for them",
+     "correct": false,
+     "explanation": "That's outside your role."
+    }
+   ]
+  },
+  {
+   "id": "q10",
+   "type": "single",
+   "prompt": "What's often the biggest win in scheduling and customer updates?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Switching on proactive messages the job software already supports, cutting 'where are you?' calls",
+     "correct": true,
+     "explanation": "Correct, as in the Okafor example."
+    },
+    {
+     "id": "b",
+     "text": "Route optimisation with AI for a two-van firm",
+     "correct": false,
+     "explanation": "Usually a big bet, not the first win."
+    },
+    {
+     "id": "c",
+     "text": "A chatbot for scheduling",
+     "correct": false,
+     "explanation": "Not usually the best first fix."
+    },
+    {
+     "id": "d",
+     "text": "More phone lines",
+     "correct": false,
+     "explanation": "That doesn't reduce interruptions."
+    }
+   ]
+  },
+  {
+   "id": "q11",
+   "type": "single",
+   "prompt": "Why reply to negative reviews calmly?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Future customers read the response, and a calm, helpful reply builds trust",
+     "correct": true,
+     "explanation": "Correct. Future customers judge the firm by the tone of its replies."
+    },
+    {
+     "id": "b",
+     "text": "To win the argument",
+     "correct": false,
+     "explanation": "Public arguments look bad."
+    },
+    {
+     "id": "c",
+     "text": "It's legally required",
+     "correct": false,
+     "explanation": "It's good practice, not a legal duty."
+    },
+    {
+     "id": "d",
+     "text": "So Google deletes the review",
+     "correct": false,
+     "explanation": "Replies don't remove reviews."
+    }
+   ]
+  },
+  {
+   "id": "q12",
+   "type": "single",
+   "prompt": "Which finance task must stay with the owner or accountant, not AI?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Deciding VAT treatment and coding of transactions",
+     "correct": true,
+     "explanation": "Correct. AI can suggest, but the bookkeeper or accountant decides."
+    },
+    {
+     "id": "b",
+     "text": "Drafting a polite reminder",
+     "correct": false,
+     "explanation": "AI can draft this well, with approval."
+    },
+    {
+     "id": "c",
+     "text": "Photographing a receipt",
+     "correct": false,
+     "explanation": "Anyone can do this."
+    },
+    {
+     "id": "d",
+     "text": "Explaining a report in plain English",
+     "correct": false,
+     "explanation": "AI can help here, checked where it matters."
+    }
+   ]
+  }
+ ]
+}
