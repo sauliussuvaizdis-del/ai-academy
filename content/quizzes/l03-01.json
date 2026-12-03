@@ -1,0 +1,32 @@
+{ "id": "l03-01", "title": "Lesson 3.1 quiz", "kind": "lesson", "questions": [
+ { "id": "q1", "type": "single", "prompt": "Which building block do people skip most, even though it often makes the biggest difference?",
+   "options": [
+    { "id": "a", "text": "Role", "correct": false, "explanation": "Role helps, but context usually matters more." },
+    { "id": "b", "text": "Context", "correct": true, "explanation": "Correct. The AI knows nothing about your business, customer or history unless you give it." },
+    { "id": "c", "text": "Format", "correct": false, "explanation": "Format matters, but it's skipped less often than context." },
+    { "id": "d", "text": "Saying please", "correct": false, "explanation": "Politeness is fine but isn't one of the blocks." } ] },
+ { "id": "q2", "type": "single", "prompt": "What's the most powerful way to get the AI to match an owner's tone?",
+   "options": [
+    { "id": "a", "text": "Describe the tone with lots of adjectives", "correct": false, "explanation": "That helps a little, but showing beats describing." },
+    { "id": "b", "text": "Include one or two real examples of messages the owner liked", "correct": true, "explanation": "Correct. Examples are the clearest specification of tone." },
+    { "id": "c", "text": "Use capital letters", "correct": false, "explanation": "Capitals don't convey tone." },
+    { "id": "d", "text": "Ask for a 'professional' tone", "correct": false, "explanation": "That's too vague: everyone's idea of professional differs." } ] },
+ { "id": "q3", "type": "single", "prompt": "Which constraint best stops the AI inventing facts?",
+   "options": [
+    { "id": "a", "text": "'Be accurate.'", "correct": false, "explanation": "Too vague to change behaviour reliably." },
+    { "id": "b", "text": "'Use only the information provided. If something isn't there, write [CHECK] rather than guessing.'", "correct": true, "explanation": "Correct. It gives the AI a specific alternative to guessing." },
+    { "id": "c", "text": "'Don't make mistakes.'", "correct": false, "explanation": "The AI doesn't know when it's making one." },
+    { "id": "d", "text": "'Think hard.'", "correct": false, "explanation": "Doesn't address missing information." } ] },
+ { "id": "q4", "type": "scenario", "scenario": "The AI's first draft of a delay notice is too formal and too long, but the facts are right.", "prompt": "What's the best next step?",
+   "options": [
+    { "id": "a", "text": "Start a new chat and retype everything", "correct": false, "explanation": "You lose the context. Iterate instead." },
+    { "id": "b", "text": "Give specific feedback in the same chat: 'Halve the length, make the opening warmer, keep the facts exactly as they are'", "correct": true, "explanation": "Correct. Specific, iterative feedback improves the draft quickly." },
+    { "id": "c", "text": "Accept it as it is", "correct": false, "explanation": "A minute's feedback gets a much better result." },
+    { "id": "d", "text": "Switch to a different AI", "correct": false, "explanation": "The issue is direction, not the tool." } ] },
+ { "id": "q5", "type": "single", "prompt": "Once you've got a great result, what should you save?",
+   "options": [
+    { "id": "a", "text": "Only the output", "correct": false, "explanation": "The output is a one-off. The prompt is reusable." },
+    { "id": "b", "text": "The final prompt, including the improvements from your feedback", "correct": true, "explanation": "Correct. That's the start of a prompt library (lesson 3.4)." },
+    { "id": "c", "text": "Nothing", "correct": false, "explanation": "You'd be starting from scratch next time." },
+    { "id": "d", "text": "A screenshot of the chat", "correct": false, "explanation": "Hard to reuse. Save the text of the prompt." } ] }
+]}

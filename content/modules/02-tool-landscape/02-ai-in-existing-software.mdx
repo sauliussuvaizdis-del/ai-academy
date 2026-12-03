@@ -1,0 +1,138 @@
+---
+title: "AI inside existing software: Microsoft 365, Google Workspace, Xero, QuickBooks and CRMs"
+module: 2
+lesson: "2.2"
+minutes: 8
+objectives:
+  - Identify the AI features already included in the software a small business pays for
+  - Decide when built-in AI is enough and when a separate tool or automation adds value
+  - Run a quick "software stack audit" as part of discovery
+lastChecked: 2026-12-03
+quiz: l02-02
+---
+
+## Why this matters
+
+Many clients are already paying for AI they don't use. Showing an owner a feature hidden inside their existing email, accounting or CRM software is a free, fast win. It builds trust before you've charged a penny, and it often reveals where a proper build would add more. It also stops you selling them something they already have.
+
+## Core explanation
+
+### The "switch it on first" principle
+
+Think of a small firm's software like the services already run into a building. Before you install a new supply, check what's already behind the walls. Most mainstream business software now has AI built in:
+
+```mermaid
+flowchart TB
+  S["What the client already pays for:<br/>email and documents, accounts,<br/>jobs and CRM, website"] --> Q{"Does built-in<br/>AI solve it?"}
+  Q -->|"Yes"| Y["Switch it on,<br/>set it up, train<br/>the team"]
+  Q -->|"Partly"| B["Join the tools<br/>up with automation<br/>(Modules 4, 8)"]
+```
+
+### Microsoft 365
+
+- **Copilot Chat** is included with Microsoft 365 business plans. It's a protected AI chat for work accounts, and it can work with a file you open or upload.
+- **Microsoft 365 Copilot Business** (a paid add-on) works *inside* the apps, using the business's own emails and files with the user's existing permissions:
+  - **Outlook:** summarises long threads and drafts replies in context.
+  - **Teams:** produces meeting recaps, action items, and "what did I miss?"
+  - **Word:** drafts from existing documents, such as a method statement based on last year's version.
+  - **Excel:** explains formulas, analyses data and spots trends.
+  - **PowerPoint:** turns a document into slides.
+- **Microsoft Bookings** (in many business plans) handles online appointments and reminders.
+
+<Callout type="warning">
+Copilot sees whatever the user can see. If file permissions in SharePoint or OneDrive are sloppy (for example, an "everyone" folder holding payroll), Copilot can surface that information in an answer. Tidying permissions comes *before* switching Copilot on (lesson 9.3).
+</Callout>
+
+### Google Workspace
+
+In Business Standard and above, **Gemini** is included across the apps:
+- **Gmail:** "Help me write", thread summaries and suggested replies.
+- **Docs:** drafting and rewriting.
+- **Sheets:** creating tables, formulas and analysis from plain-English requests.
+- **Meet:** "Take notes for me", which produces summaries and action items.
+- **Drive:** asks questions across files.
+
+Business Starter has more limited Gemini features (mainly Gmail and the Gemini app).
+
+### Accounting software
+
+- **Xero** has **JAX**, an AI assistant that answers questions about the business's figures and is being extended to payment follow-ups, document capture and reconciliation suggestions. Several features are still labelled beta and may roll out gradually in the UK. Xero currently states there's no extra charge for the JAX chat experience.
+- **QuickBooks** has **Intuit Assist** and AI "agents" for tasks such as bookkeeping categorisation, invoice reminders and cash-flow insights. The fuller features sit on the higher-priced plans.
+- **Sage** offers **Sage Copilot** in its small-business products.
+- Long-standing "AI-ish" features are often the most useful: **bank feed rules**, **automatic invoice reminders** and **receipt capture** (Hubdoc is included with Xero; Dext is a separate paid tool).
+
+<Callout type="trades">
+In the trades, the single biggest built-in win is often the dullest: **automatic invoice reminders** in Xero or QuickBooks. Many firms have never switched them on. Ten minutes of set-up can bring cash in days earlier, with no AI needed at all.
+</Callout>
+
+### CRMs and job-management tools
+
+- **HubSpot** includes **Breeze** AI: email drafting, record summaries and, on paid Service Hub plans, an AI customer agent charged per resolved conversation.
+- **Trades job-management tools** (Tradify, Fergus, ServiceM8, Jobber, simPRO and others) increasingly add AI for job notes, quote text, scheduling suggestions and customer messages. Features vary widely by product and plan.
+- **Website builders** (Wix, Squarespace, WordPress plugins, Hostinger) offer AI for writing pages and blog posts, and sometimes a chat widget.
+
+### When built-in isn't enough
+
+Built-in AI works **inside one tool**. Small-business pain usually sits **between tools**: the enquiry arrives by email, gets typed into the job system, the quote is written in Word, and the invoice goes out from Xero. Nobody's built-in AI covers that whole journey. That's where your automation builds (Modules 4 and 8) add value. A good consultant uses both: switch on what exists, then join up the gaps.
+
+## Worked example: Ashworth Lettings
+
+*Fictional business; figures are an illustrative example.*
+
+**Ashworth Lettings** in Leeds has five staff, manages 180 properties and runs on Google Workspace Business Standard, Xero and a lettings CRM.
+
+**The stack audit (30 minutes in discovery) found:**
+1. Gemini was included in their Workspace plan but nobody used it. Two staff had personal ChatGPT accounts instead.
+2. Xero's automatic invoice reminders were switched off. Landlord fee invoices were chased by hand.
+3. Meet's "Take notes for me" was available for weekly team meetings, but notes were typed afterwards.
+
+**Quick wins set up in a one-hour session (free, as part of the paid discovery):**
+- Training on "Help me write" in Gmail using three saved example prompts for common tenant emails (repairs acknowledgment, viewing confirmation, rent reminder).
+- Xero reminders switched on at 7, 14 and 21 days.
+- Meet notes switched on for internal meetings, with attendees told it was in use.
+
+**Outcome (illustrative):** about 3 hours a week saved across the team, and landlord invoices paid about a week faster on average. The bigger opportunity it revealed, matching maintenance requests to contractors across email, CRM and spreadsheet, became a paid build.
+
+## Tools
+
+<Callout type="changes" title="Changes fast: checked 3 December 2026">
+Built-in AI features are being added, renamed and moved between plans every few months, and some are still beta in the UK. Check the client's exact plan and region before promising a feature.
+</Callout>
+
+| Software | AI feature | Approximate UK cost 🔄 |
+|---|---|---|
+| **Microsoft 365 business plans** | Copilot Chat | Included |
+| **Microsoft 365 Copilot Business** | Copilot inside Outlook, Word, Excel and Teams | About £16.10/user/month annual, ex VAT, on top of the base plan |
+| **Google Workspace Business Standard** | Gemini in Gmail, Docs, Sheets, Meet and Drive | About £11.80/user/month annual, ex VAT (Gemini included) |
+| **Xero** | JAX assistant, invoice reminders, Hubdoc | JAX chat currently no extra charge; Xero plans from roughly £16–£65/month |
+| **QuickBooks Online** | Intuit Assist and AI agents | Fuller AI features on higher plans (around £56/month and up) |
+| **HubSpot** | Breeze AI and customer agent | Free CRM; customer agent on paid Service Hub plans, charged per resolution |
+| **Trades job management** (Tradify, Fergus, ServiceM8, Jobber) | AI notes, quote text, messages | Varies; typically £30–£60+/user/month |
+
+## Hands-on exercise
+
+<Exercise minutes={8} title="Audit a software stack">
+
+1. **Pick a business (1 minute).** Use your own, a friend's, or one from your list of 10 in lesson 0.2.
+2. **List its software (3 minutes)** in a table with these columns: *Software | Plan | What it's used for | Built-in AI available? | Used? | Quick win?* Include email, accounts, job management or CRM, website and phone.
+3. **Research the gaps (4 minutes).** For any row where you don't know whether AI is included, ask an AI assistant with web search:
+
+<PromptBox text={"Which AI features are included in [software name] on the [plan name] plan for UK small businesses as of today? List each feature, what it does in one line, and whether it costs extra. Link to the official source for each and say if anything is still beta."} />
+
+**Expected result:** a table of 4–8 tools, with at least two "quick win" built-in features the business isn't using (invoice reminders, meeting notes and email drafting are the usual suspects). Check the links the AI gives you against the provider's own pages: this is exactly the stack audit you'll run in discovery (Module 5).
+
+</Exercise>
+
+## Common mistakes
+
+1. **Selling a new tool when the client already has one.** Always audit the stack first.
+2. **Switching on Copilot or Gemini before tidying permissions.** The AI will find what people can technically see, including things they shouldn't.
+3. **Promising a beta or US-only feature.** Check that it's live on the client's plan in the UK.
+4. **Thinking built-in AI covers the whole workflow.** It covers one tool. The joins between tools are where your builds add value.
+
+## Key takeaways
+
+- Most business software now includes AI. **Audit what the client already pays for** before recommending anything new.
+- Built-in features (email drafting, meeting notes, invoice reminders) make excellent **free quick wins** that build trust.
+- Built-in AI works **within one tool**. Automations join tools up across the whole workflow.
+- **Permissions and plan details** matter: check both before switching anything on.

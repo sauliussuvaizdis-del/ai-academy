@@ -1,0 +1,159 @@
+---
+title: "Prompt patterns for business: drafting, summarising, extracting, classifying, checking"
+module: 3
+lesson: "3.3"
+minutes: 13
+objectives:
+  - Recognise the five core prompt patterns behind most business AI tasks
+  - Write a reliable prompt for each pattern, including output formats an automation can use
+  - Chain patterns together into a simple workflow
+  - Choose the right level of human review for each pattern
+lastChecked: 2026-12-03
+quiz: l03-03
+---
+
+## Why this matters
+
+Almost every AI task a small business needs is one of five patterns: **drafting, summarising, extracting, classifying or checking**. Once you recognise them, you stop starting from a blank page. You'll spot them in discovery ("that's an extraction job"), you'll write prompts faster, and you'll know which checks each one needs. These five patterns are also the AI steps in every Module 8 build.
+
+## Core explanation
+
+### The five patterns
+
+```mermaid
+flowchart LR
+  X["Email, notes,<br/>document,<br/>photo, call"] --> D["DRAFT<br/>new text"]
+  X --> S["SUMMARISE<br/>shorter"]
+  X --> E["EXTRACT<br/>fields"]
+  X --> C["CLASSIFY<br/>category"]
+  X --> K["CHECK<br/>vs rules"]
+```
+
+### 1. Drafting
+
+**What it is:** writing something new from notes or instructions: replies, quotes, letters, posts, job descriptions, method statements.
+
+**Key techniques:** the five blocks from lesson 3.1, especially examples of the owner's tone, and constraints against invented facts.
+
+<PromptBox text={"Draft a reply to the customer email below for [Business]. Tone: friendly, plain English, UK spelling, under 150 words. Include: thanks, answer to their question using only the facts I give, and a clear next step. Facts: [facts]. Do not mention prices or dates unless listed in the facts. Email: [paste]"} />
+
+**Human review:** always, before anything goes to a customer. Drafting is where invented details slip in.
+
+### 2. Summarising
+
+**What it is:** turning long material into short, useful material: email threads, meeting transcripts, long specifications, tender documents, complaint histories.
+
+**Key techniques:** say **who the summary is for and what they need to decide**. "Summarise this" gives a generic précis. "Summarise for the owner, who needs to decide whether to bid" gives a useful one. Ask for a fixed structure, and for direct quotes on anything critical.
+
+<PromptBox text={"Summarise this tender document for a small building contractor deciding whether to bid. Use these headings: Scope in 3 bullets | Key dates | Contract type and payment terms | Unusual risks or obligations | Information missing. Quote exact wording for any penalty, retention or insurance requirement. Document: [paste or attach]"} />
+
+**Human review:** read the original for anything the decision depends on. Summaries can drop the one clause that matters.
+
+### 3. Extracting
+
+**What it is:** pulling specific fields out of unstructured content: name, address, phone and job type from an enquiry; supplier, date, items and total from an invoice; make, model and serial number from a boiler photo.
+
+**Key techniques:** list the **exact fields**, specify the **output format** (a table, or JSON for automations: a simple machine-readable list of labels and values), and say what to do when a field is missing.
+
+<PromptBox text={"Extract these fields from the enquiry below and return ONLY valid JSON with exactly these keys: name, phone, email, postcode, job_type, budget_mentioned, urgency (low/medium/high), preferred_contact. Use null for anything not stated. Do not guess. Enquiry: [paste]"} />
+
+**Human review:** spot-check regularly, and always check money totals and anything that drives a payment or legal record.
+
+### 4. Classifying
+
+**What it is:** sorting things into categories you define: enquiry type (new job / existing customer / supplier / spam), urgency, sentiment (happy / neutral / unhappy), or which team member should handle it.
+
+**Key techniques:** give a **fixed list of categories with a one-line definition each**, ask for exactly one label, and include an "other / unsure" option so it doesn't force a bad fit.
+
+<PromptBox text={"Classify this email into exactly ONE category. Categories: NEW_ENQUIRY (a potential customer asking about work), EXISTING_JOB (a current customer about their job), COMPLAINT (unhappy about our work or service), SUPPLIER (from a supplier or merchant), ADMIN (invoices, HMRC, insurance, etc.), SPAM, UNSURE. Reply with the category name only, then a new line with one short reason. Email: [paste]"} />
+
+**Human review:** monitor a sample weekly. Route UNSURE and COMPLAINT to a person.
+
+### 5. Checking
+
+**What it is:** comparing content against rules or a source, such as a quote against the scope, a draft against the brand guide, a RAMS document against a checklist, or an invoice against the purchase order.
+
+**Key techniques:** give the AI **the rules or checklist**, and ask it to list issues with a quoted location, not to rewrite. Ask it to say "no issues found" explicitly if none are found.
+
+<PromptBox text={"Check this draft quote against the scope of works below. List every item in the scope that is missing or different in the quote, and anything in the quote not in the scope. For each, quote the relevant line. If everything matches, say 'No discrepancies found'. Do not rewrite the quote. Scope: [paste] Quote: [paste]"} />
+
+**Human review:** AI checking is a **second pair of eyes, not a sign-off**. It catches many slips but can miss things, so the responsible person still signs.
+
+<Callout type="warning">
+Checking safety-critical documents (RAMS, fire strategies, structural calculations, gas or electrical certificates) with AI can help spot gaps, but **never replaces a competent person's review**. Make that clear to clients in writing (lesson 9.4).
+</Callout>
+
+### Chaining patterns
+
+Real workflows chain several patterns, which is exactly what automations do in Module 4:
+
+**Incoming email → CLASSIFY** (is it a new enquiry?) **→ EXTRACT** (name, phone, job type) **→ DRAFT** (reply) **→ CHECK** (does it follow the rules, with no price mentioned?) **→ human approval → send.**
+
+Each step is a separate, focused prompt. **Small, single-job prompts are more reliable than one giant prompt** that tries to do everything, and they're easier to fix when something goes wrong.
+
+<Callout type="trades">
+It's the same reason you don't ask one operative to dig, pour, lay blocks and plaster in one go. Separate trades, clear handovers, a check at each stage.
+</Callout>
+
+## Worked example: Fairfax Property Maintenance
+
+*Fictional business; figures are an illustrative example.*
+
+**Fairfax Property Maintenance** in Bristol handles repairs for landlords and letting agents. Its shared inbox gets about 60 emails a day. Office coordinator Priya spent most mornings reading, sorting and retyping.
+
+**Pattern-by-pattern redesign:**
+- **Classify** every email: NEW_REPAIR, UPDATE, INVOICE, COMPLAINT, OTHER.
+- **Extract** from NEW_REPAIR emails: property address, tenant contact, problem, urgency, and the access arrangements.
+- **Summarise** long email threads into a 3-line status for the job record.
+- **Draft** acknowledgements to tenants ("We've logged your repair: reference 1234").
+- **Check** contractor invoices against the agreed rate card, flagging differences.
+
+Priya approves acknowledgements, and reviews all COMPLAINT and UNSURE items herself.
+
+**Outcome (illustrative):** morning inbox processing fell from about 2.5 hours to about 1 hour. Classification was right about 95 out of 100 times in the first month's sample, and the misfiles were mainly between UPDATE and NEW_REPAIR, fixed by tightening the category definitions. The invoice check caught three over-charges in the first quarter.
+
+## Tools
+
+<Callout type="changes" title="Changes fast: checked 3 December 2026">
+"Structured outputs" (forcing a model to return valid JSON) are supported in the AI steps of Make, Zapier and n8n, and directly via the OpenAI, Anthropic and Google APIs. Exact options change with each platform release.
+</Callout>
+
+| Tool | Best for | Approximate UK cost 🔄 |
+|---|---|---|
+| **Any AI assistant** (ChatGPT, Claude, Gemini, Copilot) | Testing and refining each pattern by hand | Free tiers; paid about £18–£20/month |
+| **AI steps in Make or Zapier** | Running patterns automatically in workflows (Module 4) | Platform plan plus AI usage |
+| **AI provider APIs** (OpenAI, Anthropic, Google) | Classification and extraction at volume inside automations | Pay per use; small-business volumes often cost a few pounds a month |
+| **Google Sheets or Excel** | Logging outputs so you can check accuracy | Included with Workspace or Microsoft 365 |
+
+## Hands-on exercise
+
+<Exercise minutes={15} title="Run all five patterns on one email thread">
+
+1. **Make a test email (3 minutes).** Write (or have AI write) a realistic, slightly messy customer email to a building firm: someone with a leaking flat roof over a kitchen extension who mentions their address, a phone number, that it's getting worse, that the original builder has gone bust, and asks whether you also do guttering.
+2. **Run the five patterns (10 minutes)**, using the prompts above, one at a time in the same chat:
+   - **Classify** it.
+   - **Extract** the fields as JSON.
+   - **Summarise** it in two lines for the owner.
+   - **Draft** a reply (facts: you do flat roofs and guttering, you can visit Wednesday or Friday, no prices before a survey).
+   - **Check** your draft against the rules: no prices, offers both slots, answers the guttering question.
+3. **Review (2 minutes).** Note anything the AI got wrong or guessed.
+
+**Expected result:** a classification of NEW_ENQUIRY, valid JSON with null for anything not stated, a two-line summary mentioning urgency, a reply under 150 words offering both slots and confirming guttering, and a check that either passes or flags a specific issue. You've now run, by hand, the exact chain that lesson 8.1 automates.
+
+</Exercise>
+
+## Common mistakes
+
+1. **"Summarise this" with no audience or purpose.** Say who it's for and what they need to decide.
+2. **Classification without an UNSURE option.** The AI forces a bad fit instead of flagging doubt.
+3. **Extraction without a missing-field rule.** It guesses. Always say "use null" or "write CHECK".
+4. **One giant prompt doing five jobs.** Split it into focused steps; they're more reliable and easier to fix.
+5. **Treating AI checking as sign-off.** It's a second pair of eyes; the responsible person still signs.
+
+## Key takeaways
+
+- Most business AI is one of five patterns: **draft, summarise, extract, classify, check**.
+- Each has its own technique: tone examples for drafting, audience for summaries, exact fields for extraction, fixed categories with UNSURE for classifying, and rules for checking.
+- Use **structured output** (fixed headings or JSON) when the result feeds another step.
+- **Chain small prompts** rather than writing one giant one.
+- Match the **human review** to the pattern: always for customer-facing drafts and anything safety-critical.

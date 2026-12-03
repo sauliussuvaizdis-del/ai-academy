@@ -1,0 +1,32 @@
+{ "id": "l03-04", "title": "Lesson 3.4 quiz", "kind": "lesson", "questions": [
+ { "id": "q1", "type": "single", "prompt": "Roughly how many prompts should a small firm's starter library contain?",
+   "options": [
+    { "id": "a", "text": "200+, to cover everything", "correct": false, "explanation": "Nobody can find the right one in a list that long." },
+    { "id": "b", "text": "About 10–20, covering weekly tasks", "correct": true, "explanation": "Correct. Short, findable and used." },
+    { "id": "c", "text": "One", "correct": false, "explanation": "Too few to cover the main weekly tasks." },
+    { "id": "d", "text": "It doesn't matter", "correct": false, "explanation": "Length strongly affects whether it's used." } ] },
+ { "id": "q2", "type": "single", "prompt": "How should a library be organised?",
+   "options": [
+    { "id": "a", "text": "By AI technique (drafting, extracting...)", "correct": false, "explanation": "Staff think in tasks, not techniques." },
+    { "id": "b", "text": "By task (enquiries, quotes, paperwork, marketing, admin)", "correct": true, "explanation": "Correct. Staff look for 'reply to a complaint', not 'drafting pattern'." },
+    { "id": "c", "text": "Alphabetically by prompt length", "correct": false, "explanation": "That's not helpful to users." },
+    { "id": "d", "text": "By date written", "correct": false, "explanation": "Date matters for versioning, not organisation." } ] },
+ { "id": "q3", "type": "single", "prompt": "What's the purpose of the 'Check before sending' line in each template?",
+   "options": [
+    { "id": "a", "text": "To build human review into the habit, listing exactly what to verify", "correct": true, "explanation": "Correct. For example: prices match, no start date promised." },
+    { "id": "b", "text": "It's decoration", "correct": false, "explanation": "It's an essential control." },
+    { "id": "c", "text": "To tell the AI to check itself", "correct": false, "explanation": "It's for the human user." },
+    { "id": "d", "text": "To slow staff down", "correct": false, "explanation": "It takes seconds and prevents costly errors." } ] },
+ { "id": "q4", "type": "scenario", "scenario": "A groundworker asks you to make a prompt that produces finished method statements ready to send to the main contractor, without anyone reviewing them.", "prompt": "What's your response?",
+   "options": [
+    { "id": "a", "text": "Build it exactly as asked", "correct": false, "explanation": "Safety documents need a competent person's review and site-specific adaptation." },
+    { "id": "b", "text": "Build a first-draft prompt with [CHECK] markers, and make clear a competent person must review, adapt and sign each one", "correct": true, "explanation": "Correct. It still saves lots of time, safely." },
+    { "id": "c", "text": "Refuse to help with paperwork at all", "correct": false, "explanation": "Drafting help is valuable when reviewed." },
+    { "id": "d", "text": "Tell them AI method statements are always perfect", "correct": false, "explanation": "AI doesn't know the site." } ] },
+ { "id": "q5", "type": "multi", "prompt": "Which make a prompt library a good paid package? Choose all that apply.",
+   "options": [
+    { "id": "a", "text": "Tailored and tested on the client's real examples", "correct": true, "explanation": "Yes. That's what makes it worth paying for." },
+    { "id": "b", "text": "Short training session and a quick-reference card", "correct": true, "explanation": "Yes. It drives adoption." },
+    { "id": "c", "text": "A retainer to keep prompts and knowledge files current", "correct": true, "explanation": "Yes, a natural ongoing service." },
+    { "id": "d", "text": "Leaving several unversioned copies around", "correct": false, "explanation": "No. Keep one versioned master." } ] }
+]}

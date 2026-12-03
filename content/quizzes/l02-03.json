@@ -1,0 +1,32 @@
+{ "id": "l02-03", "title": "Lesson 2.3 quiz", "kind": "lesson", "questions": [
+ { "id": "q1", "type": "single", "prompt": "In plain English, what does an automation platform do?",
+   "options": [
+    { "id": "a", "text": "It writes software code for you", "correct": false, "explanation": "These platforms are no-code: you connect apps, you don't write programs." },
+    { "id": "b", "text": "It watches for an event in one app (trigger) and runs a sequence of steps in other apps (actions)", "correct": true, "explanation": "Correct, like a sequence on a programme of works." },
+    { "id": "c", "text": "It replaces all your other software", "correct": false, "explanation": "It connects your software; it doesn't replace it." },
+    { "id": "d", "text": "It's another name for a chatbot", "correct": false, "explanation": "Chatbots talk to customers. Automation platforms move data and run steps." } ] },
+ { "id": "q2", "type": "single", "prompt": "Which platform charges per whole workflow run (execution), however many steps it has?",
+   "options": [
+    { "id": "a", "text": "Zapier", "correct": false, "explanation": "Zapier charges per task (each successful action)." },
+    { "id": "b", "text": "Make", "correct": false, "explanation": "Make charges per credit (each module that runs)." },
+    { "id": "c", "text": "n8n", "correct": true, "explanation": "Correct. That makes it economical for long workflows at high volume." },
+    { "id": "d", "text": "Power Automate", "correct": false, "explanation": "Power Automate is mainly licensed per user." } ] },
+ { "id": "q3", "type": "single", "prompt": "Whose account should a client's automation platform subscription sit on?",
+   "options": [
+    { "id": "a", "text": "The consultant's, to keep control", "correct": false, "explanation": "That leaves you carrying the bill and the risk, and makes ending the relationship awkward." },
+    { "id": "b", "text": "The client's own account, with the consultant invited as a user", "correct": true, "explanation": "Correct. The client owns their systems and the costs are transparent." },
+    { "id": "c", "text": "A shared personal account", "correct": false, "explanation": "Shared personal logins are a security risk." },
+    { "id": "d", "text": "It doesn't matter", "correct": false, "explanation": "It matters for ownership, billing and security." } ] },
+ { "id": "q4", "type": "scenario", "scenario": "A client is keen on self-hosting n8n because 'it's free'. They have no IT staff.", "prompt": "What's your best advice?",
+   "options": [
+    { "id": "a", "text": "Go ahead: free is always best", "correct": false, "explanation": "Self-hosting brings update, security, backup and downtime responsibilities." },
+    { "id": "b", "text": "Use the hosted cloud version, or another platform, unless there's a maintenance agreement and the skills to run a server safely", "correct": true, "explanation": "Correct. Free software still has running costs in time and risk." },
+    { "id": "c", "text": "Self-host it on the owner's laptop", "correct": false, "explanation": "Automations would stop whenever the laptop is off or asleep." },
+    { "id": "d", "text": "n8n can't be self-hosted", "correct": false, "explanation": "It can. That's one of its selling points." } ] },
+ { "id": "q5", "type": "multi", "prompt": "Which factors should drive the choice of platform? Choose all that apply.",
+   "options": [
+    { "id": "a", "text": "Expected monthly volume and number of steps", "correct": true, "explanation": "Yes. They decide the cost under each charging model." },
+    { "id": "b", "text": "Which apps need connecting", "correct": true, "explanation": "Yes. Connector availability varies." },
+    { "id": "c", "text": "Whether the client already uses Microsoft 365 or an existing platform", "correct": true, "explanation": "Yes. Reusing what's there saves money and learning time." },
+    { "id": "d", "text": "Who can maintain it after handover", "correct": true, "explanation": "Yes. A simpler platform may be better if the client will tweak it themselves." } ] }
+]}

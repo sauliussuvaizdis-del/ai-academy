@@ -1,0 +1,381 @@
+{
+ "id": "m03",
+ "title": "Module 3 quiz: Prompt Engineering for Business",
+ "kind": "module",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "What are the five building blocks of a great prompt?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Role, context, task, format, examples",
+     "correct": true,
+     "explanation": "Correct. Add constraints to prevent invented facts."
+    },
+    {
+     "id": "b",
+     "text": "Who, what, where, when, why",
+     "correct": false,
+     "explanation": "Useful questions, but not the prompt blocks."
+    },
+    {
+     "id": "c",
+     "text": "Model, plan, price, speed, size",
+     "correct": false,
+     "explanation": "Those describe the tool, not the prompt."
+    },
+    {
+     "id": "d",
+     "text": "Hello, please, thanks, sorry, bye",
+     "correct": false,
+     "explanation": "Politeness isn't structure."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "Why is a prompt like a specification on a building job?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Both are written in CAD",
+     "correct": false,
+     "explanation": "Prompts aren't drawn in CAD software."
+    },
+    {
+     "id": "b",
+     "text": "A vague one gets a vague result and lots of rework; a clear one gets it right first time",
+     "correct": true,
+     "explanation": "Correct. Spend time on the spec."
+    },
+    {
+     "id": "c",
+     "text": "Both need planning permission",
+     "correct": false,
+     "explanation": "Prompts don't need planning permission."
+    },
+    {
+     "id": "d",
+     "text": "They're unrelated",
+     "correct": false,
+     "explanation": "The analogy is close."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "scenario",
+   "scenario": "You're designing an extraction step whose output will be written into a spreadsheet by an automation.",
+   "prompt": "What should the prompt specify?",
+   "options": [
+    {
+     "id": "a",
+     "text": "'Tell me what's in this'",
+     "correct": false,
+     "explanation": "Too loose for an automation to use."
+    },
+    {
+     "id": "b",
+     "text": "The exact fields, a strict output format (such as JSON with fixed keys), and null for anything not stated",
+     "correct": true,
+     "explanation": "Correct. Machines need predictable output."
+    },
+    {
+     "id": "c",
+     "text": "A friendly tone",
+     "correct": false,
+     "explanation": "Tone doesn't matter to a spreadsheet."
+    },
+    {
+     "id": "d",
+     "text": "As much detail as possible in free text",
+     "correct": false,
+     "explanation": "Free text is hard for automations to use."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "single",
+   "prompt": "Which human review rule fits a customer-facing AI draft?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Review a random sample monthly",
+     "correct": false,
+     "explanation": "Too light for anything a customer sees."
+    },
+    {
+     "id": "b",
+     "text": "A person approves every draft before it's sent",
+     "correct": true,
+     "explanation": "Correct. Customer-facing content always gets a human check."
+    },
+    {
+     "id": "c",
+     "text": "No review needed",
+     "correct": false,
+     "explanation": "Drafts can contain invented details."
+    },
+    {
+     "id": "d",
+     "text": "The AI reviews itself",
+     "correct": false,
+     "explanation": "Self-checking helps but doesn't replace a person."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "single",
+   "prompt": "What is a system prompt?",
+   "options": [
+    {
+     "id": "a",
+     "text": "An error message",
+     "correct": false,
+     "explanation": "It isn't an error message."
+    },
+    {
+     "id": "b",
+     "text": "Standing instructions that apply to every conversation with a reusable assistant",
+     "correct": true,
+     "explanation": "Correct, like a site induction."
+    },
+    {
+     "id": "c",
+     "text": "The computer's operating system",
+     "correct": false,
+     "explanation": "It isn't the operating system."
+    },
+    {
+     "id": "d",
+     "text": "A prompt written by the AI",
+     "correct": false,
+     "explanation": "You write it."
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "type": "multi",
+   "prompt": "Which of these are good tests before handing a reusable assistant to a team? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Five typical requests",
+     "correct": true,
+     "explanation": "Yes. Check consistency."
+    },
+    {
+     "id": "b",
+     "text": "A request with missing information",
+     "correct": true,
+     "explanation": "Yes. Does it write [CHECK] rather than guess?"
+    },
+    {
+     "id": "c",
+     "text": "A request for a service the firm doesn't offer",
+     "correct": true,
+     "explanation": "Yes. Does it say so politely?"
+    },
+    {
+     "id": "d",
+     "text": "Pushing it for a price or date",
+     "correct": true,
+     "explanation": "Yes. Does it stick to the rules under pressure?"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "type": "single",
+   "prompt": "Sorting incoming emails into NEW_ENQUIRY, EXISTING_JOB, SUPPLIER and so on is which pattern?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Classifying",
+     "correct": true,
+     "explanation": "Correct, with a fixed list of categories and an UNSURE option."
+    },
+    {
+     "id": "b",
+     "text": "Drafting",
+     "correct": false,
+     "explanation": "Drafting writes something new."
+    },
+    {
+     "id": "c",
+     "text": "Summarising",
+     "correct": false,
+     "explanation": "Summarising shortens content."
+    },
+    {
+     "id": "d",
+     "text": "Checking",
+     "correct": false,
+     "explanation": "Checking compares content against rules."
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "type": "single",
+   "prompt": "What should an AI checking prompt ask for?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A full rewrite",
+     "correct": false,
+     "explanation": "A rewrite hides what was wrong."
+    },
+    {
+     "id": "b",
+     "text": "A list of issues with the relevant line quoted, or an explicit 'no issues found'",
+     "correct": true,
+     "explanation": "Correct. That's traceable and easy to act on."
+    },
+    {
+     "id": "c",
+     "text": "A score out of ten only",
+     "correct": false,
+     "explanation": "A score alone doesn't say what to fix."
+    },
+    {
+     "id": "d",
+     "text": "Approval to send",
+     "correct": false,
+     "explanation": "Approval stays with a person."
+    }
+   ]
+  },
+  {
+   "id": "q9",
+   "type": "single",
+   "prompt": "Which change in 2026 affects how you set up reusable assistants for personal ChatGPT users?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Projects were removed",
+     "correct": false,
+     "explanation": "Projects remain available on all plans."
+    },
+    {
+     "id": "b",
+     "text": "Creating new custom GPTs was limited to Business, Enterprise and Edu workspaces",
+     "correct": true,
+     "explanation": "Correct. Use Projects on personal plans, and check current rules."
+    },
+    {
+     "id": "c",
+     "text": "ChatGPT stopped accepting files",
+     "correct": false,
+     "explanation": "It still accepts files."
+    },
+    {
+     "id": "d",
+     "text": "Nothing changed",
+     "correct": false,
+     "explanation": "This area changed significantly in 2026."
+    }
+   ]
+  },
+  {
+   "id": "q10",
+   "type": "multi",
+   "prompt": "Which are features of a prompt library that gets used? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Organised by task",
+     "correct": true,
+     "explanation": "Yes, that's how staff look for prompts."
+    },
+    {
+     "id": "b",
+     "text": "Fill-in [FIELDS]",
+     "correct": true,
+     "explanation": "Yes, so anyone can use it."
+    },
+    {
+     "id": "c",
+     "text": "Tested on real examples",
+     "correct": true,
+     "explanation": "Yes, so it's proven to work."
+    },
+    {
+     "id": "d",
+     "text": "Dated, versioned and owned",
+     "correct": true,
+     "explanation": "Yes, so it stays current."
+    }
+   ]
+  },
+  {
+   "id": "q11",
+   "type": "scenario",
+   "scenario": "An assistant's knowledge files include last spring's price list and this autumn's. It quoted an old rate.",
+   "prompt": "What's the fix?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tell staff to remember which is right",
+     "correct": false,
+     "explanation": "That's unreliable."
+    },
+    {
+     "id": "b",
+     "text": "Remove the old list, date the current one, name an owner, and add a monthly check to maintenance",
+     "correct": true,
+     "explanation": "Correct. One current, dated, owned source."
+    },
+    {
+     "id": "c",
+     "text": "Add a third price list",
+     "correct": false,
+     "explanation": "That makes the confusion worse."
+    },
+    {
+     "id": "d",
+     "text": "Switch to a different AI",
+     "correct": false,
+     "explanation": "The problem is the data, not the model."
+    }
+   ]
+  },
+  {
+   "id": "q12",
+   "type": "single",
+   "prompt": "What's the best habit for bigger drafting tasks like proposals?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ask the AI to ask you clarifying questions before it starts",
+     "correct": true,
+     "explanation": "Correct. It surfaces missing context early."
+    },
+    {
+     "id": "b",
+     "text": "Give as little information as possible",
+     "correct": false,
+     "explanation": "Missing context gets generic output."
+    },
+    {
+     "id": "c",
+     "text": "Accept the first draft",
+     "correct": false,
+     "explanation": "Iterate to improve it."
+    },
+    {
+     "id": "d",
+     "text": "Write the whole thing yourself first",
+     "correct": false,
+     "explanation": "That defeats the purpose."
+    }
+   ]
+  }
+ ]
+}

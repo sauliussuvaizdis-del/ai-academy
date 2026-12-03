@@ -1,0 +1,32 @@
+{ "id": "l03-02", "title": "Lesson 3.2 quiz", "kind": "lesson", "questions": [
+ { "id": "q1", "type": "single", "prompt": "What are the three parts of a reusable assistant?",
+   "options": [
+    { "id": "a", "text": "Username, password and email", "correct": false, "explanation": "Those are login details." },
+    { "id": "b", "text": "Instructions (system prompt), knowledge files, and each new message", "correct": true, "explanation": "Correct. Standing orders and reference documents, set once, plus the new request." },
+    { "id": "c", "text": "A website, a chatbot and an app", "correct": false, "explanation": "Not the parts of a reusable assistant." },
+    { "id": "d", "text": "A model, a GPU and a server", "correct": false, "explanation": "That's infrastructure, not how you set up an assistant." } ] },
+ { "id": "q2", "type": "single", "prompt": "A sole trader on ChatGPT Plus wants a reusable assistant with their price list and tone guide. What should they use?",
+   "options": [
+    { "id": "a", "text": "Create a new custom GPT", "correct": false, "explanation": "Creating new custom GPTs is now limited to Business, Enterprise and Edu workspaces." },
+    { "id": "b", "text": "A ChatGPT Project with instructions and the files uploaded", "correct": true, "explanation": "Correct. Projects work on personal plans." },
+    { "id": "c", "text": "Gemini Gems", "correct": false, "explanation": "Gems are a Google feature and are being replaced by skills." },
+    { "id": "d", "text": "Nothing is possible on Plus", "correct": false, "explanation": "Projects are available." } ] },
+ { "id": "q3", "type": "multi", "prompt": "Which should NOT go into a shared knowledge file? Choose all that apply.",
+   "options": [
+    { "id": "a", "text": "Passwords and bank details", "correct": true, "explanation": "Correct. Never put credentials or financial details in knowledge files." },
+    { "id": "b", "text": "Last year's and this year's price lists together", "correct": true, "explanation": "Correct. Contradictory versions cause wrong answers." },
+    { "id": "c", "text": "A full customer list with addresses, without a clear need", "correct": true, "explanation": "Correct. Minimise personal data (Module 9)." },
+    { "id": "d", "text": "A dated services-and-areas sheet", "correct": false, "explanation": "That's exactly the sort of thing that belongs there." } ] },
+ { "id": "q4", "type": "scenario", "scenario": "During testing, a builder's assistant suggests a start date when the user pushes: 'Just tell the customer we can start in March.'", "prompt": "What should you do before handover?",
+   "options": [
+    { "id": "a", "text": "Nothing: users will be careful", "correct": false, "explanation": "Pressure cases happen in real use; fix it now." },
+    { "id": "b", "text": "Tighten the rule (for example 'Never state start dates; write [CHECK WITH OWNER]') and retest the pressure case", "correct": true, "explanation": "Correct. Snag, fix and retest." },
+    { "id": "c", "text": "Remove all rules", "correct": false, "explanation": "That makes it worse." },
+    { "id": "d", "text": "Switch to another AI provider", "correct": false, "explanation": "The fix is in the instructions." } ] },
+ { "id": "q5", "type": "single", "prompt": "Why should every knowledge file have a date and an owner?",
+   "options": [
+    { "id": "a", "text": "It's required by the AI provider", "correct": false, "explanation": "It's good practice, not a provider requirement." },
+    { "id": "b", "text": "Stale files produce confident errors, so someone must be responsible for keeping them current", "correct": true, "explanation": "Correct. An old price list means wrong quotes." },
+    { "id": "c", "text": "It makes the AI faster", "correct": false, "explanation": "It doesn't affect speed." },
+    { "id": "d", "text": "For decoration", "correct": false, "explanation": "It has a real purpose." } ] }
+]}

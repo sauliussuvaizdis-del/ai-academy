@@ -1,0 +1,157 @@
+---
+title: "AI assistants: Claude, ChatGPT, Gemini and Microsoft Copilot"
+module: 2
+lesson: "2.1"
+minutes: 12
+objectives:
+  - Compare the four main AI assistants and what each one is best at
+  - Explain the difference between personal and business plans, and why it matters for client data
+  - Check and change the data settings that control whether conversations are used for training
+  - Recommend the right assistant for a small business based on the software it already uses
+lastChecked: 2026-12-03
+quiz: l02-01
+---
+
+## Why this matters
+
+Almost every client conversation starts with "Which one should we use?" The honest answer is that the best assistant is usually the one that fits the software a business already pays for, on a plan that protects its data. Getting this recommendation right builds trust in your first meeting. Getting it wrong (a team pasting customer details into free personal accounts) is a data-protection problem you'll be blamed for later.
+
+## Core explanation
+
+### Four assistants, one shared idea
+
+All four are general-purpose AI assistants built on large language models (lesson 1.2). They chat, draft, summarise, read documents and photos, search the web and handle voice. For everyday business writing the differences between them are smaller than the marketing suggests. The real differences are in **where they plug in**, **what plans and data protections they offer**, and **how they handle reusable set-ups** (lesson 3.2).
+
+| Assistant | Made by | Plays best with | Stand-out strengths |
+|---|---|---|---|
+| **ChatGPT** | OpenAI | Works on its own; connects to many apps | The best-known name, so staff often already use it; strong all-rounder; image generation, voice, agent mode, shared Projects |
+| **Claude** | Anthropic | Works on its own; connectors to Google Workspace, Microsoft 365 and many business apps | Careful, natural writing; long documents; Projects with knowledge files; Cowork agent for multi-step desk tasks |
+| **Gemini** | Google | Google Workspace (Gmail, Docs, Sheets, Drive, Meet) | Built into the tools Google users already have; very long documents; skills for repeated tasks |
+| **Microsoft Copilot** | Microsoft | Microsoft 365 (Outlook, Word, Excel, Teams, SharePoint) | Works inside Outlook and Teams; can read the business's own files and emails with its existing permissions |
+
+<Callout type="tip">
+Ask one question first: **"Does the business live in Google or in Microsoft?"** A Google business gets most value from Gemini, and a Microsoft business from Copilot, because the AI can then see the emails and files where the work actually happens. ChatGPT or Claude then make an excellent second tool for drafting, analysis and builds.
+</Callout>
+
+### Personal plans vs business plans
+
+Each provider sells two families of plan. The difference matters more than the features.
+
+```mermaid
+flowchart TB
+  Q{"Client data<br/>going in?"}
+  Q -->|"No"| P["Personal plan<br/>is OK; turn<br/>training OFF"]
+  Q -->|"Yes"| B["Business plan<br/>no training by<br/>default, admin,<br/>data terms"]
+```
+
+**Personal plans** (Free, ChatGPT Plus, Claude Pro, Google AI Pro) are aimed at individuals. Depending on the provider and your settings, conversations **may be used to train future models**. There are no admin controls: if a staff member leaves, their chat history, with anything they pasted, leaves with them.
+
+**Business plans** (ChatGPT Business, Claude Team, Gemini inside Google Workspace business plans, Microsoft 365 Copilot) typically:
+- **do not use your data for training by default**
+- give an **admin console** to add and remove users and control features
+- provide **data processing terms** that let the business meet UK GDPR obligations (Module 9)
+- keep conversations and shared set-ups within the business, not in someone's personal account
+
+The extra cost is small. Moving a five-person firm from free personal accounts to a business plan costs roughly £75–£125 a month. That is a cheap way to remove a real risk.
+
+<Callout type="warning">
+The most common AI risk in small businesses isn't a dramatic failure. It's staff quietly using **free personal accounts** for work, pasting in customer names, addresses and prices. In discovery (Module 5), always ask: "Which AI tools are people already using, and on whose account?"
+</Callout>
+
+### The data settings you must know
+
+Show every client where these settings are:
+
+- **ChatGPT (personal plans):** *Settings → Data controls → "Improve the model for everyone"*. Turn it off to stop conversations being used for training. **Temporary Chat** isn't saved to history or used for training.
+- **Claude (personal plans):** *Settings → Privacy → "Help improve Claude"*. Turn it off to stop chats being used for training. Incognito chats aren't saved to your history.
+- **Gemini (personal accounts):** *Gemini Apps Activity* (called "Keep Activity" in some versions). When it's on, a sample of conversations may be reviewed by people to improve Google's services. Workspace business accounts are covered by Workspace's business data terms instead.
+- **Microsoft Copilot:** signing in with a **work account** (Entra ID) gives "enterprise data protection", shown by a shield or "Protected" label. A personal Microsoft account doesn't.
+
+<Callout type="changes">
+Settings names and menu locations move regularly. Check each provider's current privacy help page before showing a client, and re-check every few months.
+</Callout>
+
+### Features worth knowing by name
+
+- **Projects** (ChatGPT, Claude): a workspace with standing instructions and reference files, such as a price list or tone-of-voice guide, so you don't repeat yourself. Covered properly in lesson 3.2.
+- **Custom GPTs** (ChatGPT): packaged assistants. Since August 2026, creating new ones has been limited to Business, Enterprise and Edu workspaces. Personal accounts use Projects instead.
+- **Gems → skills** (Gemini): Google is replacing Gems with **skills**, reusable instructions for repeated tasks. Personal accounts moved first (from November 2026), and Workspace business accounts follow in 2027.
+- **Connectors**: let the assistant read from, and sometimes act in, other apps such as Gmail, Google Drive, Outlook, SharePoint or a CRM. They're powerful, but they widen what the AI can see, so turn on only what's needed.
+- **Agent modes**: ChatGPT agent, Claude Cowork and Copilot agents can carry out multi-step tasks (lesson 1.4). Use them with a human checking the result.
+- **Deep research**: the assistant searches many web pages and writes a sourced report. Good for supplier comparisons and market research, but check the sources it quotes.
+
+### Choosing for a client
+
+A simple rule of thumb:
+
+1. **Microsoft 365 business?** Start with free Copilot Chat (included with business plans). Add **Copilot Business** for the people who live in Outlook, Word and Excel.
+2. **Google Workspace business?** Gemini is already included in Business Standard and above. Make sure the team actually knows how to use it.
+3. **Need strong drafting or document work, or building assistants for the team?** Add **ChatGPT Business** or **Claude Team** for the people who write the most, such as the estimator, the office manager or the owner.
+4. **One-person business?** A single personal paid plan with training switched off is reasonable, as long as they understand the data rules in Module 9.
+
+Avoid recommending two overlapping paid assistants for everyone. That pays twice for the same thing.
+
+## Worked example: Brennan Electrical
+
+*Fictional business; figures are an illustrative example.*
+
+**Brennan Electrical** in Croydon has eight staff: the owner Niamh Brennan, an office manager, an estimator and five electricians. They use Microsoft 365 Business Standard for email and files.
+
+**What discovery found:** four people were using free ChatGPT on their own personal accounts, pasting in customer emails and quote details, with training switched on. Nobody knew. The estimator found it brilliant for writing scopes, and the electricians used it to draft job reports.
+
+**The recommendation:**
+- **Copilot Chat** (already included) for everyone, signed in with work accounts, so day-to-day questions stay protected.
+- **Copilot Business** for Niamh and the office manager, who spend hours in Outlook. It summarises long email threads and drafts replies in context.
+- **Claude Team** (two-seat minimum) for the estimator and Niamh, with a shared Project containing the firm's price list, scope templates and tone of voice.
+- The four personal accounts were closed, after they had deleted their histories and switched off training.
+- A one-page AI use policy (Module 9) was agreed.
+
+**Cost (illustrative, ex VAT):** 2 × Copilot Business at about £16 = about £32, plus 2 × Claude Team standard seats at roughly £20 = about £40. That is roughly **£72 a month**. The estimator's scope-writing time fell from about 45 to about 15 minutes per quote, on about 8 quotes a week: **4 hours a week back**, for less than the cost of one of those hours at a typical estimator rate.
+
+## Tools
+
+<Callout type="changes" title="Changes fast: checked 3 December 2026">
+Prices change often, may be shown in US dollars, may exclude VAT, and depend on annual or monthly billing. Business plans usually need a minimum of two seats. Always check the provider's current pricing page.
+</Callout>
+
+| Plan | Who it's for | Approximate UK cost 🔄 |
+|---|---|---|
+| **ChatGPT Free / Go / Plus** | Individuals | Free; Go about £7/month; Plus about £20/month |
+| **ChatGPT Business** (formerly Team) | Teams of 2+ | About £15/user/month annual or £18 monthly (standard seat), ex VAT |
+| **Claude Free / Pro / Max** | Individuals | Free; Pro about £18/month (around US$20); Max from about US$100/month |
+| **Claude Team** | Teams of 2–150 | About US$20/user/month annual or US$25 monthly (standard seat) |
+| **Google AI Pro** | Individuals | About £18.99/month |
+| **Google Workspace Business Standard** | Google businesses; Gemini included | About £11.80/user/month annual, ex VAT |
+| **Microsoft Copilot Chat** | Anyone with a Microsoft 365 business plan | Included |
+| **Microsoft 365 Copilot Business** | Microsoft 365 businesses under 300 users | About £16.10/user/month annual, ex VAT (promotional rates sometimes lower); needs a Microsoft 365 business plan |
+
+## Hands-on exercise
+
+<Exercise minutes={12} title="Same task, two assistants, plus a settings check">
+
+1. **Check your settings (3 minutes).** In each AI assistant you use, find the training or "improve the model" setting described above. Note whether it was on, then decide whether to switch it off. Screenshot where it lives: you'll show clients this.
+2. **Run a side-by-side test (6 minutes).** Paste the same prompt into two different assistants (any two of ChatGPT, Claude, Gemini or Copilot, on free tiers):
+
+<PromptBox text={"You are the office manager of a small building firm in Bristol. Write a reply to this customer enquiry. Keep it under 120 words, friendly but professional, UK spelling. Ask for the two details we need to book a survey, and offer two visit slots next week.\n\nEnquiry: 'Hi, we're thinking about a single-storey rear extension, roughly 4m x 5m, on a 1930s semi. Can someone come and have a look? Cheers, Dan'"} />
+
+3. **Score them (3 minutes).** Mark each reply out of 5 for tone, accuracy (did it invent anything, such as prices?), following the word limit, and usefulness.
+
+**Expected result:** a note of where each assistant's training setting lives, plus two draft replies with scores. Usually both drafts are usable and differ mostly in tone and length. That's the point: the choice of assistant matters less than the plan, the settings and the quality of the prompt (Module 3). If either one invented a price or a timescale, note it. It's a live example of why human review stays in place.
+
+</Exercise>
+
+## Common mistakes
+
+1. **Recommending by brand loyalty.** Choose what fits the client's existing software and data needs, not your favourite.
+2. **Ignoring free personal accounts already in use.** That's where the real data risk is. Find them in discovery and move the work onto business plans.
+3. **Buying an assistant for everyone on day one.** Start with the people who write and read the most, prove the value, then expand.
+4. **Assuming "business plan" means "nothing to check".** You still need data processing terms, sensible permissions and a usage policy (Module 9).
+5. **Quoting old prices.** These change several times a year. Check before every proposal.
+
+## Key takeaways
+
+- The four main assistants (**ChatGPT, Claude, Gemini, Copilot**) are all capable. The best fit usually follows the client's **Google or Microsoft** set-up.
+- **Business plans** add no-training-by-default, admin control and data terms. For any client data, they are the right choice.
+- Know where the **training and privacy settings** are in each assistant, and show clients.
+- Reusable set-ups are changing fast: **Projects** in ChatGPT and Claude, custom GPTs only in business workspaces, and Gems becoming **skills** in Gemini.
+- Start with the heaviest writers, prove the time saved, then expand.

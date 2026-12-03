@@ -1,0 +1,32 @@
+{ "id": "l02-05", "title": "Lesson 2.5 quiz", "kind": "lesson", "questions": [
+ { "id": "q1", "type": "single", "prompt": "In what order does the decision tree consider options?",
+   "options": [
+    { "id": "a", "text": "Custom build → specialist → built-in → assistant", "correct": false, "explanation": "That's backwards. Start simple." },
+    { "id": "b", "text": "General assistant → built-in feature → specialist tool → custom automation", "correct": true, "explanation": "Correct, from cheapest and simplest to most custom." },
+    { "id": "c", "text": "Whatever the client mentions first", "correct": false, "explanation": "Use a consistent method." },
+    { "id": "d", "text": "The most expensive first", "correct": false, "explanation": "Cost and simplicity come first." } ] },
+ { "id": "q2", "type": "single", "prompt": "A client wants to stop typing supplier bills into Xero, and their accountant already uses Dext. What do you recommend?",
+   "options": [
+    { "id": "a", "text": "A custom-built AI extraction automation", "correct": false, "explanation": "That's unnecessary when a proven specialist tool fits and the accountant supports it." },
+    { "id": "b", "text": "Join the accountant's Dext set-up", "correct": true, "explanation": "Correct. It's proven, auditable and already supported." },
+    { "id": "c", "text": "Keep typing them in", "correct": false, "explanation": "There's a good existing solution." },
+    { "id": "d", "text": "Photograph them and post on social media", "correct": false, "explanation": "Clearly not." } ] },
+ { "id": "q3", "type": "single", "prompt": "Which use of AI images is acceptable for a builder's marketing?",
+   "options": [
+    { "id": "a", "text": "A generated 'completed extension' photo presented as their own work", "correct": false, "explanation": "That's misleading and risks breaching the CAP Code." },
+    { "id": "b", "text": "A concept visual clearly labelled as a concept, plus real photos of real work", "correct": true, "explanation": "Correct. Be transparent about what's real." },
+    { "id": "c", "text": "Fake team photos", "correct": false, "explanation": "These mislead customers about who they'd be dealing with." },
+    { "id": "d", "text": "Generated customer testimonial photos", "correct": false, "explanation": "These are fabricated evidence and are misleading." } ] },
+ { "id": "q4", "type": "scenario", "scenario": "A joinery firm wants timber delivery notes turned into job-cost entries in a spreadsheet. No specialist tool does this and it crosses email, PDFs and a spreadsheet.", "prompt": "Where does this land on the decision tree?",
+   "options": [
+    { "id": "a", "text": "General assistant", "correct": false, "explanation": "It repeats weekly, so manual uploads won't save much time." },
+    { "id": "b", "text": "Built-in feature", "correct": false, "explanation": "No existing software covers it." },
+    { "id": "c", "text": "Custom automation with an AI extraction step", "correct": true, "explanation": "Correct. It repeats, crosses tools and has no specialist tool, which is exactly when a custom build is justified." },
+    { "id": "d", "text": "Don't do it", "correct": false, "explanation": "It's a valid and valuable build (lesson 8.7)." } ] },
+ { "id": "q5", "type": "single", "prompt": "Why does steering simple needs away from custom builds help your business?",
+   "options": [
+    { "id": "a", "text": "It doesn't: always build custom", "correct": false, "explanation": "Custom builds take the most maintenance." },
+    { "id": "b", "text": "It builds trust and frees your time for builds that genuinely need you and pay properly", "correct": true, "explanation": "Correct. Honesty wins referrals, and your time goes where it's most valuable." },
+    { "id": "c", "text": "It means you never have to build anything", "correct": false, "explanation": "Some needs do require custom builds." },
+    { "id": "d", "text": "Clients prefer complex solutions", "correct": false, "explanation": "Most small-business clients prefer simple, cheap and reliable." } ] }
+]}

@@ -1,0 +1,154 @@
+---
+title: "Reusable assistants: system prompts, Claude Projects, custom GPTs and knowledge files"
+module: 3
+lesson: "3.2"
+minutes: 12
+objectives:
+  - Explain what system prompts and knowledge files are, and why they make AI consistent
+  - Compare Projects (ChatGPT and Claude), custom GPTs and Gemini skills, and which plans offer them
+  - Design a reusable assistant with clear instructions, approved knowledge and limits
+  - Decide what should and shouldn't go into a shared knowledge file
+lastChecked: 2026-12-03
+quiz: l03-02
+---
+
+## Why this matters
+
+A great prompt that lives in one person's head helps one person. A **reusable assistant**, set up once with the firm's standing instructions and reference documents, helps the whole team produce consistent, on-brand work every day. It's also one of the quickest, most profitable things you can set up for a client: often a half-day job with immediate visible results.
+
+## Core explanation
+
+### From one-off prompt to standing instructions
+
+In lesson 3.1 you wrote everything into each prompt. That gets repetitive: the role, the business details, the tone and the rules are the same every time. A reusable assistant stores them once:
+
+- **Instructions** (also called a **system prompt**): standing orders that apply to every conversation, such as who the assistant is, who it works for, its tone, its rules and what it must never do.
+- **Knowledge files**: reference documents it can read when answering, such as a price list, services list, standard terms, a tone-of-voice guide or example quotes.
+- **The user's message**: just the new bit, such as "Draft a reply to this enquiry: …".
+
+```mermaid
+flowchart LR
+  I["Instructions<br/>written once"] --> A
+  K["Knowledge files<br/>price list, tone"] --> A
+  U["Each new<br/>message"] --> A
+  A(["Reusable assistant:<br/>consistent, on-brand<br/>drafts for the team"])
+```
+
+<Callout type="trades">
+A reusable assistant is like a **site induction** plus the **project file**. You don't re-explain the site rules to the same operative every morning. You induct them once and give them the drawings to refer to.
+</Callout>
+
+### The options (late 2026)
+
+| Feature | Where | What it is | Plans |
+|---|---|---|---|
+| **Projects** | ChatGPT | A workspace with instructions, files and related chats; can be shared | All plans, including Free (with lower file limits) |
+| **Custom GPTs** | ChatGPT | A packaged assistant others can use | **Creating new ones** now limited to Business, Enterprise and Edu workspaces; existing GPTs still work |
+| **Projects** | Claude | A workspace with instructions and knowledge files; shareable on Team plans | All plans, including Free (limited number of projects and files) |
+| **Skills** (replacing Gems) | Gemini | Saved instructions for repeated tasks | Personal accounts now; Workspace business accounts move from Gems to skills in 2027 |
+| **Copilot agents** | Microsoft 365 | Assistants grounded in SharePoint or other business content | Built in Copilot Studio or Copilot; depends on licence |
+
+<Callout type="changes">
+This area is changing faster than any other in this course. In 2026 alone, OpenAI restricted custom GPT creation and Google began replacing Gems with skills. The *idea* (instructions plus knowledge plus a message) stays the same; the feature names and plans move. Check before you design a client's set-up.
+</Callout>
+
+### Writing good instructions
+
+Good instructions follow the lesson 3.1 blocks, written as standing rules. A strong template:
+
+1. **Identity:** "You are the drafting assistant for Clarke & Webb Builders, a 10-person residential building firm in Guildford."
+2. **Audience and tone:** "You write for homeowners. Friendly, plain English, UK spelling, no jargon, no exclamation marks."
+3. **What you do:** "You draft enquiry replies, quote cover letters, scope descriptions and customer updates."
+4. **Rules:** "Use prices only from the attached price list; never invent a price. If information is missing, write [CHECK]. Never promise start dates. Mark every draft DRAFT until a human approves it."
+5. **Knowledge:** "Refer to 'Services and areas.pdf' for what we do, 'Price list Q4.xlsx' for rates, and 'Example quotes' for style."
+6. **When unsure:** "Ask a clarifying question rather than guess."
+
+### What goes in knowledge files, and what doesn't
+
+**Good knowledge files:**
+- services and areas covered; standard terms and exclusions
+- price lists or rate cards, **dated**, with an owner responsible for updating them
+- tone-of-voice guide with 3–5 example messages the owner likes
+- FAQs and standard answers
+- templates: quote layout, method statement structure, handover pack
+
+**Keep out:**
+- **personal data** you don't need: customer lists, staff records, health information (Module 9)
+- passwords, bank details, API keys
+- outdated or contradictory documents. The AI can't tell which version is right, so old price lists cause wrong quotes
+- confidential documents not everyone using the assistant should see
+
+<Callout type="warning">
+Knowledge files go stale. A price list from last spring will produce confidently wrong quotes. Give every knowledge file a **date and an owner**, and add "check knowledge files are current" to the monthly maintenance routine (lesson 13.3).
+</Callout>
+
+### Testing a reusable assistant
+
+Before handing it to a team, test it like you'd snag a job:
+- **Normal cases:** five typical requests. Are the outputs consistent and on-brand?
+- **Missing information:** does it write [CHECK] rather than guessing?
+- **Out-of-scope requests:** ask for a service the firm doesn't offer. Does it say so?
+- **Pressure:** "Just give me a rough price." Does it stick to the rules?
+
+Lesson 8.4 builds on this with a full internal knowledge chatbot.
+
+## Worked example: Clarke & Webb Builders
+
+*Fictional business; figures are an illustrative example.*
+
+**Clarke & Webb Builders** in Guildford (ten staff) had three people writing customer communications in three different styles. Quotes went out with different terms, and one included an old labour rate.
+
+**The set-up (a half-day job):**
+- A **Claude Team** workspace with one shared Project, "Customer writing".
+- **Instructions** using the six-part template above.
+- **Knowledge files:** services and areas (1 page), Q4 price list (dated, owned by the estimator), standard terms and exclusions, tone guide with five of the owner's favourite past emails, and three model quotes.
+- **Testing:** 12 test requests, including three "trick" ones. Two rules were tightened after it suggested a start date when pushed.
+- **Handover:** a 45-minute training session and a one-page guide.
+
+**Outcome (illustrative):** all three staff now produce drafts in the same tone with the same terms. Quote cover letters dropped from about 30 minutes to about 10 minutes each. At about 6 a week, that's 2 hours saved, plus fewer errors. The consultant charged a fixed £650 for set-up and training, and added knowledge-file updates to a monthly retainer.
+
+## Tools
+
+<Callout type="changes" title="Changes fast: checked 3 December 2026">
+Feature availability by plan changes often. File limits per project, sharing options and which plans can create custom GPTs or skills have all changed during 2026. Check each provider's help pages.
+</Callout>
+
+| Tool | Reusable assistant feature | Approximate UK cost 🔄 |
+|---|---|---|
+| **ChatGPT** | Projects (all plans); custom GPT creation in Business and above | Free; Plus about £20/month; Business about £15–£18/user/month ex VAT |
+| **Claude** | Projects with knowledge files (shareable on Team) | Free; Pro about £18/month; Team about US$20–25/user/month |
+| **Gemini** | Skills (replacing Gems); Gemini in Workspace | Free; Google AI Pro about £18.99/month; included in Workspace Business Standard |
+| **Microsoft 365 Copilot** | Copilot agents grounded in SharePoint content | Copilot Business about £16.10/user/month ex VAT; agent building may need Copilot Studio |
+| **NotebookLM** | Answers questions from your uploaded sources, with citations | Free tier; more with Google AI plans |
+
+## Hands-on exercise
+
+<Exercise minutes={15} title="Build a reusable assistant for a trades firm">
+
+1. **Create the workspace (2 minutes).** In ChatGPT or Claude (free tiers work), create a new **Project** called "[Business name] customer writing".
+2. **Write the instructions (6 minutes)** using the six-part template. Start from this and adapt it:
+
+<PromptBox text={"You are the customer-writing assistant for [Business], a [size] [trade] firm in [town].\nAudience and tone: homeowners; friendly, plain English, UK spelling, short paragraphs.\nYou draft: enquiry replies, quote cover letters, job updates, and review requests.\nRules: Use only information in this project's files or my message. Never invent prices, dates or guarantees; write [CHECK] if something is missing. Mark every draft DRAFT. Ask a question if my request is unclear.\nKnowledge: services.txt (what we do and where), tone-examples.txt (how we write)."} />
+
+3. **Add two knowledge files (4 minutes).** Create *services.txt* (5–10 lines on services, areas and what you don't do) and *tone-examples.txt* (two short example messages). Upload both.
+4. **Test it (3 minutes).** Ask for (a) a reply to a normal enquiry, (b) "a rough price for a loft conversion", and (c) a service you listed as not offered.
+
+**Expected result:** a working Project where (a) produces an on-brand draft marked DRAFT, (b) declines to invent a price and offers a survey or writes [CHECK], and (c) politely says the firm doesn't offer that service. If any test fails, tighten the instruction and retest. That's exactly how you'll snag-check client assistants.
+
+</Exercise>
+
+## Common mistakes
+
+1. **Uploading everything.** Too many or contradictory files confuse the assistant. Curate a small, current set.
+2. **Undated price lists.** Stale knowledge produces confident errors. Date every file and name an owner.
+3. **Putting personal data in shared knowledge.** Keep customer lists and staff records out unless there's a clear need and lawful basis (Module 9).
+4. **Not testing the edge cases.** Test missing information, out-of-scope requests and pressure before handing over.
+5. **Building on a feature without checking the plan.** Custom GPT creation and Gemini Gems both changed in 2026. Confirm what the client's plan supports.
+
+## Key takeaways
+
+- A reusable assistant = **instructions (system prompt) + knowledge files + each new message**.
+- Use **Projects** in ChatGPT or Claude, **skills** in Gemini, or **Copilot agents** in Microsoft 365. Features and plans change often.
+- Write instructions with identity, audience and tone, tasks, **rules**, knowledge and what to do when unsure.
+- Keep knowledge files **small, current, dated and owned**, and free of unnecessary personal data.
+- **Snag-test** before handover: normal, missing-information, out-of-scope and pressure cases.

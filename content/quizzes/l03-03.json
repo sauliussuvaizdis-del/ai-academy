@@ -1,0 +1,32 @@
+{ "id": "l03-03", "title": "Lesson 3.3 quiz", "kind": "lesson", "questions": [
+ { "id": "q1", "type": "single", "prompt": "Pulling the supplier, date, items and total out of a delivery note is which pattern?",
+   "options": [
+    { "id": "a", "text": "Drafting", "correct": false, "explanation": "Drafting writes something new." },
+    { "id": "b", "text": "Extracting", "correct": true, "explanation": "Correct. Specific fields from unstructured content." },
+    { "id": "c", "text": "Classifying", "correct": false, "explanation": "Classifying sorts items into categories." },
+    { "id": "d", "text": "Summarising", "correct": false, "explanation": "Summarising shortens; extracting pulls out exact fields." } ] },
+ { "id": "q2", "type": "single", "prompt": "Why include an UNSURE category in a classification prompt?",
+   "options": [
+    { "id": "a", "text": "To make the list longer", "correct": false, "explanation": "Length isn't the point." },
+    { "id": "b", "text": "So the AI flags doubtful items for a human instead of forcing a bad fit", "correct": true, "explanation": "Correct. UNSURE items go to a person." },
+    { "id": "c", "text": "The AI requires it", "correct": false, "explanation": "It doesn't require it, but it's good practice." },
+    { "id": "d", "text": "It's for spam", "correct": false, "explanation": "Spam has its own category." } ] },
+ { "id": "q3", "type": "single", "prompt": "What makes a summary prompt useful rather than generic?",
+   "options": [
+    { "id": "a", "text": "Asking for it to be as short as possible", "correct": false, "explanation": "Short isn't the same as useful." },
+    { "id": "b", "text": "Saying who the summary is for and what they need to decide, with a fixed structure", "correct": true, "explanation": "Correct. Audience and purpose shape what matters." },
+    { "id": "c", "text": "Using the word 'summarise' twice", "correct": false, "explanation": "Repetition doesn't help." },
+    { "id": "d", "text": "Pasting it in twice", "correct": false, "explanation": "That doesn't help either." } ] },
+ { "id": "q4", "type": "scenario", "scenario": "A client wants AI to check its RAMS documents before they go to a main contractor.", "prompt": "What's the right way to position this?",
+   "options": [
+    { "id": "a", "text": "The AI check replaces the competent person's review", "correct": false, "explanation": "Never for safety-critical documents." },
+    { "id": "b", "text": "AI is a second pair of eyes that flags gaps against a checklist; a competent person still reviews and signs", "correct": true, "explanation": "Correct. Make this clear in writing too (lesson 9.4)." },
+    { "id": "c", "text": "Refuse to involve AI at all", "correct": false, "explanation": "Used properly, it adds value as a gap-checker." },
+    { "id": "d", "text": "Let the AI rewrite and send them", "correct": false, "explanation": "No, that removes the competent person entirely." } ] },
+ { "id": "q5", "type": "single", "prompt": "Why chain several small prompts rather than write one giant prompt?",
+   "options": [
+    { "id": "a", "text": "Small, focused prompts are more reliable and easier to fix when something goes wrong", "correct": true, "explanation": "Correct, like separate trades with clear handovers and checks." },
+    { "id": "b", "text": "Giant prompts are banned", "correct": false, "explanation": "Not banned, just less reliable." },
+    { "id": "c", "text": "It uses fewer words in total", "correct": false, "explanation": "Not necessarily. The benefit is reliability." },
+    { "id": "d", "text": "AI can only read short prompts", "correct": false, "explanation": "Modern AI handles long prompts. Focus is the issue." } ] }
+]}

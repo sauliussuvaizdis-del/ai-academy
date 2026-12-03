@@ -1,0 +1,128 @@
+---
+title: "Chatbots, voice AI, AI receptionists and meeting note-takers"
+module: 2
+lesson: "2.4"
+minutes: 9
+objectives:
+  - Explain the difference between rule-based chatbots and AI chatbots, and when each fits
+  - Describe how AI receptionists and missed-call text-back work, and what makes them safe
+  - Recommend a meeting note-taker and set it up responsibly
+  - Spot the risks of customer-facing AI before a client goes live
+lastChecked: 2026-12-03
+quiz: l02-04
+---
+
+## Why this matters
+
+Customer-facing AI is what owners most often ask about ("Can I get one of those chatbots?") and the area where mistakes are most visible. A chatbot that invents a price, or a phone agent that traps an angry customer in a loop, damages a small firm's reputation in public. You need to know what these tools do well, what they cost, and how to set them up so they help rather than embarrass.
+
+## Core explanation
+
+### Chatbots: two kinds
+
+**Rule-based chatbots** follow a fixed script: buttons, menus and pre-written answers ("Choose: Quote / Booking / Emergency"). They're predictable and cheap, but rigid, and anything off-script gets "Sorry, I didn't understand".
+
+**AI chatbots** (sometimes called AI agents) use a language model to understand free-text questions and answer in natural language, ideally **only from the business's own approved information**: FAQs, service areas, opening hours and policies. This is called **grounding** (lesson 8.4 builds one). Good AI chatbots also:
+- capture the visitor's name, contact details and enquiry, and pass them to a human
+- hand over to a person when unsure, or when asked
+- refuse to make up prices, availability or promises
+
+```mermaid
+flowchart TB
+  V["Visitor asks: 'Do you do<br/>loft conversions in Luton?'"] --> K{"Answer in the<br/>approved info?"}
+  K -->|"Yes"| A["Answer from the<br/>business's own info,<br/>offer a survey"]
+  K -->|"No, or price<br/>or promise"| H["Take name and<br/>number; a person<br/>calls back today"]
+  A --> L["Log the conversation<br/>and lead in the CRM"]
+  H --> L
+```
+
+<Callout type="warning">
+In February 2024, a Canadian tribunal held Air Canada responsible for wrong refund information its website chatbot gave a customer. The principle applies here too: **a business is responsible for what its chatbot says.** Keep chatbots grounded in approved information, keep them away from prices and promises they can't check, and always offer a route to a human.
+</Callout>
+
+### Do small businesses need a website chatbot?
+
+Often not as the first build. For a small trades firm, most enquiries come via phone, a contact form, WhatsApp, Facebook or a directory like Checkatrade. An **instant AI-drafted reply to every form enquiry** (lesson 8.1) often delivers more value than a chat widget nobody uses. Chatbots make sense when a site gets plenty of traffic with repeat questions: lettings agents (viewings and fees), clinics (prices and booking), e-commerce (orders and returns).
+
+### Voice AI and AI receptionists
+
+Phone calls matter enormously in the trades, and a missed call is often a lost job, because the caller simply rings the next firm. Three levels of help:
+
+1. **Missed-call text-back** (simplest): when a call isn't answered, an automatic text goes out: "Sorry we missed you. We're on a job. What can we help with? Reply here or book a call back: [link]." It's cheap, reliable and needs no AI. AI can then classify and draft replies to the responses (lesson 8.6).
+2. **AI voicemail and message-taking:** an AI answers out of hours or when lines are busy, takes the caller's details and reason for calling, and emails or texts a summary to the office.
+3. **Full AI receptionist:** a voice agent that answers, answers FAQs, qualifies the enquiry, books appointments into the diary and transfers urgent calls to a mobile.
+
+**What makes a voice agent safe and acceptable:**
+- It tells callers they're speaking to an AI assistant.
+- There's always a route to a human, and genuine emergencies (gas, water, electrics, security) go straight to a person.
+- It never quotes prices or promises dates it can't confirm.
+- Call recording and transcription are explained in the greeting and covered in the privacy notice (Module 9).
+
+<Callout type="trades">
+Picture an electrician up a ladder with a ringing phone. Missed-call text-back is the "leave a note on the door" of phone handling: cheap, polite, and it keeps the customer from ringing the next firm while you finish the job.
+</Callout>
+
+### Meeting note-takers
+
+AI note-takers join video calls (or record in-person meetings on a phone), transcribe them, and produce a summary with action items. For your own consultancy, they're invaluable in discovery meetings (Module 5). For clients, they turn site meetings, team briefings and client calls into tidy records.
+
+- **Built-in options:** Teams (with Copilot) and Google Meet ("Take notes for me") produce recaps inside the platform the business already uses.
+- **Standalone tools:** Fathom (generous free plan), Otter, Fireflies, Granola and others. They work across Zoom, Teams and Meet, and some record in-person meetings.
+
+**The rules:** always tell people the meeting is being recorded and transcribed, and why. Get agreement, especially from customers. Check where recordings are stored and how long they're kept, and **check the action items**, because summaries can miss nuance or attribute comments to the wrong person.
+
+## Worked example: Doyle & Daughter Plumbing
+
+*Fictional business; figures are an illustrative example.*
+
+**Doyle & Daughter Plumbing** in Bolton has three engineers and no office staff. The owner, Ciara Doyle, kept a rough log for two weeks: about 35 calls a week, of which about 12 were missed because she was on a job. Fewer than half of those callers left a voicemail.
+
+**The build (in stages):**
+1. **Week 1: missed-call text-back** through the firm's business phone app. Every missed call got a text within a minute, with a link to a short enquiry form.
+2. **Week 3: AI after-hours message-taking.** From 6pm to 8am, an AI receptionist answers, says it's an AI assistant, takes the caller's name, address, problem and urgency, texts Ciara a summary, and puts anyone reporting a **gas smell** straight through to the gas emergency line message and to Ciara's mobile.
+3. Ciara reviews each morning's summaries and calls back by 9am.
+
+**Outcome (illustrative):** of the roughly 12 missed calls a week, about 8 now reply to the text or leave details with the AI. If even 2 a month become jobs worth around £350 each, that's about £700 a month in work that previously went elsewhere, against running costs of roughly £60–£100 a month.
+
+## Tools
+
+<Callout type="changes" title="Changes fast: checked 3 December 2026">
+This market moves very quickly: new AI receptionist products launch constantly and prices often depend on call volume or minutes. Many prices are in US dollars. Check the provider's current pricing and UK availability, and test with real calls before recommending.
+</Callout>
+
+| Category | Example tools | Approximate UK cost 🔄 |
+|---|---|---|
+| **Website AI chatbots** | Tidio (Lyro), Intercom (Fin), HubSpot customer agent, website-builder chat widgets | Tidio Lyro from about US$33–39/month for 50 conversations; Fin about US$0.99 per resolution plus Intercom seats; HubSpot agent about US$0.50 per resolution on paid Service Hub plans |
+| **AI receptionists (UK-focused)** | Many UK providers aimed at trades and service businesses, plus offerings from hosting and telecoms firms | Commonly about £39–£99/month for basic plans; managed or higher-volume plans about £100–£250/month |
+| **Missed-call text-back** | Features in business phone apps (VoIP systems), CRMs and job-management tools | Often included, or about £10–£30/month |
+| **Meeting note-takers** | Fathom, Otter, Fireflies, Granola; Teams Copilot; Google Meet notes | Fathom has a generous free plan; paid tools about US$10–20/user/month; built-in options come with Copilot or Workspace plans |
+
+## Hands-on exercise
+
+<Exercise minutes={9} title="Test a chatbot and design a missed-call text">
+
+1. **Mystery-shop a chatbot (4 minutes).** Find a business website with a chat widget (estate agents, broadband providers and retailers often have one). Ask it: (a) a normal question, (b) a price question, and (c) "Can I speak to a person?" Note how it handles each.
+2. **Write a missed-call text (3 minutes)** for a trades business you know. Keep it under 300 characters, warm, with a clear next step. Ask an AI assistant to tighten it:
+
+<PromptBox text={"Write three versions of an automatic text message sent when a small plumbing firm misses a call. Under 300 characters each, warm and professional, UK spelling. Include: a short apology, that we're on a job, an invitation to reply with what they need, a booking link shown as [LINK], and that for a gas smell they should call the National Gas Emergency number 0800 111 999."} />
+
+3. **Write a two-line AI disclosure (2 minutes)** an AI receptionist would say at the start of a call.
+
+**Expected result:** notes on how the chatbot handled the three questions (good chatbots offer a human and avoid inventing prices), one missed-call text you'd be happy to send, and a short disclosure such as: *"Hello, you've reached Doyle & Daughter Plumbing. I'm the firm's AI assistant: I can take your details and Ciara will call you back first thing. If you smell gas, please hang up and call 0800 111 999."*
+
+</Exercise>
+
+## Common mistakes
+
+1. **Letting a chatbot answer from general knowledge.** Ground it in the business's approved information only, or it will make things up.
+2. **No route to a human.** Every chatbot and voice agent must hand over to a person when asked or unsure.
+3. **Hiding that it's AI.** Callers and website visitors should know. It's honest, and it protects the client's reputation.
+4. **Starting with a full AI receptionist.** Missed-call text-back is cheaper, simpler and often catches most of the value. Add voice AI later.
+5. **Recording meetings without telling people.** Always announce and explain it, and check where recordings are stored.
+
+## Key takeaways
+
+- **AI chatbots** must be **grounded** in approved business information, avoid prices and promises, and hand over to humans. The business is responsible for what they say.
+- For trades, **missed-call text-back** is often the best first phone fix; AI receptionists build on it.
+- Voice agents must **disclose they're AI**, route emergencies to people, and never trap callers.
+- **Meeting note-takers** save hours, but need consent, sensible storage and a check of the action items.

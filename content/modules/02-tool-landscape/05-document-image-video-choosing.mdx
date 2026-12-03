@@ -1,0 +1,122 @@
+---
+title: "Document AI, image and video tools, and choosing the right tool"
+module: 2
+lesson: "2.5"
+minutes: 8
+objectives:
+  - Describe what document AI tools do and when a general assistant is enough
+  - Use image and video tools responsibly for small-business marketing
+  - Apply a simple decision tree to choose the right category of tool for a problem
+lastChecked: 2026-12-03
+quiz: l02-05
+---
+
+## Why this matters
+
+By now you've met dozens of tools. Clients don't want a tour of them all; they want you to pick the right one. This lesson covers the last two categories, document AI and creative tools, then gives you a decision tree that works for any request, so you can answer "What should we use?" confidently and consistently.
+
+## Core explanation
+
+### Document AI
+
+**Document AI** pulls structured data out of documents: invoices, receipts, delivery notes, timesheets, certificates and forms. There are three levels:
+
+1. **A general AI assistant** (ChatGPT, Claude, Gemini, Copilot): upload a PDF or photo and ask for a table. Great for occasional, varied documents, and for testing an idea before building anything.
+2. **Specialist receipt and invoice tools** (Dext, Hubdoc, AutoEntry and similar): built for bookkeeping. Staff forward or photograph bills, and the tool extracts supplier, date, VAT and total, then publishes them to Xero, QuickBooks or Sage. Reliable, auditable and familiar to accountants.
+3. **An automation with an AI step** (Make or Zapier plus an AI model): for documents the specialist tools don't cover, such as delivery notes into a job-costing sheet or certificates into a compliance tracker. Lesson 8.7 builds one.
+
+<Callout type="tip">
+If the documents are **receipts and supplier bills heading to the accounts**, check with the client's bookkeeper or accountant first. They often already use Dext, Hubdoc or AutoEntry and may prefer the client joins the same system rather than a custom build.
+</Callout>
+
+Whatever the level, the rule from lesson 1.4 applies: **check totals and anything unclear**, and have the AI mark uncertain values rather than guess.
+
+### Image and video tools
+
+**Image generation and editing** (ChatGPT, Gemini, Canva, Adobe Firefly, Midjourney) is useful for:
+- social media graphics, adverts and leaflet layouts
+- removing backgrounds, tidying photos of finished work and resizing them for each platform
+- concept visuals, clearly labelled as concepts, such as "how your garden room could look"
+
+**Video tools** (CapCut, Canva and others) are most useful for *editing real footage*: auto-captions, trimming, adding music and branding, and cutting a 2-minute walkthrough into 20-second clips. **Video generation** (creating clips from text) is improving fast but is still hit-and-miss for business use (lesson 1.4).
+
+<Callout type="warning">
+Never present AI-generated images as photos of a client's real work, staff or premises. It misleads customers and risks breaching UK advertising rules (the CAP Code, enforced by the ASA). Also check the tool's terms for commercial use, and don't generate images of real people without permission.
+</Callout>
+
+### The decision tree
+
+When a client describes a problem, work through these questions in order:
+
+```mermaid
+flowchart TB
+  S["Client problem"] --> Q1["Step 1: one-off or occasional,<br/>for one person?<br/>YES → general AI assistant<br/>plus a good prompt (Module 3)"]
+  Q1 -->|"No: it repeats"| Q2["Step 2: does software they already<br/>pay for have a feature for it?<br/>YES → switch on built-in AI (lesson 2.2)"]
+  Q2 -->|"No"| Q3["Step 3: is there a proven specialist<br/>tool for exactly this job?<br/>YES → specialist tool<br/>(Dext, receptionist, note-taker...)"]
+  Q3 -->|"No, or it crosses<br/>several tools"| R4["Step 4: custom automation<br/>with AI steps (Modules 4 and 8)"]
+  R4 --> C["Whatever the answer: traffic-light check<br/>of data, risk and human review<br/>(lesson 1.3, Module 9)"]
+```
+
+The order matters. It moves from **cheapest and simplest** to **most custom**. A custom build is the right answer only when the simpler options don't fit, and clients respect a consultant who says "you don't need me for this one".
+
+<Callout type="money">
+The decision tree also protects your margin. Custom builds take the most time to maintain. Steering simple needs to built-in features or proven tools frees your time for the builds that genuinely need you, and that clients will pay properly for.
+</Callout>
+
+## Worked example: Sutton Joinery
+
+*Fictional business; figures are an illustrative example.*
+
+**Sutton Joinery** in Norwich (ten staff) makes bespoke staircases and fitted furniture. In discovery, the owner, Tom Sutton, listed five wishes. The consultant ran each through the decision tree:
+
+| Wish | Decision | Answer |
+|---|---|---|
+| "Write the occasional tricky letter to a customer" | One-off → general assistant | Claude Team seat with a tone-of-voice Project |
+| "Stop typing supplier bills into Xero" | Repeats → specialist tool | Dext, as their accountant already used it |
+| "Make our Instagram look professional" | Repeats → built-in | Canva (already paid for) with brand kit and AI resizing; real photos only |
+| "Record the weekly production meeting" | Repeats → built-in | Teams recap with Copilot for the production manager |
+| "Turn timber delivery notes into job costs" | Crosses tools, no specialist tool | Custom Make automation with an AI extraction step |
+
+**Outcome (illustrative):** only one of the five needed a custom build. Tom appreciated the honesty. The four quick recommendations were delivered in a half-day session, and the delivery-note build became a £1,200 fixed-price project.
+
+## Tools
+
+<Callout type="changes" title="Changes fast: checked 3 December 2026">
+Creative AI tools release new features monthly, and specialist document tools adjust their plans and per-document pricing often. Some prices are in US dollars. Check current pricing and commercial-use terms.
+</Callout>
+
+| Category | Example tools | Approximate UK cost 🔄 |
+|---|---|---|
+| **Receipt and bill capture** | Dext, Hubdoc (included with Xero), AutoEntry | Dext entry plans roughly £24–£30/month; Hubdoc included with Xero; AutoEntry priced per document |
+| **Ad-hoc document extraction** | ChatGPT, Claude, Gemini, Copilot | Included in assistant plans |
+| **Custom extraction builds** | Make or Zapier plus an AI model step | Platform plan plus small AI usage fees |
+| **Design and images** | Canva (AI features), Adobe Firefly, ChatGPT and Gemini image generation, Midjourney | Canva Pro about £10–13/month per person; Firefly and Midjourney from about US$10/month |
+| **Video editing** | CapCut, Canva, Descript | Free tiers; paid plans about £8–£25/month |
+
+## Hands-on exercise
+
+<Exercise minutes={8} title="Run the decision tree on five wishes">
+
+1. **List five wishes (2 minutes).** Use the business you audited in lesson 2.2, or invent a typical trades firm. Write five things the owner might say they want help with.
+2. **Run the tree (4 minutes).** For each one, answer the decision-tree questions and record the category: assistant, built-in, specialist or custom.
+3. **Check with AI (2 minutes):**
+
+<PromptBox text={"I'm advising a small UK [type of business]. For each of these five needs, recommend whether a general AI assistant, a built-in feature of common small-business software, a proven specialist tool, or a custom automation is the best fit, and name an example tool. Explain each choice in one line, and say what you'd check before recommending it.\n\n1. ...\n2. ...\n3. ...\n4. ...\n5. ..."} />
+
+**Expected result:** a five-row table like the Sutton Joinery one, with usually only one or two needs landing on "custom automation". Compare the AI's answers with yours. Where you disagree, decide who is right and why, and check any named tool's current pricing on its own website.
+
+</Exercise>
+
+## Common mistakes
+
+1. **Jumping straight to a custom build.** Work through the decision tree from simplest to most custom.
+2. **Ignoring the accountant.** For receipts and bills, use what the client's bookkeeper already supports.
+3. **Using AI images as "our work".** Real photos for real work; label concepts as concepts.
+4. **Recommending a tool you haven't tested.** Try it on the client's real examples before you put it in a proposal.
+
+## Key takeaways
+
+- **Document AI** ranges from a general assistant (occasional use) to specialist tools (receipts and bills) to custom automations (everything else).
+- Use image and video AI for **marketing graphics and editing real footage**, never as fake evidence of real work.
+- The decision tree runs **assistant → built-in → specialist → custom**: simplest first.
+- Saying "you don't need a build for this" earns trust and protects your margin for the work that does.

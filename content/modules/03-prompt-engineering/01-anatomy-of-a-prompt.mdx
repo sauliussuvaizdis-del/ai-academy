@@ -1,0 +1,143 @@
+---
+title: "Anatomy of a great prompt: role, context, task, format, examples"
+module: 3
+lesson: "3.1"
+minutes: 12
+objectives:
+  - Write prompts using the five building blocks of role, context, task, format and examples
+  - Add constraints that stop the AI inventing facts
+  - Improve a weak prompt by iterating rather than starting again
+  - Explain to a client why prompt quality matters more than which AI they use
+lastChecked: 2026-12-03
+quiz: l03-01
+---
+
+## Why this matters
+
+The same AI gives a generic, forgettable answer to a lazy prompt and a ready-to-send draft to a good one. Prompting is the core skill under every build in this course: every AI step in an automation is a prompt. It's also something you can teach clients in an hour, which makes it one of your easiest paid services.
+
+## Core explanation
+
+### Brief it like a new starter
+
+Imagine giving a job to a capable new starter on their first day. "Write to the customer" gets you something vague. "You're writing for us, a family building firm. This customer wants a rear extension. Reply within 100 words, ask for photos and two survey dates, and don't mention prices" gets you something usable. AI is the same. It knows a lot about the world but **nothing about your business, your customer or what good looks like to you**, unless you tell it.
+
+### The five building blocks
+
+```mermaid
+flowchart TB
+  R["ROLE<br/>Who should it act as?"] --> C["CONTEXT<br/>What does it need to know?"]
+  C --> T["TASK<br/>What exactly should it do?"]
+  T --> F["FORMAT<br/>What should the output look like?"]
+  F --> E["EXAMPLES<br/>What does good look like?"]
+  E --> O["A dependable,<br/>on-brand draft"]
+```
+
+**1. Role.** Tells the AI which expertise and viewpoint to use. *"You are an experienced estimator for a residential building firm"* gets more relevant language and priorities than no role at all. Keep it real and relevant; "world's greatest genius" adds nothing.
+
+**2. Context.** The background it can't guess: who the business is, who the reader is, what has happened so far, what matters, and any facts it must use. **This is the block people skip most, and the one that makes the biggest difference.** Paste in the customer's email, the site notes, the price list extract.
+
+**3. Task.** One clear instruction with a strong verb: *draft, summarise, extract, classify, check, rewrite, compare*. If you need several things, number them. "Make this better" is vague; "Rewrite this to be shorter, warmer and to end with a clear next step" is a task.
+
+**4. Format.** The shape of the output: length, structure (bullets, a table, headings), tone, spelling (UK English), and what to leave out. If the output feeds an automation, specify exact fields (lesson 4.3).
+
+**5. Examples.** One or two samples of what good looks like, such as a previous reply the owner liked. Examples are the most powerful way to get the owner's tone. Showing beats describing.
+
+You won't need all five every time. A quick rewrite might need only a task and format. But for anything a client will reuse, **use all five**.
+
+### Constraints: stopping the AI making things up
+
+From lesson 1.3, you know AI fills gaps with plausible inventions. Add constraints that tell it what to do instead:
+
+- *"Use only the information provided. If something isn't there, write [CHECK] rather than guessing."*
+- *"Don't mention prices, dates or guarantees."*
+- *"If the request is unclear, ask me up to three questions before drafting."*
+- *"List any assumptions you made at the end."*
+
+<Callout type="tip">
+Asking the AI to **ask you questions first** is one of the most useful habits. For bigger tasks such as a method statement or a proposal, end your prompt with: *"Before you start, ask me any questions you need answered to do this well."*
+</Callout>
+
+### Before and after
+
+**Weak prompt:** *"Write a reply to this customer about their bathroom."*
+
+**Strong prompt:**
+
+> **Role:** You're the office manager at Hughes Bathrooms, a family-run bathroom fitter in Cardiff.
+> **Context:** The customer below wants a full bathroom refit. We can survey next Tuesday or Thursday morning. We never quote prices before a survey. Our tone is friendly, straightforward and local.
+> **Task:** Draft a reply that thanks them, asks for three photos of the current bathroom and rough room dimensions, and offers the two survey slots.
+> **Format:** Under 120 words, UK spelling, no bullet points, sign off as "Rhian, Hughes Bathrooms".
+> **Example of our tone:** "Thanks for getting in touch. Sounds like a great project…"
+> **Constraint:** Don't mention prices or timescales.
+> *[customer email pasted here]*
+
+The second takes 60 seconds longer to write, and the draft usually needs little or no editing.
+
+### Iterate, don't restart
+
+The first answer is a first draft, the same as a first site visit. Improve it with specific feedback in the same conversation:
+- "Shorter, and make the opening less formal."
+- "Good, but the customer mentioned their budget is tight; acknowledge that."
+- "Keep paragraph 2 exactly as is; rewrite the rest."
+
+When you've got a version you love, **save the final prompt** (not just the output). That's the start of the prompt library you'll build in lesson 3.4.
+
+<Callout type="trades">
+A prompt is a **specification**. Builders know that a vague spec gets a vague job and a pile of variations. Spend the time on the spec and the job goes right first time.
+</Callout>
+
+## Worked example: Hughes Bathrooms
+
+*Fictional business; figures are an illustrative example.*
+
+**Hughes Bathrooms** in Cardiff gets about 25 enquiries a week. Office manager Rhian Hughes was using ChatGPT with prompts like "reply to this nicely". She edited every draft heavily (about 6 minutes each), because they were generic, too long and sometimes mentioned "competitive prices", which the firm never does before a survey.
+
+A consultant spent an hour with Rhian building one five-block prompt, including two of her best past replies as examples, and the "no prices or timescales" constraint. They tested it on ten real past enquiries and refined it twice.
+
+**Outcome (illustrative):** average editing time fell from about 6 minutes to about 1.5 minutes per reply. On 25 enquiries a week that's roughly **1 hour 50 minutes saved weekly**, around 90 hours a year, from one well-written prompt. The prompt later became the AI step in an automated enquiry-reply build (lesson 8.1).
+
+## Tools
+
+<Callout type="changes" title="Changes fast: checked 3 December 2026">
+All major assistants respond well to the five-block structure. Features like prompt-improvement buttons and saved instructions come and go between versions.
+</Callout>
+
+| Tool | Useful for prompting | Approximate UK cost 🔄 |
+|---|---|---|
+| **ChatGPT, Claude, Gemini, Copilot** | Writing and testing prompts | Free tiers; paid plans about £18–£20/month |
+| **Custom instructions / personal preferences** (in ChatGPT, Claude and Gemini settings) | Standing details used in every chat, such as "UK spelling, plain English" | Included |
+| **Anthropic's prompting guides and OpenAI's prompt engineering guide** | Free official advice on writing prompts for each model | Free |
+| **A notes app or Google Doc** | Saving prompts that work | Free |
+
+## Hands-on exercise
+
+<Exercise minutes={15} title="Rebuild a weak prompt with the five blocks">
+
+1. **Run the weak version (2 minutes).** In any assistant, type: *"Write a message to a customer saying their job will be late."* Save the output.
+2. **Write a five-block version (6 minutes).** Invent a realistic situation: for example, a kitchen fit delayed four days because the worktops arrived damaged. Write a prompt with role, context (including what's being done to fix it), task, format (length, tone, sign-off) and an example of your tone, plus the constraint *"Don't promise a new date unless I've given one."* Use this skeleton if it helps:
+
+<PromptBox text={"Role: You are [role] at [business], a [type] firm in [town].\nContext: [what has happened, who the customer is, what we're doing about it, any facts to use].\nTask: [one clear instruction with a strong verb].\nFormat: [length, structure, tone, UK spelling, sign-off].\nExample of our tone: [paste a short sample].\nConstraints: Use only the information above. If anything is missing, write [CHECK]. [anything to avoid]."} />
+
+3. **Compare and iterate (5 minutes).** Run it, compare with the weak version, then give two rounds of specific feedback to improve it.
+4. **Save it (2 minutes)** in your notes as "Delay notification prompt v1".
+
+**Expected result:** two outputs that differ dramatically. The weak one is generic and may invent a new date or a reason. The strong one names the real cause, apologises appropriately, says what's being done, and stays within your constraints. You also have your first saved, reusable prompt.
+
+</Exercise>
+
+## Common mistakes
+
+1. **Skipping context.** The AI can't know your business, customer or history unless you paste it in.
+2. **Asking for several things at once without numbering them.** Things get missed. Break tasks into numbered steps.
+3. **No format instruction.** You get American spelling, waffle and bullet points nobody asked for.
+4. **Starting a new chat after every bad answer.** Iterate with specific feedback; the AI improves with direction.
+5. **Saving the output but not the prompt.** The prompt is the reusable asset.
+
+## Key takeaways
+
+- Brief AI like a capable new starter: **role, context, task, format, examples**.
+- **Context and examples** make the biggest difference, and are the blocks most often skipped.
+- Add **constraints** ("use only this information", "write [CHECK] if unsure") to stop invented facts.
+- **Iterate** in the same conversation, then **save the prompt** that worked.
+- A prompt is a specification: a good spec gets the job right first time.

@@ -1,0 +1,32 @@
+{ "id": "l02-02", "title": "Lesson 2.2 quiz", "kind": "lesson", "questions": [
+ { "id": "q1", "type": "single", "prompt": "What should you do before recommending any new AI tool to a client?",
+   "options": [
+    { "id": "a", "text": "Audit the software they already pay for and see what AI features it includes", "correct": true, "explanation": "Correct. Built-in features are often free quick wins." },
+    { "id": "b", "text": "Recommend the tool you know best", "correct": false, "explanation": "Fit with the client's stack matters more than your preference." },
+    { "id": "c", "text": "Cancel their existing software", "correct": false, "explanation": "Ripping out working tools is rarely justified." },
+    { "id": "d", "text": "Build a custom automation straight away", "correct": false, "explanation": "Custom builds come after checking what already exists." } ] },
+ { "id": "q2", "type": "single", "prompt": "Why should file permissions be tidied before switching on Microsoft 365 Copilot?",
+   "options": [
+    { "id": "a", "text": "Copilot won't install otherwise", "correct": false, "explanation": "It will install, which is exactly the risk." },
+    { "id": "b", "text": "Copilot can surface anything the user has access to, including files they shouldn't really see", "correct": true, "explanation": "Correct. Copilot respects existing permissions, so poor permissions become visible." },
+    { "id": "c", "text": "It makes Copilot cheaper", "correct": false, "explanation": "Permissions don't affect the price." },
+    { "id": "d", "text": "It isn't necessary", "correct": false, "explanation": "It's an important step, covered again in lesson 9.3." } ] },
+ { "id": "q3", "type": "single", "prompt": "Which built-in feature is often the quickest cash-flow win for a trades business, even though it needs no AI?",
+   "options": [
+    { "id": "a", "text": "AI-generated logos", "correct": false, "explanation": "That's not a cash-flow feature." },
+    { "id": "b", "text": "Automatic invoice reminders in Xero or QuickBooks", "correct": true, "explanation": "Correct. Many firms never switch them on, and ten minutes of set-up can speed up payment." },
+    { "id": "c", "text": "Meeting transcription", "correct": false, "explanation": "Useful, but not directly a cash-flow win." },
+    { "id": "d", "text": "A website chatbot", "correct": false, "explanation": "A chatbot handles enquiries, not payments." } ] },
+ { "id": "q4", "type": "scenario", "scenario": "A client's enquiries arrive by email, are typed into a job system, quoted in Word and invoiced in Xero. Each tool has some AI built in.", "prompt": "Where does a consultant's build add most value?",
+   "options": [
+    { "id": "a", "text": "Inside each tool separately", "correct": false, "explanation": "Built-in AI already covers that reasonably well." },
+    { "id": "b", "text": "In the joins between the tools, where information is retyped and delayed", "correct": true, "explanation": "Correct. Built-in AI works within one tool, and automations connect the whole journey." },
+    { "id": "c", "text": "Nowhere: built-in AI covers everything", "correct": false, "explanation": "It doesn't cover the handoffs between tools." },
+    { "id": "d", "text": "Replacing all four tools with one", "correct": false, "explanation": "That's expensive and disruptive, and rarely needed." } ] },
+ { "id": "q5", "type": "multi", "prompt": "Before promising a client a built-in AI feature, what should you check? Choose all that apply.",
+   "options": [
+    { "id": "a", "text": "That it's included in their exact plan", "correct": true, "explanation": "Yes. Features often sit on higher tiers." },
+    { "id": "b", "text": "That it's live in the UK, not just announced or in a US beta", "correct": true, "explanation": "Yes. Rollouts vary by region." },
+    { "id": "c", "text": "Whether it costs extra", "correct": true, "explanation": "Yes. Some are add-ons or charged per use." },
+    { "id": "d", "text": "Nothing: built-in means it's always available", "correct": false, "explanation": "Plans, regions and beta status all vary." } ] }
+]}
