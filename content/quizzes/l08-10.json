@@ -1,0 +1,162 @@
+{
+ "id": "l08-10",
+ "title": "Lesson 8.10 quiz",
+ "kind": "lesson",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "Why bundle a website refresh with AI builds?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The refresh opens the door and the enquiry form is the natural place to add AI",
+     "correct": true,
+     "explanation": "Correct: the refresh opens the door and the enquiry form is the natural place to add AI."
+    },
+    {
+     "id": "b",
+     "text": "Websites are the only thing that matters",
+     "correct": false,
+     "explanation": "The AI builds add the ongoing value."
+    },
+    {
+     "id": "c",
+     "text": "To make the project bigger for its own sake",
+     "correct": false,
+     "explanation": "Value, not size, is the point."
+    },
+    {
+     "id": "d",
+     "text": "Because AI needs a website",
+     "correct": false,
+     "explanation": "Not always, but it's a natural fit."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "Whose account should the website live on?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The client's own account and domain",
+     "correct": true,
+     "explanation": "Correct. Builds trust."
+    },
+    {
+     "id": "b",
+     "text": "Yours, so they can't leave",
+     "correct": false,
+     "explanation": "Erodes trust."
+    },
+    {
+     "id": "c",
+     "text": "A friend's",
+     "correct": false,
+     "explanation": "Not appropriate."
+    },
+    {
+     "id": "d",
+     "text": "Nobody's",
+     "correct": false,
+     "explanation": "It needs an owner."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "single",
+   "prompt": "What legal item must the refreshed site include for enquiry data?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A privacy notice that covers how enquiry data, including AI processing, is used",
+     "correct": true,
+     "explanation": "Correct: a privacy notice that covers how enquiry data, including AI processing, is used."
+    },
+    {
+     "id": "b",
+     "text": "A planning certificate",
+     "correct": false,
+     "explanation": "Not relevant."
+    },
+    {
+     "id": "c",
+     "text": "A VAT return",
+     "correct": false,
+     "explanation": "Not relevant."
+    },
+    {
+     "id": "d",
+     "text": "Nothing",
+     "correct": false,
+     "explanation": "UK GDPR requires transparency."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "multi",
+   "prompt": "What's in the Growth tier? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Website refresh",
+     "correct": true,
+     "explanation": "Yes: website refresh belongs here."
+    },
+    {
+     "id": "b",
+     "text": "Enquiry auto-responder and text-back",
+     "correct": true,
+     "explanation": "Yes: enquiry auto-responder and text-back belongs here."
+    },
+    {
+     "id": "c",
+     "text": "Follow-ups, review requests and weekly report",
+     "correct": true,
+     "explanation": "Yes: follow-ups, review requests and weekly report belongs here."
+    },
+    {
+     "id": "d",
+     "text": "A full ERP system",
+     "correct": false,
+     "explanation": "No. Far beyond scope."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "single",
+   "prompt": "Where does most of your long-term income from this package come from?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Monthly support and later improvements",
+     "correct": true,
+     "explanation": "Correct: monthly support and later improvements."
+    },
+    {
+     "id": "b",
+     "text": "Holding the site hostage",
+     "correct": false,
+     "explanation": "Unethical and bad for referrals."
+    },
+    {
+     "id": "c",
+     "text": "Charging for every email",
+     "correct": false,
+     "explanation": "Not the model."
+    },
+    {
+     "id": "d",
+     "text": "Selling the client's data",
+     "correct": false,
+     "explanation": "Unlawful and unethical."
+    }
+   ]
+  }
+ ]
+}

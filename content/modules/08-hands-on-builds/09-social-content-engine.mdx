@@ -1,0 +1,79 @@
+---
+title: "Social media content engine with approval workflow"
+module: 8
+lesson: "8.9"
+minutes: 5
+objectives:
+  - Build a workflow that turns job photos and notes into draft social posts for approval
+  - Keep content honest, consented and in the owner's voice
+lastChecked: 2026-12-03
+quiz: l08-09
+---
+
+## Why this matters
+
+Owners know they should post their work but never find the time. This build turns what they already do (taking photos of finished jobs) into a steady stream of approved posts, with almost no extra effort.
+
+## Core explanation
+
+```mermaid
+flowchart TB
+  A["Owner drops job photos<br/>+ 1-line note into a<br/>shared folder or form"] --> B["AI drafts caption<br/>in the owner's voice<br/>+ hashtags + location"]
+  B --> C["Draft row in a content<br/>sheet: photo, caption,<br/>status = Draft"]
+  C --> D["Owner approves or<br/>edits on phone"]
+  D --> E["Approved posts scheduled<br/>(Meta Business Suite<br/>or Buffer)"]
+```
+
+**Rules for honest content:**
+- Only **real photos of the firm's own work**. No AI-generated "finished jobs".
+- **Customer consent** for photos of their home, and no house numbers, faces or car registrations without permission.
+- Captions describe **what was actually done** (from the owner's note), never invented features or claims.
+- **Nothing posts without approval.**
+
+<PromptBox text={"Write an Instagram and Facebook caption for [Firm], a [trade] business in [area]. Use the owner's voice from these examples: [2–3 past posts]. Based ONLY on this note: [owner's note]. 60–100 words, one specific detail about the job, a light call to action ('Planning something similar? Message us'), 3–5 local and trade hashtags. No exaggeration, no claims not in the note, no emojis beyond two."} />
+
+<Checklist id="l8-9-build" title="Social content engine build steps" items={["Agree posting frequency (e.g. two posts a week) and the photo consent process", "Create the upload folder or form (photos plus a one-line note)", "Create the content sheet: date, photos link, note, caption, status", "Make scenario: new upload triggers the AI caption step and adds a Draft row", "Owner approves by changing status to Approved (or edits the caption)", "Approved rows are scheduled via Meta Business Suite or Buffer (manually or by connector)", "Test with five past jobs and get the owner's feedback on voice", "Document and hand over"]} />
+
+**Test plan:** five past jobs; the owner rates each caption "post as is", "small edit" or "rewrite". Aim for at least four of five needing no more than a small edit.
+
+**Cost (illustrative):** Meta Business Suite is free; Buffer has a free tier and paid plans from a few pounds per channel; AI costs are pennies. Build: 3–5 hours, about £250–£400.
+
+## Worked example: Oakwood Joinery
+
+*Fictional business; all figures are an illustrative example.*
+
+**Oakwood Joinery** in Exeter posted about once every two months. After this build, the owner, Will Hart, drops photos from the van at the end of each job. He now posts twice a week and spends about 10 minutes a week approving posts. Two enquiries a month now mention "saw your post".
+
+## Tools
+
+<Callout type="changes" title="Changes fast: checked 3 December 2026">
+Social scheduling tools change plans and limits often. Meta Business Suite remains free for Facebook and Instagram scheduling at the time of checking.
+</Callout>
+
+| Tool | Role | Approximate UK cost 🔄 |
+|---|---|---|
+| **Meta Business Suite** | Schedule Facebook and Instagram posts | Free |
+| **Buffer** | Multi-platform scheduling | Free tier; paid from a few pounds per channel per month |
+| **Make + AI step** | Caption drafting | Within existing plan; pence per post |
+
+## Hands-on exercise
+
+<Exercise minutes={10} title="Draft a week of posts">
+
+Take three photos of anything you've made or fixed (or use example job photos you're allowed to use). Write a one-line note for each and run the caption prompt.
+
+**Expected result:** three captions that describe only what's in your notes, sound like a real tradesperson, and include a light call to action and local hashtags.
+
+</Exercise>
+
+## Common mistakes
+
+1. **Posting without approval.**
+2. **Using AI-generated images as real work.**
+3. **No photo consent** from customers.
+
+## Key takeaways
+
+- The engine turns **job photos and a one-line note** into approved posts.
+- **Real work, real consent, real claims**, with **approval before posting**.
+- Ten minutes a week of approvals can keep a firm **visibly active online**.

@@ -1,0 +1,113 @@
+---
+title: "Document extraction into a spreadsheet"
+module: 8
+lesson: "8.7"
+minutes: 8
+objectives:
+  - Build an automation that extracts fields from invoices and delivery notes into a spreadsheet
+  - Design a fixed output schema and validation checks
+  - Route low-confidence or mismatched documents to a person
+lastChecked: 2026-12-03
+quiz: l08-07
+---
+
+## Why this matters
+
+Supplier invoices, delivery notes, timesheets and certificates arrive as PDFs and photos, and someone types the details into a spreadsheet or accounts package. It's slow, boring and error-prone. AI can now read these documents reliably enough to do the first pass, with a person checking the exceptions.
+
+## Core explanation
+
+### What it does
+
+```mermaid
+flowchart TB
+  A["Invoice or delivery note<br/>emailed or photographed"] --> B["Saved to a Drive or<br/>OneDrive folder"]
+  B --> C["Make: new file"]
+  C --> D["AI vision step:<br/>extract fields into<br/>fixed JSON schema"]
+  D --> E["Validation checks:<br/>totals add up? supplier<br/>known? job number valid?"]
+  E --> F["Row added to the<br/>spreadsheet: OK, or<br/>flagged 'Check' with<br/>the reason"]
+  F --> H["Person reviews<br/>flagged rows only"]
+```
+
+### Design the schema first
+
+Agree exactly which fields the client needs. For a builder's supplier invoices, for example:
+
+`supplier`, `invoice_number`, `invoice_date` (DD/MM/YYYY), `job_reference`, `net`, `vat`, `gross`, `line_items` (description, quantity, unit price), `due_date`.
+
+Tell the AI to return `null` for any field it can't read, never to guess.
+
+<PromptBox text={"Extract data from this supplier invoice. Return ONLY JSON matching this schema: {\"supplier\": string, \"invoice_number\": string, \"invoice_date\": \"DD/MM/YYYY\", \"job_reference\": string or null, \"net\": number, \"vat\": number, \"gross\": number, \"due_date\": \"DD/MM/YYYY\" or null, \"line_items\": [{\"description\": string, \"quantity\": number, \"unit_price\": number}]}. Use null for anything you can't read clearly. Do not guess. Amounts in pounds as plain numbers."} />
+
+### Validation: the part that makes it trustworthy
+
+AI extraction is good but not perfect, especially with poor photos. Add simple checks after the AI step:
+- **Arithmetic:** does net + VAT equal gross (within 1p)? Do the line items add up to net?
+- **Known supplier:** is the supplier on the client's list?
+- **Duplicate:** has this invoice number from this supplier already been logged?
+- **Missing fields:** any `null` in a required field?
+
+Anything that fails goes into the sheet with a **"Check"** flag and the reason. A person reviews only those rows.
+
+<Callout type="tip">
+Many accounting tools already extract invoices (Dext, Hubdoc, AutoEntry, and features in Xero, QuickBooks and Sage). If the goal is getting bills into the accounts, check those first. Build custom extraction when the client needs data the accounts tools don't capture, such as job references, delivery note quantities or certificate details.
+</Callout>
+
+### Build checklist
+
+<Checklist id="l8-7-build" title="Document extraction build steps" items={["Agree the fields, formats and the list of known suppliers", "Create the input folder and the output spreadsheet with matching columns plus Status and Reason", "Make scenario: watch the folder for new files", "Add the AI vision/document step with the schema prompt", "Parse the JSON and run the validation checks", "Add the row; set Status to OK or Check with the reason", "Move the processed file to a 'Done' folder to prevent reprocessing", "Add an error handler: unreadable files are flagged, not skipped", "Run the test set and measure accuracy", "Document the scenario and the review routine"]} />
+
+### Test plan
+
+Use 20 real past documents (with the client's permission): clean PDFs, phone photos, a skewed photo, a multi-page invoice, a credit note and a duplicate. Compare each extracted field to the real values. Aim for: required fields correct on at least 90% of clean PDFs; every error caught by validation or flagged; the duplicate flagged; the credit note recognised (negative or flagged).
+
+### Cost and handover
+
+*Illustrative example.* AI vision extraction for 200 documents a month typically costs a few pounds in API usage, plus the Make plan. Build: 6–10 hours, about £600–£900. Hand over the review routine (who checks "Check" rows, and when), how to add a new supplier, and the accuracy you measured.
+
+## Worked example: Northside Builders' Merchants
+
+*Fictional business; all figures are an illustrative example.*
+
+**Northside** is an independent merchant in Sheffield whose yard team photographs about 300 supplier delivery notes a month. The office then typed quantities into a stock spreadsheet, taking around 12 hours a month and causing frequent stock errors.
+
+The consultant built this extraction with delivery-note fields (supplier, date, product code, description, quantity) and a check against the product code list. In testing, accuracy on clean photos was high, but dark photos caused misreads; the yard team was given a 30-second photo guide (flat, well lit, whole page).
+
+**Outcome (illustrative):** office time fell from about 12 to 3 hours a month (checking flagged rows only), and stock discrepancies dropped.
+
+## Tools
+
+<Callout type="changes" title="Changes fast: checked 3 December 2026">
+Document AI capabilities and prices improve quickly. Check whether the client's accounting software already includes extraction before building.
+</Callout>
+
+| Tool | Role | Approximate UK cost 🔄 |
+|---|---|---|
+| **Make or Zapier** | Folder watch, validation, spreadsheet | About £9–£24/month |
+| **AI with vision (OpenAI, Anthropic, Google)** | Reads the documents | Pay-as-you-go; typically pence per document |
+| **Dext, Hubdoc, AutoEntry** | Off-the-shelf invoice extraction into accounts | About £20–£50/month, or included with some accounting plans |
+| **Google Sheets or Excel** | Output | Existing |
+
+## Hands-on exercise
+
+<Exercise minutes={15} title="Test extraction and validation by hand">
+
+Find three invoices or receipts (your own, or sample invoices from the internet). Photograph one badly on purpose. Paste each into an AI assistant with the schema prompt, then check: do the numbers add up? Are any fields null?
+
+**Expected result:** three JSON results. The clean ones should be accurate; the bad photo should show nulls or errors that your validation checks (arithmetic, missing fields) would catch. Write down which check caught each problem.
+
+</Exercise>
+
+## Common mistakes
+
+1. **No validation.** Without checks, errors flow silently into the accounts.
+2. **Letting the AI guess unreadable values.** Require `null` instead.
+3. **Reprocessing the same file.** Move processed files to a Done folder.
+4. **Building what the accounts software already does.** Check first.
+
+## Key takeaways
+
+- Extraction = **fixed schema + AI reading + validation + human review of exceptions**.
+- **Validation checks** (arithmetic, known supplier, duplicates, missing fields) make it trustworthy.
+- The AI must return **null rather than guess**.
+- Check **existing extraction tools** before building a custom one.

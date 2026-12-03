@@ -1,0 +1,163 @@
+{
+ "id": "l08-07",
+ "title": "Lesson 8.7 quiz",
+ "kind": "lesson",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "What should the AI return for a field it can't read clearly?",
+   "options": [
+    {
+     "id": "a",
+     "text": "null",
+     "correct": true,
+     "explanation": "Correct. Never guess."
+    },
+    {
+     "id": "b",
+     "text": "Its best guess",
+     "correct": false,
+     "explanation": "Guesses create silent errors."
+    },
+    {
+     "id": "c",
+     "text": "Zero",
+     "correct": false,
+     "explanation": "Zero looks like a real value."
+    },
+    {
+     "id": "d",
+     "text": "The previous invoice's value",
+     "correct": false,
+     "explanation": "Wrong data."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "multi",
+   "prompt": "Which are useful validation checks? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Net + VAT equals gross",
+     "correct": true,
+     "explanation": "Yes. Arithmetic check."
+    },
+    {
+     "id": "b",
+     "text": "Supplier is on the known list",
+     "correct": true,
+     "explanation": "Yes. Catches misreads and fraud."
+    },
+    {
+     "id": "c",
+     "text": "Invoice number not already logged",
+     "correct": true,
+     "explanation": "Yes. Duplicate check."
+    },
+    {
+     "id": "d",
+     "text": "The invoice looks nice",
+     "correct": false,
+     "explanation": "Not a check."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "single",
+   "prompt": "What happens to documents that fail validation?",
+   "options": [
+    {
+     "id": "a",
+     "text": "They're added with a Check flag and the reason, for a person to review",
+     "correct": true,
+     "explanation": "Correct: they're added with a Check flag and the reason, for a person to review."
+    },
+    {
+     "id": "b",
+     "text": "They're deleted",
+     "correct": false,
+     "explanation": "Never lose documents."
+    },
+    {
+     "id": "c",
+     "text": "They're ignored",
+     "correct": false,
+     "explanation": "Errors must be visible."
+    },
+    {
+     "id": "d",
+     "text": "They're sent to the supplier",
+     "correct": false,
+     "explanation": "Not appropriate."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "single",
+   "prompt": "Before building custom invoice extraction, what should you check?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Whether the client's accounting tools (Dext, Hubdoc, Xero, QuickBooks) already do it",
+     "correct": true,
+     "explanation": "Correct: whether the client's accounting tools (Dext, Hubdoc, Xero, QuickBooks) already do it."
+    },
+    {
+     "id": "b",
+     "text": "The supplier's website",
+     "correct": false,
+     "explanation": "Not the first check."
+    },
+    {
+     "id": "c",
+     "text": "The weather",
+     "correct": false,
+     "explanation": "Not relevant."
+    },
+    {
+     "id": "d",
+     "text": "Nothing",
+     "correct": false,
+     "explanation": "Always check existing tools."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "scenario",
+   "scenario": "Dark yard photos of delivery notes cause misreads.",
+   "prompt": "What's the best fix?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A short photo guide for staff (flat, well lit, whole page) plus validation flags",
+     "correct": true,
+     "explanation": "Correct. Fix the input and keep the checks."
+    },
+    {
+     "id": "b",
+     "text": "Accept the errors",
+     "correct": false,
+     "explanation": "They affect stock."
+    },
+    {
+     "id": "c",
+     "text": "Stop using photos",
+     "correct": false,
+     "explanation": "Photos work when taken well."
+    },
+    {
+     "id": "d",
+     "text": "Use a bigger AI model only",
+     "correct": false,
+     "explanation": "Better input is the main fix."
+    }
+   ]
+  }
+ ]
+}

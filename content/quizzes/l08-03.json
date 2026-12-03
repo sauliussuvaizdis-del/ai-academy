@@ -1,0 +1,163 @@
+{
+ "id": "l08-03",
+ "title": "Lesson 8.3 quiz",
+ "kind": "lesson",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "What's the most important part of a quote follow-up sequence?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Stop conditions so customers who reply or accept aren't chased",
+     "correct": true,
+     "explanation": "Correct: stop conditions so customers who reply or accept aren't chased."
+    },
+    {
+     "id": "b",
+     "text": "Sending as many messages as possible",
+     "correct": false,
+     "explanation": "That annoys customers."
+    },
+    {
+     "id": "c",
+     "text": "Using AI for every message",
+     "correct": false,
+     "explanation": "Templates are usually fine."
+    },
+    {
+     "id": "d",
+     "text": "Sending at midnight",
+     "correct": false,
+     "explanation": "Timing should be sensible."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "Who should receive a review request?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Every customer whose job is complete",
+     "correct": true,
+     "explanation": "Correct. No gating."
+    },
+    {
+     "id": "b",
+     "text": "Only customers who seemed happy",
+     "correct": false,
+     "explanation": "That's review gating."
+    },
+    {
+     "id": "c",
+     "text": "Only customers who paid early",
+     "correct": false,
+     "explanation": "Still selective."
+    },
+    {
+     "id": "d",
+     "text": "Nobody: reviews should be written by staff",
+     "correct": false,
+     "explanation": "That would be fake reviews, which are banned."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "single",
+   "prompt": "Which UK law bans fake and concealed incentivised reviews?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The Digital Markets, Competition and Consumers Act 2024",
+     "correct": true,
+     "explanation": "Correct, in force since April 2025."
+    },
+    {
+     "id": "b",
+     "text": "The Highways Act",
+     "correct": false,
+     "explanation": "Not relevant."
+    },
+    {
+     "id": "c",
+     "text": "The Building Safety Act",
+     "correct": false,
+     "explanation": "Not about reviews."
+    },
+    {
+     "id": "d",
+     "text": "No law covers this",
+     "correct": false,
+     "explanation": "The DMCC Act does."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "scenario",
+   "scenario": "A customer accepted on day 5 but still received the day-10 'just checking in' email.",
+   "prompt": "What went wrong?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The status wasn't updated or the stop check wasn't run before sending",
+     "correct": true,
+     "explanation": "Correct. Fix the stop condition and the habit."
+    },
+    {
+     "id": "b",
+     "text": "The email was too short",
+     "correct": false,
+     "explanation": "Length wasn't the problem."
+    },
+    {
+     "id": "c",
+     "text": "AI wrote it badly",
+     "correct": false,
+     "explanation": "The issue was timing logic."
+    },
+    {
+     "id": "d",
+     "text": "Nothing",
+     "correct": false,
+     "explanation": "It's a clear failure."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "single",
+   "prompt": "If the client's job app already has quote reminders, what should you do?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Use the built-in feature instead of building a separate sequence",
+     "correct": true,
+     "explanation": "Correct: use the built-in feature instead of building a separate sequence."
+    },
+    {
+     "id": "b",
+     "text": "Build a duplicate anyway",
+     "correct": false,
+     "explanation": "Duplicates cause double messages."
+    },
+    {
+     "id": "c",
+     "text": "Cancel the job app",
+     "correct": false,
+     "explanation": "Unnecessary."
+    },
+    {
+     "id": "d",
+     "text": "Ignore follow-ups",
+     "correct": false,
+     "explanation": "They're valuable."
+    }
+   ]
+  }
+ ]
+}

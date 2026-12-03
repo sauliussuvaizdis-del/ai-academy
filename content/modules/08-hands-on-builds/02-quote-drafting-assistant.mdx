@@ -1,0 +1,129 @@
+---
+title: "Quote drafting assistant from site notes or voice memos"
+module: 8
+lesson: "8.2"
+minutes: 10
+objectives:
+  - Build a quote assistant that turns voice memos or site notes into a structured draft scope and quote
+  - Keep pricing tied to the client's own price list, with clear [CHECK] markers
+  - Test accuracy against real past quotes
+  - Hand over a tool the owner can use from their phone
+lastChecked: 2026-12-03
+quiz: l08-02
+---
+
+## Why this matters
+
+Quotes are where trades owners lose their evenings and, often, the job. A quote that arrives in one day instead of six looks more professional and is more likely to be accepted. This build gives the owner a quick, consistent first draft in their own wording, while keeping every price under their control.
+
+## Core explanation
+
+### Two ways to build it
+
+**Option A: Assistant only (simplest, about 3–5 hours).** A Claude Project or custom GPT loaded with the firm's price list, scope templates, standard inclusions and exclusions, and three good past quotes. The owner records a voice memo or pastes notes into the app on their phone and gets a structured draft back.
+
+**Option B: Automated pipeline (about 8–12 hours).** The owner records a voice memo or fills a short site-visit form on their phone. An automation transcribes it, drafts the scope and line items, looks up prices from the price-list sheet, and creates a draft quote document (Google Doc or a draft quote in the job-management app) for review.
+
+Start with Option A. Move to B when the firm quotes often enough to justify it (roughly 15+ quotes a month).
+
+```mermaid
+flowchart TB
+  A["Site visit:<br/>voice memo or notes,<br/>photos, measurements"] --> B["Transcribe<br/>(phone app or<br/>speech-to-text step)"]
+  B --> C["AI: structured scope<br/>stage by stage,<br/>with [CHECK] markers"]
+  C --> D["Prices looked up from<br/>the firm's own price list"]
+  D --> E["Draft quote doc:<br/>scope, prices, inclusions,<br/>exclusions, terms"]
+  E --> F["Owner checks every<br/>price and [CHECK] item"]
+  F --> G["Sent to customer;<br/>follow-up scheduled<br/>(lesson 8.3)"]
+```
+
+### The rules that make it safe
+
+1. **Prices only come from the price list.** If an item isn't on the list, the AI writes `[PRICE NEEDED]`, never a guess.
+2. **Anything uncertain is marked `[CHECK]`**: measurements that weren't stated, access, structural assumptions, materials not specified.
+3. **Standard exclusions are always included** from the firm's own list (e.g. decoration, skip permits, unforeseen structural works).
+4. **The owner reviews every quote.** The assistant drafts; the owner is the estimator.
+
+<Callout type="trades">
+Ask the owner for their three best past quotes, one small, one medium, one large, and use them as examples. The assistant will copy their structure and wording, which makes the drafts feel like theirs from day one.
+</Callout>
+
+### The core prompt (Option A system instructions)
+
+<PromptBox text={"You draft quotes for [Firm], a [trade] business. Use the attached price list, scope templates, standard inclusions/exclusions and example quotes. From the site notes or voice memo transcript, produce: 1) a short summary of the job, 2) a scope of works grouped by stage, in the firm's wording, 3) a line-item table using ONLY prices from the price list; where an item isn't on the list write [PRICE NEEDED], 4) assumptions, each marked [CHECK], 5) the firm's standard exclusions plus any job-specific ones, 6) a short, friendly cover note. Never invent prices, measurements or materials. Use UK spelling and £. Prices exclude VAT unless the price list says otherwise."} />
+
+### Build checklist (Option A)
+
+<Checklist id="l8-2-build" title="Quote assistant build steps (Option A)" items={["Collect the price list and check it's current, dated and owned by one person", "Collect scope templates, standard inclusions and exclusions, payment terms", "Collect three good past quotes (small, medium, large)", "Create a Claude Project or custom GPT on the client's business account", "Upload the files and paste the system instructions", "Install the app on the owner's phone and show them voice input", "Run the test plan with three past jobs", "Adjust the instructions based on test results", "Write the handover note, including how to update the price list"]} />
+
+### Test plan
+
+Use three past jobs where you have both the site notes and the final quote that was actually sent.
+
+| Check | Pass if |
+|---|---|
+| Scope coverage | Every item in the real quote appears in the draft, or is flagged [CHECK] |
+| Prices | Every price matches the price list; unknown items show [PRICE NEEDED] |
+| No inventions | No materials, measurements or works appear that weren't in the notes |
+| Exclusions | Standard exclusions are present |
+| Owner's verdict | The owner says the draft would take under 15 minutes to finish |
+
+### Cost estimate
+
+*Illustrative example.*
+
+- **Option A:** one business AI assistant seat, about £20–£25 a month. Build fee: about £350–£600.
+- **Option B:** add Make (about £9–£12 a month) and speech-to-text and AI API usage (usually under £5 a month at 20 quotes). Build fee: about £900–£1,500.
+
+### Handover note
+
+Cover: how to record a good voice memo (walk the job in order, say measurements out loud, say "check" when unsure); how to review the [CHECK] and [PRICE NEEDED] markers; how to update the price list (and the date on it); and that every quote must be checked before sending.
+
+## Worked example: Lowe & Sons Kitchens
+
+*Fictional business; all figures are an illustrative example.*
+
+You met **Lowe & Sons** in lesson 6.2. After tidying their price list, the consultant built Option A in a Claude Project on their Team plan. Gary Lowe records a five-minute voice memo walking round each kitchen, then pastes the transcript in.
+
+In testing, the assistant priced "worktop upstand" from the general worktop price. The price list was updated with a separate upstand item, and the instructions were tightened: "match items exactly; if no exact match, write [PRICE NEEDED]".
+
+**Outcome (illustrative):** time per quote fell from about 90 to 30 minutes; average turnaround from 6 days to 2. Gary now sends quotes from the van before leaving the next job.
+
+## Tools
+
+<Callout type="changes" title="Changes fast: checked 3 December 2026">
+Plan names and file limits for Claude Projects and custom GPTs change often. Custom GPT creation may require a business-tier ChatGPT plan. Check the current plan details.
+</Callout>
+
+| Tool | Role | Approximate UK cost 🔄 |
+|---|---|---|
+| **Claude Projects** or **custom GPTs** or **Gemini** | Option A assistant | About £20–£25 per user per month on business plans |
+| **Phone voice recorder or the assistant's voice input** | Captures site notes | Free |
+| **Make + speech-to-text API** | Option B pipeline | Make about £9–£12/month; transcription a few pence per memo |
+| **Google Docs or the job-management app** | The draft quote document | Usually existing subscriptions |
+
+## Hands-on exercise
+
+<Exercise minutes={20} title="Build Option A and test it on a real-looking job">
+
+1. Create a simple price list (15–20 items) for a fictional bathroom fitter, with a date at the top.
+2. Write standard inclusions and exclusions, and one example quote.
+3. Set up a Claude Project or custom GPT with the instructions above.
+4. Record (or type) site notes for a fictional bathroom refit, including one item that isn't on the price list and one unclear measurement.
+
+**Expected result:** a draft quote with a scope by stage, prices matching your list, `[PRICE NEEDED]` against the missing item, `[CHECK]` against the unclear measurement, the standard exclusions, and a short cover note. If anything was invented, tighten the instructions and test again.
+
+</Exercise>
+
+## Common mistakes
+
+1. **Letting the AI estimate prices.** Prices come only from the price list.
+2. **An out-of-date price list.** The assistant is only as good as the data; date it and give it an owner.
+3. **Skipping [CHECK] markers.** Uncertainty must be visible, not smoothed over.
+4. **Building Option B too early.** Start with the assistant; automate when volume justifies it.
+
+## Key takeaways
+
+- The quote assistant turns **site notes into a structured draft** in the firm's own wording.
+- **Prices only from the price list**; unknowns become `[PRICE NEEDED]`, uncertainties `[CHECK]`.
+- Start with an **assistant (Option A)**, then automate (Option B) when volume justifies it.
+- Test against **real past quotes** and get the owner's verdict on time to finish.

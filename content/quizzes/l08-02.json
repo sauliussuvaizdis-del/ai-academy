@@ -1,0 +1,163 @@
+{
+ "id": "l08-02",
+ "title": "Lesson 8.2 quiz",
+ "kind": "lesson",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "What should the quote assistant write when an item isn't on the price list?",
+   "options": [
+    {
+     "id": "a",
+     "text": "[PRICE NEEDED]",
+     "correct": true,
+     "explanation": "Correct. The owner adds the price."
+    },
+    {
+     "id": "b",
+     "text": "Its best guess at a price",
+     "correct": false,
+     "explanation": "Never guess prices."
+    },
+    {
+     "id": "c",
+     "text": "Nothing, leaving the item out",
+     "correct": false,
+     "explanation": "The item must stay visible."
+    },
+    {
+     "id": "d",
+     "text": "A price from a competitor",
+     "correct": false,
+     "explanation": "Not this firm's price."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "When should you move from Option A (assistant) to Option B (automated pipeline)?",
+   "options": [
+    {
+     "id": "a",
+     "text": "When quoting volume justifies it, roughly 15+ quotes a month",
+     "correct": true,
+     "explanation": "Correct. Start simple."
+    },
+    {
+     "id": "b",
+     "text": "Always, from the start",
+     "correct": false,
+     "explanation": "Over-engineering for most firms."
+    },
+    {
+     "id": "c",
+     "text": "Never",
+     "correct": false,
+     "explanation": "It can pay off at volume."
+    },
+    {
+     "id": "d",
+     "text": "When the AI gets smarter",
+     "correct": false,
+     "explanation": "Volume is the deciding factor."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "single",
+   "prompt": "What makes the drafts sound like the owner's own quotes?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Three good past quotes provided as examples",
+     "correct": true,
+     "explanation": "Correct. The assistant copies structure and wording."
+    },
+    {
+     "id": "b",
+     "text": "A longer system prompt about tone",
+     "correct": false,
+     "explanation": "Examples work better than descriptions."
+    },
+    {
+     "id": "c",
+     "text": "Using capital letters",
+     "correct": false,
+     "explanation": "Not relevant."
+    },
+    {
+     "id": "d",
+     "text": "Removing exclusions",
+     "correct": false,
+     "explanation": "Exclusions should stay."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "multi",
+   "prompt": "Which checks are in the quote assistant test plan? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Every price matches the price list",
+     "correct": true,
+     "explanation": "Yes. The most important check."
+    },
+    {
+     "id": "b",
+     "text": "No invented materials or measurements",
+     "correct": true,
+     "explanation": "Yes. Accuracy matters."
+    },
+    {
+     "id": "c",
+     "text": "Standard exclusions are present",
+     "correct": true,
+     "explanation": "Yes. They prevent disputes."
+    },
+    {
+     "id": "d",
+     "text": "The quote is longer than the original",
+     "correct": false,
+     "explanation": "Length isn't a measure of quality."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "scenario",
+   "scenario": "The assistant priced a worktop upstand using the general worktop price.",
+   "prompt": "What's the right fix?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Add a separate upstand item to the price list and tell the assistant to match items exactly or write [PRICE NEEDED]",
+     "correct": true,
+     "explanation": "Correct. Fix the data and tighten the rule."
+    },
+    {
+     "id": "b",
+     "text": "Accept it",
+     "correct": false,
+     "explanation": "It's a pricing error."
+    },
+    {
+     "id": "c",
+     "text": "Delete the price list",
+     "correct": false,
+     "explanation": "The price list is essential."
+    },
+    {
+     "id": "d",
+     "text": "Switch AI provider",
+     "correct": false,
+     "explanation": "The issue was the data and instructions."
+    }
+   ]
+  }
+ ]
+}

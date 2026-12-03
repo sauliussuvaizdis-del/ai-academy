@@ -1,0 +1,110 @@
+---
+title: "Weekly business report generator"
+module: 8
+lesson: "8.8"
+minutes: 8
+objectives:
+  - Build an automation that gathers weekly figures and produces a short plain-English report
+  - Keep all calculations in the spreadsheet, and use AI only to explain them
+  - Choose five to eight measures that matter to the owner
+lastChecked: 2026-12-03
+quiz: l08-08
+---
+
+## Why this matters
+
+Most small-business owners run on gut feel because pulling figures together takes too long. A short report every Monday morning (enquiries, quotes, jobs won, money in, money owed) helps them spot problems early and shows the value of your other builds. It's also an excellent retainer anchor: the report proves every week that your work is paying off.
+
+## Core explanation
+
+### What it does
+
+```mermaid
+flowchart TB
+  A["Sunday night:<br/>Make collects data"] --> B["Sources: enquiry log,<br/>quote sheet, job app,<br/>accounts (Xero/QuickBooks)"]
+  B --> C["Spreadsheet calculates<br/>the figures and<br/>week-on-week changes"]
+  C --> D["AI writes a short<br/>plain-English summary<br/>from the calculated figures"]
+  D --> E["Monday 7am:<br/>email or message<br/>to the owner"]
+```
+
+### The golden rule: spreadsheets calculate, AI explains
+
+Language models can make arithmetic mistakes. So:
+- **All numbers are calculated in the spreadsheet** (or come straight from the accounts software).
+- The AI receives the **finished figures** and writes the words: what went up, what went down, what to look at.
+- The prompt tells the AI to **use only the figures provided** and not calculate anything new.
+
+### Choose 5–8 measures
+
+Pick measures the owner can act on. For a trades firm:
+
+| Measure | Source |
+|---|---|
+| Enquiries received (and by channel) | Enquiry log (lesson 8.1) |
+| Average time to first reply | Enquiry log |
+| Quotes sent / quotes won / win rate | Quote sheet or job app |
+| Value of work won | Quote sheet or job app |
+| Money received this week | Accounts |
+| Money owed and over 30 days | Accounts |
+| Reviews received | Google Business Profile (manual or count) |
+
+### Summary prompt
+
+<PromptBox text={"Write a short Monday report for [owner], who runs [Firm]. Use ONLY the figures below; do not calculate anything new. Structure: 1) Three-line headline of the week, 2) What's going well (max 3 bullets), 3) What needs attention (max 3 bullets, e.g. overdue invoices over 30 days, slow replies), 4) One suggested action for this week. Plain English, UK spelling, £, under 200 words, no hype. Figures: [table of this week, last week, 4-week average]"} />
+
+### Build checklist
+
+<Checklist id="l8-8-build" title="Weekly report build steps" items={["Agree the 5–8 measures and where each comes from", "Create a 'Weekly figures' sheet with formulas for each measure and week-on-week change", "Make scenario: Sunday 10pm, pull data from each source into the sheet (or read from the logs)", "Read the calculated row back into Make", "AI step: summary prompt with the figures table", "Send by email (or Teams/WhatsApp) at 7am Monday", "Add an error handler: if a source fails, send the report anyway with 'data missing' noted", "Check four weeks of historic figures against the accounts", "Document sources, formulas and the schedule"]} />
+
+### Test plan
+
+Back-fill four past weeks and generate a report for each. Check every number in the report against the sheet (they must match exactly) and against the accounts. Then remove one data source and confirm the report says "data missing" rather than inventing a figure.
+
+### Cost and handover
+
+*Illustrative example.* Running cost: within a Make plan plus pennies of AI per week. Build: 6–10 hours depending on sources, about £500–£900. Hand over the measure definitions (so everyone means the same thing by "win rate") and explain how to change a measure.
+
+## Worked example: Patel & Rowe Builders (continued)
+
+*Fictional business; all figures are an illustrative example.*
+
+After the enquiry and quote builds, the consultant added a Monday report for Sanjay Patel. In week three it showed £18,400 owed over 30 days, mostly from one developer client. Sanjay hadn't realised it had grown so large. He called the client that morning and agreed a payment plan.
+
+The report also showed the win rate climbing from 24% to 33% over two months since the quote follow-ups went live, which made renewing the support retainer an easy decision.
+
+## Tools
+
+<Callout type="changes" title="Changes fast: checked 3 December 2026">
+Accounting and job-management connectors in Make and Zapier change; check that the client's software has a supported connector or an export.
+</Callout>
+
+| Tool | Role | Approximate UK cost 🔄 |
+|---|---|---|
+| **Google Sheets or Excel** | Calculations | Existing |
+| **Make or Zapier** | Collect data, call AI, send report | About £9–£24/month |
+| **Xero, QuickBooks, Sage connectors** | Money in and money owed | Included with the accounts subscription |
+| **AI API or the platform's AI step** | Plain-English summary | Pence per week |
+
+## Hands-on exercise
+
+<Exercise minutes={15} title="Build the sheet and test the summary">
+
+Create a sheet with six measures for a fictional firm across five weeks, with formulas for week-on-week change and a 4-week average. Paste the latest week's figures into an AI assistant with the summary prompt.
+
+**Expected result:** a report under 200 words whose numbers all match your sheet exactly, with one sensible suggested action. If the AI changes or calculates a number, add "copy figures exactly as given" to the prompt.
+
+</Exercise>
+
+## Common mistakes
+
+1. **Letting AI do the maths.** Calculate in the spreadsheet.
+2. **Too many measures.** Five to eight the owner can act on.
+3. **Silent failures.** A missing source must be shown as missing, not guessed.
+4. **Undefined measures.** Agree exactly what each one means.
+
+## Key takeaways
+
+- A weekly report turns scattered data into **five minutes of insight every Monday**.
+- **Spreadsheets calculate; AI explains.** Never let the AI produce new numbers.
+- Choose **5–8 actionable measures** with clear definitions and sources.
+- The report also **proves the value of your other builds**, which supports retainers.

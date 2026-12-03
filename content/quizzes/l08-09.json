@@ -1,0 +1,162 @@
+{
+ "id": "l08-09",
+ "title": "Lesson 8.9 quiz",
+ "kind": "lesson",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "What should the content engine post?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Real photos of the firm's own work with approved, accurate captions",
+     "correct": true,
+     "explanation": "Correct: real photos of the firm's own work with approved, accurate captions."
+    },
+    {
+     "id": "b",
+     "text": "AI-generated images of perfect jobs",
+     "correct": false,
+     "explanation": "Misleading."
+    },
+    {
+     "id": "c",
+     "text": "Stock photos presented as their work",
+     "correct": false,
+     "explanation": "Misleading."
+    },
+    {
+     "id": "d",
+     "text": "Anything, without approval",
+     "correct": false,
+     "explanation": "Approval is essential."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "What's needed before posting photos of a customer's home?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The customer's consent, and no identifying details without permission",
+     "correct": true,
+     "explanation": "Correct: the customer's consent, and no identifying details without permission."
+    },
+    {
+     "id": "b",
+     "text": "Nothing",
+     "correct": false,
+     "explanation": "Consent matters."
+    },
+    {
+     "id": "c",
+     "text": "A planning application",
+     "correct": false,
+     "explanation": "Not relevant."
+    },
+    {
+     "id": "d",
+     "text": "A review",
+     "correct": false,
+     "explanation": "Not relevant."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "single",
+   "prompt": "What does the AI base each caption on?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Only the owner's one-line note about the job, plus voice examples",
+     "correct": true,
+     "explanation": "Correct: only the owner's one-line note about the job, plus voice examples."
+    },
+    {
+     "id": "b",
+     "text": "Whatever sounds impressive",
+     "correct": false,
+     "explanation": "That invites exaggeration."
+    },
+    {
+     "id": "c",
+     "text": "Competitors' posts",
+     "correct": false,
+     "explanation": "Not appropriate."
+    },
+    {
+     "id": "d",
+     "text": "Random hashtags",
+     "correct": false,
+     "explanation": "Hashtags are only part of it."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "multi",
+   "prompt": "Which are part of the build? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "An upload folder or form",
+     "correct": true,
+     "explanation": "Yes: an upload folder or form belongs here."
+    },
+    {
+     "id": "b",
+     "text": "A content sheet with status",
+     "correct": true,
+     "explanation": "Yes: a content sheet with status belongs here."
+    },
+    {
+     "id": "c",
+     "text": "Owner approval",
+     "correct": true,
+     "explanation": "Yes: owner approval belongs here."
+    },
+    {
+     "id": "d",
+     "text": "Automatic posting without review",
+     "correct": false,
+     "explanation": "No: automatic posting without review doesn't belong here."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "single",
+   "prompt": "What's a realistic weekly time commitment for the owner?",
+   "options": [
+    {
+     "id": "a",
+     "text": "About 10 minutes approving posts",
+     "correct": true,
+     "explanation": "Correct, as in the Oakwood example."
+    },
+    {
+     "id": "b",
+     "text": "Several hours writing posts",
+     "correct": false,
+     "explanation": "That's what the build removes."
+    },
+    {
+     "id": "c",
+     "text": "None at all",
+     "correct": false,
+     "explanation": "Approval still takes a little time."
+    },
+    {
+     "id": "d",
+     "text": "A full day",
+     "correct": false,
+     "explanation": "Far too much."
+    }
+   ]
+  }
+ ]
+}

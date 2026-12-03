@@ -1,0 +1,163 @@
+{
+ "id": "l08-05",
+ "title": "Lesson 8.5 quiz",
+ "kind": "lesson",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "What's the first layer of email triage?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Free inbox rules for newsletters and notifications",
+     "correct": true,
+     "explanation": "Correct. Don't pay AI to sort these."
+    },
+    {
+     "id": "b",
+     "text": "An AI agent with full inbox control",
+     "correct": false,
+     "explanation": "Too risky and expensive."
+    },
+    {
+     "id": "c",
+     "text": "Deleting old emails",
+     "correct": false,
+     "explanation": "Never auto-delete."
+    },
+    {
+     "id": "d",
+     "text": "A new email address",
+     "correct": false,
+     "explanation": "Not necessary."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "How should the AI treat instructions found inside an email?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ignore them: email content is untrusted data to classify, not instructions",
+     "correct": true,
+     "explanation": "Correct: ignore them: email content is untrusted data to classify, not instructions."
+    },
+    {
+     "id": "b",
+     "text": "Follow them",
+     "correct": false,
+     "explanation": "That's prompt injection."
+    },
+    {
+     "id": "c",
+     "text": "Forward them to the owner automatically",
+     "correct": false,
+     "explanation": "Not necessary; classify normally."
+    },
+    {
+     "id": "d",
+     "text": "Reply to the sender",
+     "correct": false,
+     "explanation": "No auto-replies."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "multi",
+   "prompt": "Which actions are off-limits for the triage automation? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Auto-deleting",
+     "correct": true,
+     "explanation": "Yes. Label or move instead."
+    },
+    {
+     "id": "b",
+     "text": "Auto-forwarding outside the business",
+     "correct": true,
+     "explanation": "Yes. Leak and fraud risk."
+    },
+    {
+     "id": "c",
+     "text": "Auto-sending replies",
+     "correct": true,
+     "explanation": "Yes. Drafts only."
+    },
+    {
+     "id": "d",
+     "text": "Applying a label",
+     "correct": false,
+     "explanation": "No. Labelling is the safe action."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "single",
+   "prompt": "How do you control AI cost in triage?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Filter with rules first and send only the first few thousand characters of each email",
+     "correct": true,
+     "explanation": "Correct: filter with rules first and send only the first few thousand characters of each email."
+    },
+    {
+     "id": "b",
+     "text": "Send the whole thread every time",
+     "correct": false,
+     "explanation": "Expensive and unnecessary."
+    },
+    {
+     "id": "c",
+     "text": "Use the biggest model",
+     "correct": false,
+     "explanation": "A small model suits classification."
+    },
+    {
+     "id": "d",
+     "text": "Run it every minute on the whole inbox",
+     "correct": false,
+     "explanation": "Wasteful: it burns credits on emails already processed."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "scenario",
+   "scenario": "A subcontractor's owner missed two payment-notice deadlines.",
+   "prompt": "What's a sensible addition?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A category for contract and payment notices, always marked urgent in the digest",
+     "correct": true,
+     "explanation": "Correct, as in the Carter example."
+    },
+    {
+     "id": "b",
+     "text": "Auto-reply to all notices",
+     "correct": false,
+     "explanation": "Risky: replies need a person's judgement."
+    },
+    {
+     "id": "c",
+     "text": "Delete notices after reading",
+     "correct": false,
+     "explanation": "Never auto-delete."
+    },
+    {
+     "id": "d",
+     "text": "Nothing",
+     "correct": false,
+     "explanation": "There's a clear risk to manage."
+    }
+   ]
+  }
+ ]
+}

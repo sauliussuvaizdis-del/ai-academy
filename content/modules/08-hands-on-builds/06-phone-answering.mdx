@@ -1,0 +1,102 @@
+---
+title: "AI phone answering and missed-call handling"
+module: 8
+lesson: "8.6"
+minutes: 8
+objectives:
+  - Choose between missed-call text-back, an AI receptionist and a human answering service
+  - Set up a call flow with clear hand-offs, emergency routing and honest disclosure
+  - Test call handling with realistic calls, including difficult ones
+lastChecked: 2026-12-03
+quiz: l08-06
+---
+
+## Why this matters
+
+For trades and local services, the phone is still where most valuable work starts, and it rings when nobody can answer: on a roof, under a sink, mid-haircut, during service. Every missed call is a customer who may ring the next firm. This build makes sure every caller gets a fast, helpful response, at a cost far below a receptionist.
+
+## Core explanation
+
+### Three levels of phone help
+
+| Level | What happens | Typical cost (illustrative) | Best for |
+|---|---|---|---|
+| **1. Missed-call text-back** | Unanswered call → automatic text with a link to an enquiry form or booking page | Often included in VoIP plans; else a few pounds a month | Almost everyone, as a first step |
+| **2. AI receptionist** | An AI voice answers, takes details, answers simple questions from a script, books or passes on | Roughly £25–£150/month for small volumes | Firms missing lots of calls with routine questions |
+| **3. Human answering service** (sometimes AI-assisted) | A trained person answers in the firm's name | Roughly £50–£350+/month depending on volume | Firms whose callers expect a person, or complex calls |
+
+Start with Level 1. Move up only if call volume and the type of calls justify it.
+
+```mermaid
+flowchart TB
+  A["Customer calls"] --> B["Not answered<br/>within 4–5 rings"]
+  B --> D["AI receptionist answers:<br/>says it's an automated<br/>assistant"]
+  D --> E["Emergency words?<br/>Transfer or urgent alert<br/>to on-call person.<br/>Otherwise:"]
+  E --> G["Takes name, number,<br/>postcode, job; answers<br/>FAQs from the script"]
+  G --> H["Summary texted/emailed<br/>to owner; customer gets<br/>confirmation text"]
+```
+
+### Design rules
+
+- **Be honest that it's AI.** Start with something like "Hi, you're through to Daniels Plumbing's automated assistant." Callers shouldn't be misled into thinking they're speaking to a person.
+- **Script, don't improvise.** The AI answers only from an agreed FAQ: hours, areas, services, what happens next. No prices, no diagnoses, no promised dates.
+- **Always offer a person.** "Would you like me to pass this to Kerry to call you back?"
+- **Emergencies transfer.** Define the words (gas smell, flooding, no power, locked out with a child inside) and route them immediately.
+- **Call recording and transcripts are personal data.** Tell callers if calls are recorded, set a retention period, and check where the provider stores data (Module 9).
+
+### Build checklist
+
+<Checklist id="l8-6-build" title="Phone handling build steps" items={["Measure missed calls for two weeks (from the phone provider's call log)", "Agree the level (text-back, AI receptionist, or human service)", "Level 1: switch on missed-call text in the phone system, or set up a VoIP forward with SMS", "Write the text-back message with the enquiry form or booking link", "Level 2: choose a UK-friendly AI receptionist provider and check data location and recording settings", "Write the greeting (with AI disclosure), FAQ script, details to capture and emergency words", "Set call forwarding: no answer after 4–5 rings goes to the AI receptionist", "Set where summaries go (text, email, CRM) and the customer confirmation text", "Run the test calls", "Write the handover note, including how to switch forwarding off"]} />
+
+### Test plan
+
+Make ten test calls from different phones: a normal enquiry, a caller who won't give a postcode, a strong accent, background noise (call from outside), a caller asking for a price, a caller asking "am I talking to a robot?", an emergency, a caller who just wants a person, a wrong number, and a silent call. Pass if: details are captured correctly in at least 8 of 10; no prices are given; the emergency transfers or alerts at once; the AI admits it's an assistant when asked; and the request for a person is honoured.
+
+### Cost and handover
+
+*Illustrative example.* Level 1: usually under £10 a month; build 1–2 hours. Level 2: roughly £50–£100 a month for a small firm's volume; build 4–6 hours, about £400–£600. Hand over the script, the emergency word list, where summaries arrive, the monthly minutes allowance, and how to turn forwarding off.
+
+## Worked example: Bright Spark Electrical
+
+*Fictional business; all figures are an illustrative example.*
+
+**Bright Spark Electrical** in Leeds (two electricians) missed around 40 calls a month. The consultant started with missed-call text-back, which recovered about a third of those callers via the enquiry form. Call logs showed that most remaining missed calls were simple questions ("do you cover Horsforth?", "can you fit an EV charger?"), so they added an AI receptionist with a 12-question script.
+
+**Outcome after two months (illustrative):** almost every caller now leaves details or gets an answer; the owner estimates 3–4 extra jobs a month at around £350 each, for a running cost of about £70 a month.
+
+## Tools
+
+<Callout type="changes" title="Changes fast: checked 3 December 2026">
+AI receptionist pricing is usually tiered by minutes or calls and often has minimum terms. Many plans are quoted excluding VAT. Check data location, recording settings and contract length before signing.
+</Callout>
+
+| Tool | Role | Approximate UK cost 🔄 |
+|---|---|---|
+| **VoIP systems (e.g. RingCentral, Aircall, 8x8, Vonage)** | Call forwarding, missed-call texts, call logs | Roughly £10–£30 per user per month |
+| **AI receptionist services (various UK and global providers)** | AI call answering, message taking | Roughly £25–£150/month at small volumes |
+| **Human answering services (e.g. Moneypenny and similar)** | Person answers in the firm's name | Roughly £50–£350+/month depending on volume |
+| **Make + Twilio** | Custom text-back and routing | Pence per text; Twilio numbers a few pounds a month |
+
+## Hands-on exercise
+
+<Exercise minutes={15} title="Write the call script">
+
+For a fictional trades firm, write: the greeting (with AI disclosure), the five details to capture, ten FAQ answers, the emergency word list and what happens for each, and the closing confirmation text.
+
+**Expected result:** a one-page script that a provider could load directly, which never gives prices, always offers a person, discloses that it's an automated assistant, and sends emergencies straight to a human.
+
+</Exercise>
+
+## Common mistakes
+
+1. **Jumping to an AI receptionist** before trying missed-call text-back.
+2. **Pretending to be human.** Disclose that it's an automated assistant.
+3. **Letting the AI improvise** prices or diagnoses.
+4. **Forgetting call data is personal data.** Check recording, retention and storage.
+
+## Key takeaways
+
+- Three levels: **text-back, AI receptionist, human service**; start with the simplest.
+- Every caller should get a **fast, honest response**, with a route to a person.
+- **Script the AI**, disclose it, and **route emergencies immediately**.
+- Test with **ten realistic calls**, including awkward ones.

@@ -1,0 +1,112 @@
+---
+title: "Automated follow-ups and review requests"
+module: 8
+lesson: "8.3"
+minutes: 8
+objectives:
+  - Build a quote follow-up sequence that stops automatically when the customer replies or accepts
+  - Build a review request that goes to every completed customer, compliant with UK rules
+  - Test timing, stop conditions and message content
+lastChecked: 2026-12-03
+quiz: l08-03
+---
+
+## Why this matters
+
+Most small firms never follow up a quote, and most never ask for reviews consistently. Both are pure revenue: follow-ups convert quotes that would otherwise drift away, and reviews win the next customer. Neither needs much AI. It's mostly reliable scheduling, which makes this one of the quickest, safest builds you can sell.
+
+## Core explanation
+
+### Two sequences, one sheet
+
+Both sequences run from a simple tracking sheet (or the job-management app), with one row per quote or job.
+
+```mermaid
+flowchart TB
+  A["Quote sent:<br/>row added with date,<br/>customer, status = Sent"] --> B["Day 3: friendly check-in<br/>(if status still Sent)"]
+  B --> C["Day 10: helpful nudge<br/>(if status still Sent)"]
+  C --> D["Day 11: owner alert<br/>'call this customer'"]
+  D -.-> E["If won, later:<br/>job complete,<br/>status = Complete"]
+  E --> F["Day 2: review request<br/>to every customer"]
+  F --> G["Day 9: one reminder<br/>if no review"]
+```
+
+**Stop conditions are the most important part.** If the customer replies, accepts, declines or the owner changes the status, the sequence must stop. Nothing annoys a customer more than a "just checking in" email after they've already said yes.
+
+### Where AI helps (a little)
+
+The messages themselves are mostly templates. AI adds value in two places:
+- **Personalising the follow-up** with one line about their job ("Hope you've had a chance to think about the loft conversion…"), using the quote summary.
+- **Drafting replies to reviews**, especially negative ones, for the owner to approve ([lesson 6.6](/lesson/6-6)).
+
+### Review rules you must follow
+
+Under the Digital Markets, Competition and Consumers Act 2024, fake reviews and concealed incentivised reviews are banned (since April 2025), and businesses must not publish reviews in a misleading way. Google's policies also prohibit **review gating** (only asking happy customers). So:
+- Ask **every** completed customer, not just the ones you expect to be happy.
+- No discounts or prizes in exchange for reviews.
+- Never write reviews for the business, with AI or otherwise.
+
+### Build checklist
+
+<Checklist id="l8-3-build" title="Follow-up and review build steps" items={["Create a tracking sheet: quote ID, customer, email, phone, job summary, date sent, status, last message, review requested", "Agree message wording with the owner: day 3, day 10, review request, review reminder", "Make scenario 1: runs daily, finds quotes with status Sent and date sent 3 or 10 days ago, sends (or drafts) the message, updates 'last message'", "Add a stop check before every send: status must still be Sent", "Day 11: alert the owner to call the customer", "Make scenario 2: runs daily, finds jobs with status Complete 2 days ago, sends the review request with the Google review link", "Add a single reminder at day 9, only if 'review received' is blank", "Optional: AI step to add one personalised line from the job summary", "Teach the owner to update status the moment a customer replies or accepts", "Document both scenarios and the sheet"]} />
+
+If the client's job-management app (Tradify, Fergus, Jobber and others) has built-in quote reminders and review requests, use those instead and skip the sheet.
+
+### Test plan
+
+| Test | Expected |
+|---|---|
+| Quote dated 3 days ago, status Sent | Day-3 message sent once |
+| Same quote run again the same day | No duplicate |
+| Quote accepted on day 5 | No day-10 message |
+| Job complete 2 days ago | Review request sent with correct link |
+| Customer with no email | Skipped and flagged to the owner |
+
+### Cost estimate and handover
+
+*Illustrative example.* Running cost: usually within an existing Make plan (two daily scenarios use few credits), plus pence for any AI personalisation. Build: 4–6 hours, so a fixed price of about £350–£500. The handover note must stress one habit: **update the status as soon as anything changes**.
+
+## Worked example: Greenway Landscapes
+
+*Fictional business; all figures are an illustrative example.*
+
+**Greenway Landscapes** in Guildford sent about 25 quotes a month and won around 30%. They had 19 Google reviews in six years. The consultant built both sequences from a Google Sheet the owner, Tom Price, updates from his phone.
+
+**Outcome after four months (illustrative):** win rate rose to about 38% (roughly two extra jobs a month at around £4,000 each); Google reviews rose from 19 to 61, because every customer was asked, not just the ones Tom remembered.
+
+## Tools
+
+<Callout type="changes" title="Changes fast: checked 3 December 2026">
+Check whether the client's job-management or booking software already includes quote reminders and review requests; many plans do.
+</Callout>
+
+| Tool | Role | Approximate UK cost 🔄 |
+|---|---|---|
+| **Google Sheets or the job app** | Tracking status | Free or existing |
+| **Make or Zapier** | Daily scheduled scenarios | Free tier may be enough; otherwise about £9–£24/month |
+| **Gmail/Outlook or SMS (e.g. Twilio)** | Sending messages | Existing email; SMS a few pence each |
+| **Google Business Profile** | Review link | Free |
+
+## Hands-on exercise
+
+<Exercise minutes={15} title="Build the quote follow-up with stop conditions">
+
+Create the tracking sheet with five fictional quotes at different dates and statuses. Build scenario 1 to draft (not send) the day-3 and day-10 messages. Run it, then change one quote's status to Accepted and run it again.
+
+**Expected result:** drafts appear only for quotes with status Sent at exactly 3 or 10 days; no duplicates on a second run; the accepted quote gets no further messages.
+
+</Exercise>
+
+## Common mistakes
+
+1. **No stop conditions.** Customers who've accepted get chased.
+2. **Review gating.** Asking only happy customers breaks platform rules and can mislead.
+3. **Incentives for reviews.** Banned when concealed and risky in any form.
+4. **Relying on the owner to remember to update status** without making it easy from their phone.
+
+## Key takeaways
+
+- Follow-ups and review requests are **mostly scheduling, not AI**, and pure revenue.
+- **Stop conditions** are the most important part of any follow-up sequence.
+- Ask **every** customer for a review; **no gating, no incentives, no fake reviews**.
+- Use **built-in job-app features** where they exist.

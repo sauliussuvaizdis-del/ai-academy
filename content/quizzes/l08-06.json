@@ -1,0 +1,163 @@
+{
+ "id": "l08-06",
+ "title": "Lesson 8.6 quiz",
+ "kind": "lesson",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "What should most firms try first for missed calls?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Missed-call text-back with a link to an enquiry form or booking page",
+     "correct": true,
+     "explanation": "Correct. Cheap and quick."
+    },
+    {
+     "id": "b",
+     "text": "A full AI receptionist",
+     "correct": false,
+     "explanation": "Try the simple step first."
+    },
+    {
+     "id": "c",
+     "text": "Hiring a receptionist",
+     "correct": false,
+     "explanation": "Expensive as a first step."
+    },
+    {
+     "id": "d",
+     "text": "Nothing",
+     "correct": false,
+     "explanation": "Missed calls lose work."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "How should an AI receptionist introduce itself?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Honestly, as an automated assistant for the firm",
+     "correct": true,
+     "explanation": "Correct. Don't mislead callers."
+    },
+    {
+     "id": "b",
+     "text": "As the owner",
+     "correct": false,
+     "explanation": "Misleading."
+    },
+    {
+     "id": "c",
+     "text": "With a fake human name and no disclosure",
+     "correct": false,
+     "explanation": "Misleading."
+    },
+    {
+     "id": "d",
+     "text": "It shouldn't speak",
+     "correct": false,
+     "explanation": "It needs to greet callers."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "multi",
+   "prompt": "Which must an AI receptionist do? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Route emergencies to a person immediately",
+     "correct": true,
+     "explanation": "Yes: route emergencies to a person immediately belongs here."
+    },
+    {
+     "id": "b",
+     "text": "Offer to pass the caller to a person",
+     "correct": true,
+     "explanation": "Yes: offer to pass the caller to a person belongs here."
+    },
+    {
+     "id": "c",
+     "text": "Answer only from an agreed script",
+     "correct": true,
+     "explanation": "Yes. No improvising."
+    },
+    {
+     "id": "d",
+     "text": "Give price estimates",
+     "correct": false,
+     "explanation": "No. Prices come from the firm."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "single",
+   "prompt": "Why does call recording need care?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Recordings and transcripts are personal data with retention and storage obligations",
+     "correct": true,
+     "explanation": "Correct: recordings and transcripts are personal data with retention and storage obligations."
+    },
+    {
+     "id": "b",
+     "text": "Recordings use too much battery",
+     "correct": false,
+     "explanation": "Not the issue."
+    },
+    {
+     "id": "c",
+     "text": "They're always illegal",
+     "correct": false,
+     "explanation": "Recording is allowed with proper notice and handling."
+    },
+    {
+     "id": "d",
+     "text": "They aren't personal data",
+     "correct": false,
+     "explanation": "They are: recordings identify the caller."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "scenario",
+   "scenario": "Call logs show most missed calls are simple questions about areas and services.",
+   "prompt": "What's a reasonable next step after text-back?",
+   "options": [
+    {
+     "id": "a",
+     "text": "An AI receptionist with a short FAQ script",
+     "correct": true,
+     "explanation": "Correct. The call pattern fits."
+    },
+    {
+     "id": "b",
+     "text": "A human answering service for complex legal calls",
+     "correct": false,
+     "explanation": "The calls are simple."
+    },
+    {
+     "id": "c",
+     "text": "Turning the phone off",
+     "correct": false,
+     "explanation": "Obviously not."
+    },
+    {
+     "id": "d",
+     "text": "A website redesign",
+     "correct": false,
+     "explanation": "Doesn't address calls."
+    }
+   ]
+  }
+ ]
+}
