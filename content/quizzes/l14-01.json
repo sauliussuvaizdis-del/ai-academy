@@ -1,0 +1,163 @@
+{
+ "id": "l14-01",
+ "title": "Capstone quiz",
+ "kind": "lesson",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "Why does the model answer start with quotes and enquiries rather than invoice extraction?",
+   "options": [
+    {
+     "id": "a",
+     "text": "They're the owner's biggest pain, so solving them first builds trust for later phases",
+     "correct": true,
+     "explanation": "Correct: they're the owner's biggest pain, so solving them first builds trust for later phases."
+    },
+    {
+     "id": "b",
+     "text": "Invoice extraction is impossible",
+     "correct": false,
+     "explanation": "It's a good phase 2 build."
+    },
+    {
+     "id": "c",
+     "text": "Quotes are cheaper to build",
+     "correct": false,
+     "explanation": "Cost isn't the main reason."
+    },
+    {
+     "id": "d",
+     "text": "Priya doesn't matter",
+     "correct": false,
+     "explanation": "Her time matters; phase 2 addresses it."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "How does the model answer handle Mike's 'no robots' concern?",
+   "options": [
+    {
+     "id": "a",
+     "text": "By design: every customer message is a draft a person approves, and prices come only from his list",
+     "correct": true,
+     "explanation": "Correct: by design: every customer message is a draft a person approves, and prices come only from his list."
+    },
+    {
+     "id": "b",
+     "text": "By arguing that robots are better",
+     "correct": false,
+     "explanation": "Arguing doesn't build trust."
+    },
+    {
+     "id": "c",
+     "text": "By ignoring it",
+     "correct": false,
+     "explanation": "It must be addressed."
+    },
+    {
+     "id": "d",
+     "text": "By removing all AI",
+     "correct": false,
+     "explanation": "AI still drafts; people approve."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "scenario",
+   "scenario": "Your Hartwell ROI shows a payback of one week using turnover from extra jobs.",
+   "prompt": "What's likely wrong?",
+   "options": [
+    {
+     "id": "a",
+     "text": "You used turnover instead of profit and may have left out running costs",
+     "correct": true,
+     "explanation": "Correct. Recheck with profit and all costs."
+    },
+    {
+     "id": "b",
+     "text": "Nothing: faster is better",
+     "correct": false,
+     "explanation": "Suspiciously short paybacks usually hide errors."
+    },
+    {
+     "id": "c",
+     "text": "The build cost is too high",
+     "correct": false,
+     "explanation": "Check the benefit side first."
+    },
+    {
+     "id": "d",
+     "text": "The ROI calculator is broken",
+     "correct": false,
+     "explanation": "Check your inputs."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "multi",
+   "prompt": "Which belong in the Hartwell phase 1 scope exclusions? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "WhatsApp automation",
+     "correct": true,
+     "explanation": "Yes. Not in phase 1."
+    },
+    {
+     "id": "b",
+     "text": "Invoice extraction",
+     "correct": true,
+     "explanation": "Yes. Phase 2."
+    },
+    {
+     "id": "c",
+     "text": "Website redesign",
+     "correct": true,
+     "explanation": "Yes. Not included."
+    },
+    {
+     "id": "d",
+     "text": "Approval of customer drafts",
+     "correct": false,
+     "explanation": "No. That's a client responsibility, not an exclusion."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "single",
+   "prompt": "What should you do before opening each model answer?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Write your own answer first",
+     "correct": true,
+     "explanation": "Correct. That's how you learn."
+    },
+    {
+     "id": "b",
+     "text": "Nothing",
+     "correct": false,
+     "explanation": "You'd miss the learning."
+    },
+    {
+     "id": "c",
+     "text": "Copy the model answer",
+     "correct": false,
+     "explanation": "Defeats the purpose."
+    },
+    {
+     "id": "d",
+     "text": "Skip the step",
+     "correct": false,
+     "explanation": "Each step builds on the last."
+    }
+   ]
+  }
+ ]
+}

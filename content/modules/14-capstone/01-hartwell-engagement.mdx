@@ -1,0 +1,337 @@
+---
+title: "Capstone: the full Hartwell & Sons engagement"
+module: 14
+lesson: "14.1"
+minutes: 40
+objectives:
+  - Run a complete mock engagement from discovery transcript to handover
+  - Produce a process map, opportunity scores, ROI case, proposal, build plan and handover outline
+  - Compare your work with a model answer and identify gaps
+lastChecked: 2026-12-03
+quiz: l14-01
+---
+
+## Why this matters
+
+This is where everything comes together. Real clients don't arrive one module at a time: they arrive with a messy business, a sceptical owner and half-remembered numbers. Working through one complete engagement, then comparing your answers with a model, is the closest thing to a first real project, without the risk.
+
+## Core explanation
+
+### How the capstone works
+
+You'll work through seven steps for a fictional client. For each step you get the materials, a task, and a model answer hidden behind a "Show model answer" button. **Do the task first**, then open the model answer and compare. There's rarely one right answer: what matters is that your reasoning is sound, your numbers are cautious, and nothing unsafe gets through.
+
+```mermaid
+flowchart TB
+  A["Step 1: Read the<br/>discovery transcript"] --> B["Step 2: Map the<br/>enquiry-to-quote process"]
+  B --> C["Step 3: Score the<br/>opportunities"]
+  C --> D["Step 4: Build the<br/>ROI case"]
+  D --> E["Step 5: Write the<br/>proposal and scope"]
+  E --> F["Step 6: Plan the build<br/>and test"]
+  F --> G["Step 7: Outline the<br/>handover and support"]
+```
+
+Allow about 40 minutes for a first pass, using short answers. You can come back and do a fuller version later as a portfolio piece.
+
+### The client
+
+**Hartwell & Sons Builders Ltd** is a fictional family building firm in Walthamstow, east London, with 12 staff: owner **Mike Hartwell** (58), his son **Tom Hartwell** (31, runs sites), office manager **Priya Nair** (part-time, three days a week), two site managers, five tradespeople and two labourers. They do extensions, loft conversions and refurbishments, typically £25,000–£120,000 a job. Turnover is about £1.8 million a year.
+
+*Fictional business; all figures in this capstone are an illustrative example.*
+
+### Step 1: the discovery transcript (extract)
+
+> **You:** Talk me through what happens when a new enquiry comes in.
+>
+> **Mike:** Depends how it comes in. Phone's mostly me or Tom. If we're on site, it goes to voicemail, and half of them don't leave a message. Website form goes to info@, which Priya checks on her days in. Checkatrade leads come by email and text to my phone. We get maybe 50 enquiries a month all told.
+>
+> **You:** How quickly do people hear back?
+>
+> **Priya:** On my days, same day usually. Otherwise it can be three or four days. Mike tries to call back in the evenings, but he's knackered.
+>
+> **You:** And after the first call?
+>
+> **Mike:** I go and see the job. I take photos and scribble notes. Then the quote. That's the killer. A loft conversion quote takes me three or four hours. I do them Saturday mornings and Sunday nights. We send maybe 15 quotes a month, and the bigger ones can take two weeks to go out.
+>
+> **Tom:** We've lost jobs because the quote was too slow. Last month a couple told me they'd gone with someone who quoted in three days.
+>
+> **You:** How many quotes turn into jobs?
+>
+> **Mike:** About one in four, I'd say. Maybe less lately.
+>
+> **You:** What happens if someone doesn't reply to a quote?
+>
+> **Mike:** Honestly? Nothing, unless I remember. Priya sometimes chases.
+>
+> **You:** What else takes up time?
+>
+> **Priya:** Supplier invoices. We get about 200 a month from merchants and subbies, all PDFs, and I type them into a spreadsheet against job numbers before they go into Xero. That's most of a day a week. And customers ringing for updates: "Is the plasterer coming Monday?"
+>
+> **Tom:** Variations. We agree changes on site and they don't get written down. Then at the end there's an argument about the final account.
+>
+> **You:** What software do you use?
+>
+> **Priya:** Xero, Microsoft 365 for email, a big Excel sheet for jobs, WhatsApp for everything else. We pay for Microsoft 365 Business Standard.
+>
+> **Mike:** I don't want robots talking to my customers. People hire us because they trust us. And I'm not paying thousands for something that doesn't work. A web company stung us before.
+>
+> **You:** If you could fix one thing tomorrow?
+>
+> **Mike:** Quotes. Give me my weekends back.
+>
+> **You:** You mentioned a price list. What do you price from?
+>
+> **Mike:** There's a spreadsheet from 2023. I know most of the numbers in my head, to be honest. Labour rates, my day rates for the lads, and I ring the merchants for anything big.
+>
+> **You:** Who else would use anything we set up?
+>
+> **Priya:** Me for the emails. Tom's the one on site most, so if it's on the phone, he'd use it. The lads mostly just use WhatsApp.
+>
+> **You:** Anything you'd be nervous about?
+>
+> **Priya:** Customers' details. We had a scare once when someone's email got hacked and a supplier was asked to change bank details. We caught it, but only just.
+>
+> **Tom:** And it has to work on a phone. If I've got to go back to the office to use it, it won't happen.
+
+**Task:** list the pains you heard, with any numbers mentioned, and note Mike's concerns.
+
+<details>
+<summary>Show model answer</summary>
+
+**Pains and numbers:**
+1. **Missed and slow enquiry responses:** ~50 enquiries a month; calls to voicemail on site; info@ checked only on Priya's 3 days; replies can take 3–4 days.
+2. **Slow quotes:** ~15 a month; 3–4 hours each for lofts; done at weekends; big ones up to 2 weeks; jobs lost to faster competitors.
+3. **No quote follow-up:** conversion about 1 in 4 (maybe lower).
+4. **Supplier invoice typing:** ~200 a month; most of a day a week of Priya's time.
+5. **Customer update calls** about scheduling.
+6. **Unrecorded variations** leading to final-account disputes.
+
+**Systems:** Xero, Microsoft 365 Business Standard, Excel job sheet, WhatsApp.
+
+**Concerns:** no "robots" talking to customers (wants control and personal service); cost and past bad experience with a web company (needs low-risk, measurable start); customer data and a previous near-miss with bank-detail fraud; anything built must work on a phone for Tom.
+
+**Data quality warning:** the price list is from 2023 and much of the pricing is in Mike's head. Any quote assistant depends on fixing this first, so a price-list tidy-up must be part of the scope and Mike's time to do it must be in the plan.
+
+**Questions you'd still ask:** How many calls are missed a week (check the phone provider's call log)? What's the average profit on a typical extension or loft? How many quotes went unanswered last quarter? Who has access to info@ and Xero, and is MFA switched on?
+
+</details>
+
+### Step 2: map the enquiry-to-quote process
+
+**Task:** draw the current enquiry-to-quote process as a simple swimlane-style list (customer, office, owner), marking waits (⏱), retyping (✍️) and single points of failure (👤) as in [lesson 5.2](/lesson/5-2).
+
+<details>
+<summary>Show model answer</summary>
+
+```mermaid
+flowchart TB
+  A["CUSTOMER: phones, fills<br/>web form or Checkatrade"] --> B["OFFICE/OWNER: call missed<br/>on site or form waits<br/>until Priya's day ⏱"]
+  B --> C["OWNER: calls back<br/>in the evening 👤"]
+  C --> D["OWNER: site visit,<br/>photos and notes"]
+  D --> E["OWNER: writes quote<br/>at weekend, 3–4 hrs<br/>⏱ 👤 ✍️"]
+  E --> F["OWNER: emails quote,<br/>up to 2 weeks later"]
+  F --> G["Nobody follows up ⏱"]
+  classDef cust fill:#fef3c7,color:#1e293b
+  classDef office fill:#dbeafe,color:#1e293b
+  classDef owner fill:#dcfce7,color:#1e293b
+  class A cust
+  class B office
+  class C,D,E,F,G owner
+```
+
+**Observations:** Mike is a single point of failure for callbacks and quotes; the longest waits are before first contact and before the quote is sent; site notes are retyped into the quote.
+
+</details>
+
+### Step 3: score the opportunities
+
+**Task:** score each pain against the five AI-shaped criteria from [lesson 5.3](/lesson/5-3) (repetitive, text-heavy, rule-based, high-volume, delay-sensitive; 0–2 each), then place them on the impact vs ease matrix from [lesson 5.4](/lesson/5-4). You can use the opportunity scorer on the [Tools page](/tools).
+
+<details>
+<summary>Show model answer</summary>
+
+| Opportunity | AI-shaped (/10) | Impact | Ease | Quadrant |
+|---|---|---|---|---|
+| Enquiry capture: missed-call text-back + web form auto-responder with approval | 8 | High | High | **Quick win** |
+| Quote drafting assistant from site voice notes | 8 | High | Medium | **Big bet (start simple)** |
+| Quote follow-up sequence | 7 | High | High | **Quick win** |
+| Supplier invoice extraction to spreadsheet | 9 | Medium | Medium | **Next phase** |
+| Variation notes from voice memos | 7 | Medium | High | **Quick win (small)** |
+| Customer update messages | 6 | Medium | Medium | **Later** |
+
+**Recommended phase 1:** enquiry capture, quote follow-ups and a quote assistant (Option A). **Phase 2:** invoice extraction and variation notes.
+
+**Model discovery report (one page, as sent to Mike):**
+
+> **What we found.** Hartwell gets about 50 enquiries a month. When you're on site, calls go to voicemail and the web inbox is only checked three days a week, so some customers wait three or four days for a reply. Quotes take three to four hours each and are written at weekends; larger ones can take two weeks. Nobody follows up quotes systematically, and you've lost jobs to faster firms. Priya spends most of a day a week typing supplier invoices.
+>
+> **What we recommend first.** (1) Make sure every enquiry gets a fast, personal reply that you approve. (2) Follow up every quote automatically, as drafts you check. (3) Give you a quote assistant on your phone that turns site voice notes into a draft in your own wording, priced only from your price list.
+>
+> **What comes later.** Supplier invoice extraction for Priya, and quick written variation notes from Tom's voice memos.
+>
+> **What it would cost and save.** About £2,450 to set up phase 1 and around £220 a month to run and support. On time saved alone, it pays back in about two and a half months; any extra jobs won are on top.
+>
+> **What we need from you.** An up-to-date price list (we'll help tidy the 2023 one), three past quotes you're proud of, and about three hours of your time over three weeks.
+>
+> **Next step.** If you're happy, we'll send a fixed-price proposal and start in the first week of next month.
+
+</details>
+
+### Step 4: build the ROI case
+
+**Task:** using cautious assumptions, calculate the annual benefit, first-year net gain and payback for phase 1. Value Mike's time at £60 an hour and assume an average job profit of £6,000 (illustrative). Use the [ROI calculator](/tools).
+
+<details>
+<summary>Show model answer</summary>
+
+**Assumptions (cautious, illustrative):**
+- Quote assistant cuts quote writing from about 3 hours to 1.5 hours: 15 quotes × 1.5 hours = **22.5 hours a month**, about **5.2 hours a week** of Mike's time at £60.
+- Enquiry capture and follow-ups win **one extra job every three months** (4 a year) at £6,000 profit = £24,000 a year, i.e. £2,000 a month. (Cautious: conversion from 25% to under 27%.)
+- Tools: Make Core about £12, AI API about £10, business AI assistant for Mike £20, text-back £5: about **£47 a month**.
+- Build: £2,450 (discovery £495 credited). Retainer: £175 a month.
+
+**Calculation:**
+- Time: 5.2 × £60 × 46 weeks = **£14,352**
+- Extra profit: **£24,000**
+- Annual benefit: **£38,352**
+- Running costs: (£47 + £175) × 12 = **£2,664**
+- First-year net gain: £38,352 − £2,664 − £2,450 = **£33,238**
+- Payback: £2,450 ÷ (£3,196 − £222) ≈ **0.8 months**
+
+**Even more cautious (time only, no extra jobs):** £14,352 a year; payback £2,450 ÷ (£1,196 − £222) ≈ **2.5 months**.
+
+Lead with the time-only case. Mike's weekends back is the emotional win; the extra jobs are the financial one.
+
+</details>
+
+### Step 5: write the proposal and scope
+
+**Task:** write a one-page business case (lesson 10.3) and a scope for phase 1 with deliverables, inclusions, exclusions, client responsibilities, acceptance criteria and change process ([lesson 11.3](/lesson/11-3)). Address Mike's two concerns directly.
+
+<details>
+<summary>Show model answer</summary>
+
+**Business case (summary):** "Enquiries can wait 3–4 days and quotes up to 2 weeks; Mike spends weekends quoting. Phase 1 gives every enquiry a fast, approved reply, follows up every quote, and turns site voice notes into draft quotes in Hartwell's own wording. Cautious payback: about 2.5 months on time saved alone. Nothing reaches a customer without Mike, Tom or Priya approving it, and prices only ever come from Hartwell's own price list."
+
+**Scope, phase 1 (fixed price £2,450 ex VAT; discovery fee credited):**
+- **Deliverables:** (1) missed-call text-back on the existing phone system with link to a new web form; (2) Make scenario drafting replies to web and Checkatrade email enquiries into Priya's Outlook drafts, with emergency/urgent alert to Tom; (3) quote follow-up sequence at day 4 and day 12 as drafts, with day-14 call alert; (4) Claude Project "Hartwell Quote Assistant" with price list, scope templates, exclusions and three past quotes; (5) log sheet; (6) handover pack and session.
+- **Inclusions:** one web form; one shared mailbox; up to 15 FAQ items; tidy-up of one price list supplied by Mike; test plans for each build; two 30-minute training sessions; 30-day fix period.
+- **Exclusions:** WhatsApp automation; invoice extraction and variation notes (phase 2); website redesign; changes to Xero; tool subscriptions.
+- **Client responsibilities:** price list and three past quotes within 5 working days; accounts in Hartwell's name with MFA; approvals of all customer-facing drafts.
+- **Acceptance criteria:** all enquiry test cases pass (incl. emergency, out-of-area, price request, injection); three test quotes match the price list with [CHECK]/[PRICE NEEDED] markers where appropriate; follow-ups stop when status changes.
+- **Change process:** written change note with price and time before any extra work.
+- **Support:** Care Plus retainer £175/month after the fix period, cancel with 30 days' notice.
+
+</details>
+
+### Step 6: plan the build and test
+
+**Task:** write a three-week build plan using the four delivery stages ([lesson 13.1](/lesson/13-1)), and list the data protection and security steps ([Module 9](/module/9)).
+
+<details>
+<summary>Show model answer</summary>
+
+| Week | Work |
+|---|---|
+| 1 | **Kickoff:** confirm scope; accounts (Make, AI provider, Microsoft 365 shared mailbox) in Hartwell's name, MFA, spending caps; collect price list, past quotes, FAQs; data record and supplier register started. |
+| 2 | **Build:** text-back; enquiry scenario in test mode; follow-up sequence; quote assistant set up; weekly update. |
+| 3 | **Test and handover:** run all test plans; Mike tests 3 real quotes; Priya tests 5 enquiries; sign-off email; handover session, switching live during the call. |
+
+**Data and security:** lawful basis contract/legitimate interests recorded; only enquiry fields sent to AI; no customer financial data; retention 24 months for logs; privacy notice updated to mention AI-assisted replies; DPAs checked for Make, AI provider, Microsoft; supplier register; one named API key with a £20 monthly cap; access list for offboarding; payment-change phone check reminder added to Priya's guide.
+
+</details>
+
+### Step 7: outline the handover and support
+
+**Task:** outline the handover pack and the first monthly support report.
+
+<details>
+<summary>Show model answer</summary>
+
+**Handover pack:** one page per build (what it does, diagram, daily use, what to check, how to switch off); Priya's one-page guide for approving drafts; Mike's voice-note guide for the quote assistant; access list, supplier register and data record; running costs (about £47/month) and renewal dates; support terms and contact.
+
+**Model handover note: Hartwell Quote Assistant (extract)**
+
+> **What it does:** turns your site voice notes into a draft scope and quote in Hartwell's wording, using only prices from the price list.
+>
+> **How to use it:** after each visit, open the Claude app on your phone, choose the "Hartwell Quote Assistant" project, press the microphone and walk the job in order: room by room, saying measurements out loud and "check" when you're unsure. Paste or send it, and the draft comes back in about a minute.
+>
+> **Before you send any quote:** check every price; fill in every [PRICE NEEDED]; resolve every [CHECK]; read the exclusions; make sure access, scaffolding, skips and parking are covered.
+>
+> **Keeping it accurate:** Priya updates the price list on the first Monday of each month and changes the date at the top. Upload the new version to the project and delete the old one.
+>
+> **If something looks wrong:** don't send it. Write the quote as you used to and email the voice note and the draft to support so it can be fixed.
+>
+> **Switching off:** simply stop using the project. Nothing is sent automatically.
+
+**First monthly report (example):** 52 enquiries, average first reply 1 hour 50 minutes (was 2–3 days); 16 quotes, average sent 3 days after visit (was up to 14); 7 follow-ups sent, 2 quotes revived; Mike's estimate: Sunday evenings free; costs £44; one issue (Checkatrade email format changed, fixed same day); idea for next month: phase 2 invoice extraction, saving Priya most of a day a week, £1,150.
+
+</details>
+
+### Marking your own work
+
+Use this checklist to judge your answers against the model. A strong capstone does all of these:
+
+- **Uses the client's own words and numbers** throughout, without inventing statistics.
+- **Puts the owner's biggest pain first**, even if another idea scores higher on paper.
+- **Spots the data-quality problem** (the 2023 price list) and builds fixing it into the plan.
+- **Keeps every customer-facing output behind human approval**, and keeps prices out of the AI's hands.
+- **Uses profit, not turnover**, includes all running costs, and leads with the cautious case.
+- **Has a scope with clear exclusions and measurable acceptance criteria.**
+- **Covers data protection and security**: lawful basis, minimisation, DPAs, MFA, keys, offboarding, and the bank-detail fraud risk Priya mentioned.
+- **Works on a phone** for the people who'll actually use it.
+- **Plans phase 2** so the relationship continues through a retainer.
+
+If you missed two or more of these, revisit the related lessons (the lesson links are in each step) and redo that step. If you got them all, you're ready to run this process for a real client.
+
+<Callout type="tip">
+Turn your completed capstone into a portfolio piece: a two-page anonymised case study of the approach (not of a real client) that shows prospects how you work.
+</Callout>
+
+## Worked example: how the model answer handles the hard parts
+
+*Fictional business; an illustrative example.*
+
+Three choices in the model answer are worth noticing:
+- **Mike's "no robots" concern** is answered by design, not argument: every customer-facing message is a draft that a person approves, and prices only come from his own list.
+- **The ROI case leads with time saved only**, because extra jobs are uncertain, and still pays back in about two and a half months.
+- **Phase 2 is held back.** Invoice extraction scores highest on the AI-shaped criteria, but it doesn't address Mike's main pain (quotes and weekends). Starting with what the owner cares about most builds the trust to do the rest.
+
+## Tools
+
+<Callout type="changes" title="Changes fast: checked 3 December 2026">
+The tool costs in the model answer are illustrative. Check current prices for each tool and plan before presenting a real business case.
+</Callout>
+
+| Tool | Used for | Approximate UK cost 🔄 |
+|---|---|---|
+| **Opportunity scorer, ROI and pricing calculators** ([Tools page](/tools)) | Steps 3–5 | Free |
+| **Make** | Enquiry and follow-up scenarios | Core about £9–£12/month |
+| **Claude Projects (or custom GPT)** | Quote assistant | About £20–£25/month |
+| **Microsoft 365 Business Standard** | Shared mailbox and drafts | Existing subscription |
+| **Toolkit templates** ([Toolkit](/toolkit)) | Discovery, scoring, ROI, proposal and handover templates | Free |
+
+## Hands-on exercise
+
+<Exercise minutes={40} title="Complete the Hartwell engagement">
+
+Work through Steps 1–7 above, writing your own short answer to each task **before** opening the model answer. Then compare, and write down the three biggest differences between your work and the model.
+
+**Expected result:** seven short deliverables (pain list, process map, scored opportunities, ROI case with a cautious payback, one-page business case and scope, three-week build plan with data and security steps, handover outline) and a list of three differences with what you'd change. If your cautious payback is far shorter than about two to three months, check whether you used turnover instead of profit or forgot running costs.
+
+</Exercise>
+
+## Common mistakes
+
+1. **Opening the model answer first.** You learn far more by attempting it.
+2. **Starting with the highest-scoring idea** rather than the owner's biggest pain.
+3. **Optimistic ROI** using turnover or ignoring running costs.
+4. **Forgetting data protection and security** in the build plan.
+5. **Scopes without exclusions or acceptance criteria.**
+
+## Key takeaways
+
+- A complete engagement runs **discovery → map → score → ROI → proposal → build plan → handover**.
+- Answer the owner's concerns **by design**: approval steps, their own prices, measurable pilots.
+- Lead the business case with the **most cautious credible numbers**.
+- Start with the **owner's biggest pain**, then use trust to tackle the rest in phases.
