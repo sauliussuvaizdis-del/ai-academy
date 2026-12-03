@@ -1,0 +1,67 @@
+{
+  "id": "m00",
+  "title": "Module 0 quiz: Orientation",
+  "kind": "module",
+  "questions": [
+    { "id": "q1", "type": "single", "prompt": "Which sequence best describes the route through this course?",
+      "options": [
+        { "id": "a", "text": "Selling → building → understanding AI", "correct": false, "explanation": "You can't sell or build well before you understand the technology and the client's problems." },
+        { "id": "b", "text": "Foundations → tools and skills → finding the work → building → data, ROI and pricing → sales and delivery → capstone", "correct": true, "explanation": "Correct. It mirrors a real client engagement." },
+        { "id": "c", "text": "Random order: pick any lesson", "correct": false, "explanation": "Later modules rely on earlier ones, especially Modules 0–5." },
+        { "id": "d", "text": "Exam first, then lessons", "correct": false, "explanation": "The exam comes last, after the capstone." } ] },
+    { "id": "q2", "type": "single", "prompt": "You switch to a new phone. How do you keep your course progress?",
+      "options": [
+        { "id": "a", "text": "Log in on the new phone.", "correct": false, "explanation": "There's no login." },
+        { "id": "b", "text": "Export progress on the old phone, then import the file on the new one.", "correct": true, "explanation": "Correct. My progress → Export, then Import on the new device." },
+        { "id": "c", "text": "It transfers automatically.", "correct": false, "explanation": "Progress is stored locally in the browser and doesn't sync." },
+        { "id": "d", "text": "It can't be kept.", "correct": false, "explanation": "It can, with export and import." } ] },
+    { "id": "q3", "type": "single", "prompt": "A tool price in a lesson is marked 🔄. What should you do before putting it in a client proposal?",
+      "options": [
+        { "id": "a", "text": "Use it as is: it was checked once.", "correct": false, "explanation": "Prices change often, and the check date may be months old." },
+        { "id": "b", "text": "Check the provider's current pricing page and confirm VAT and billing terms.", "correct": true, "explanation": "Correct. 🔄 means changes fast, so verify first." },
+        { "id": "c", "text": "Double it to be safe.", "correct": false, "explanation": "Guessing isn't professional. Check the real figure." },
+        { "id": "d", "text": "Leave tool costs out of proposals.", "correct": false, "explanation": "Clients need to know running costs. Include accurate figures." } ] },
+    { "id": "q4", "type": "single", "prompt": "Which free tool plans are enough for this course's exercises?",
+      "options": [
+        { "id": "a", "text": "None: you need paid plans from day one.", "correct": false, "explanation": "All exercises work on free tiers." },
+        { "id": "b", "text": "Free tiers of an AI assistant, Zapier and Make, plus a free Google or Microsoft account", "correct": true, "explanation": "Correct. Upgrade only when a client project needs it." },
+        { "id": "c", "text": "Only enterprise software", "correct": false, "explanation": "Enterprise software isn't needed for learning or for most small-business work." },
+        { "id": "d", "text": "A custom-built AI model", "correct": false, "explanation": "No custom models are needed (lesson 1.2)." } ] },
+    { "id": "q5", "type": "single", "prompt": "What did official UK data show about AI adoption by business size?",
+      "options": [
+        { "id": "a", "text": "Small firms adopt AI faster than large firms.", "correct": false, "explanation": "The reverse: larger firms are more likely to use AI." },
+        { "id": "b", "text": "Larger firms are much more likely to use AI than small firms.", "correct": true, "explanation": "Correct. Small firms lag behind, which is your opportunity." },
+        { "id": "c", "text": "No business uses AI yet.", "correct": false, "explanation": "Adoption is growing. Around three in ten businesses reported using some AI in mid-2026 (ONS)." },
+        { "id": "d", "text": "All businesses already use AI fully.", "correct": false, "explanation": "Far from it, especially among small firms." } ] },
+    { "id": "q6", "type": "scenario", "scenario": "You're preparing a proposal and want to cite how many businesses use AI. A blog post gives one figure, and the latest ONS release gives another.", "prompt": "What should you do?",
+      "options": [
+        { "id": "a", "text": "Use whichever number makes the case strongest.", "correct": false, "explanation": "Cherry-picking undermines trust if the client checks." },
+        { "id": "b", "text": "Use the official source (ONS or DSIT), quote it accurately with its date, and avoid unsourced figures.", "correct": true, "explanation": "Correct. Official, dated and accurately quoted, which matches this course's accuracy rules." },
+        { "id": "c", "text": "Make up a round number.", "correct": false, "explanation": "Never invent statistics." },
+        { "id": "d", "text": "Average the two.", "correct": false, "explanation": "Averaging two sources that measure different things produces a meaningless number." } ] },
+    { "id": "q7", "type": "single", "prompt": "Which opening line best positions a consultant with a construction background to a builder?",
+      "options": [
+        { "id": "a", "text": "'I'm an AI consultant specialising in agentic workflows.'", "correct": false, "explanation": "Jargon, and it hides your strongest credential." },
+        { "id": "b", "text": "'I ran residential projects for 15 years; now I set up simple systems that get your quotes out faster.'", "correct": true, "explanation": "Correct. Trade background first, then an outcome they care about." },
+        { "id": "c", "text": "'AI will replace your office staff.'", "correct": false, "explanation": "Threatening and inaccurate. It also alienates the people who'll use the system." },
+        { "id": "d", "text": "'I can automate everything.'", "correct": false, "explanation": "An over-promise that will come back to bite you." } ] },
+    { "id": "q8", "type": "multi", "prompt": "Which alternatives might a small-business owner use instead of you? Choose all that apply.",
+      "options": [
+        { "id": "a", "text": "Doing it themselves", "correct": true, "explanation": "Yes. It's free, but they're short of time and know-how." },
+        { "id": "b", "text": "AI built into their existing software", "correct": true, "explanation": "Yes. It's useful, but it covers one tool, not the whole workflow." },
+        { "id": "c", "text": "A large agency or IT firm", "correct": true, "explanation": "Yes. They're capable, but often priced for bigger clients." },
+        { "id": "d", "text": "A marketplace freelancer", "correct": true, "explanation": "Yes. Cheap builds, but usually without discovery or ongoing support." } ] },
+    { "id": "q9", "type": "single", "prompt": "Why is a low-cost website refresh a useful door-opener?",
+      "options": [
+        { "id": "a", "text": "Websites are where all the profit is.", "correct": false, "explanation": "The refresh is the entry point. The ongoing AI work and retainers are often more valuable." },
+        { "id": "b", "text": "Many trades sites have slow-answered contact forms, so the refresh naturally leads to an AI enquiry-reply build and ongoing support.", "correct": true, "explanation": "Correct. It's a natural upsell path (lessons 8.1 and 8.10)." },
+        { "id": "c", "text": "AI can only be used on websites.", "correct": false, "explanation": "AI is used across the business, not just on websites." },
+        { "id": "d", "text": "It avoids the need for discovery.", "correct": false, "explanation": "Discovery is still what finds the most valuable work." } ] },
+    { "id": "q10", "type": "single", "prompt": "Which is the best positioning statement?",
+      "options": [
+        { "id": "a", "text": "'AI solutions for every business, everywhere.'", "correct": false, "explanation": "Too broad to be memorable or credible." },
+        { "id": "b", "text": "'I help building firms in Hertfordshire answer every enquiry the same day and get quotes out faster, using simple AI tools, without losing the personal touch.'", "correct": true, "explanation": "Correct. It names a specific sector and area, clear outcomes, plain English, and addresses a fear." },
+        { "id": "c", "text": "'Cutting-edge generative AI transformation consultancy.'", "correct": false, "explanation": "Jargon with no outcome or audience." },
+        { "id": "d", "text": "'Cheapest AI in the UK.'", "correct": false, "explanation": "Competing on price alone attracts the wrong clients and squeezes your margin." } ] }
+  ]
+}

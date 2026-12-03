@@ -1,0 +1,58 @@
+{
+  "id": "l00-02",
+  "title": "Lesson 0.2 quiz",
+  "kind": "lesson",
+  "questions": [
+    {
+      "id": "q1", "type": "single",
+      "prompt": "According to the UK government's AI adoption research, what were the most commonly cited barriers to businesses adopting AI?",
+      "options": [
+        { "id": "a", "text": "AI being illegal for small businesses", "correct": false, "explanation": "There's no such ban. Regulation was a concern for some, but not the top barrier." },
+        { "id": "b", "text": "Not having identified a need, and limited AI skills", "correct": true, "explanation": "Correct, and these are exactly what a consultant solves through discovery, building and training." },
+        { "id": "c", "text": "Lack of internet access", "correct": false, "explanation": "Not among the main barriers reported." },
+        { "id": "d", "text": "AI tools being unavailable in the UK", "correct": false, "explanation": "The main tools are widely available in the UK." }
+      ]
+    },
+    {
+      "id": "q2", "type": "single",
+      "prompt": "What do small-business owners primarily want to buy?",
+      "options": [
+        { "id": "a", "text": "The latest AI model", "correct": false, "explanation": "Few owners care which model is used." },
+        { "id": "b", "text": "Outcomes: time back, faster replies, more jobs won, fewer errors", "correct": true, "explanation": "Correct. Sell outcomes in hours and pounds. AI is how you deliver them." },
+        { "id": "c", "text": "A technical explanation of AI", "correct": false, "explanation": "A short plain-English explanation helps trust, but it isn't what they're buying." },
+        { "id": "d", "text": "As many automations as possible", "correct": false, "explanation": "More isn't better. The right few, well built, are what matter." }
+      ]
+    },
+    {
+      "id": "q3", "type": "scenario",
+      "scenario": "A roofing firm owner says: 'Why would I pay you? Our job-management software has AI built in now.'",
+      "prompt": "Which response best reflects your positioning?",
+      "options": [
+        { "id": "a", "text": "'That built-in AI is useless.'", "correct": false, "explanation": "Dismissive and probably untrue. Built-in AI can be useful." },
+        { "id": "b", "text": "'Great: let's make the most of what you already pay for. I look at the whole workflow, from enquiry to invoice, find where time leaks between tools, set things up your way and train the team.'", "correct": true, "explanation": "Correct. You value what they have and position yourself as joining up the whole workflow." },
+        { "id": "c", "text": "'You should cancel that software and use mine.'", "correct": false, "explanation": "You aren't a software reseller, and ripping out tools that work rarely makes sense." },
+        { "id": "d", "text": "'AI is the future, you'll be left behind.'", "correct": false, "explanation": "Fear-based hype doesn't answer the question." }
+      ]
+    },
+    {
+      "id": "q4", "type": "single",
+      "prompt": "Why start with one sector and one area?",
+      "options": [
+        { "id": "a", "text": "It's a legal requirement.", "correct": false, "explanation": "There's no such requirement." },
+        { "id": "b", "text": "You reuse discovery questions, builds and case studies, so each project gets faster and more profitable, and your message is more memorable.", "correct": true, "explanation": "Correct. A narrow niche compounds your efficiency and credibility." },
+        { "id": "c", "text": "AI only works for construction.", "correct": false, "explanation": "AI works across sectors. Narrowing is a business strategy." },
+        { "id": "d", "text": "Other sectors don't need AI.", "correct": false, "explanation": "They do. You'll expand to them once you have repeatable results." }
+      ]
+    },
+    {
+      "id": "q5", "type": "multi",
+      "prompt": "Which construction skills transfer directly to AI consulting? Choose all that apply.",
+      "options": [
+        { "id": "a", "text": "Programming works: sequencing and dependencies", "correct": true, "explanation": "Yes. It maps onto designing automations: triggers, steps and handoffs." },
+        { "id": "b", "text": "Risk assessments and method statements", "correct": true, "explanation": "Yes. It maps onto the traffic-light check and safe build design." },
+        { "id": "c", "text": "Scoping, variations and keeping to budget", "correct": true, "explanation": "Yes. It maps onto proposals and scopes that prevent scope creep." },
+        { "id": "d", "text": "Speaking the language of trades", "correct": true, "explanation": "Yes. That gives you instant credibility with your first target market." }
+      ]
+    }
+  ]
+}

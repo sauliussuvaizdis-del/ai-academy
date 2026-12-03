@@ -248,6 +248,37 @@
       "definition": "What something saves or earns compared with what it costs, often shown as a percentage or a payback period.",
       "example": "Spend £1,500, save £575 a month: payback in under three months.",
       "lesson": "1.5"
+    },
+    {
+      "id": "sme",
+      "term": "SME (small and medium-sized enterprise)",
+      "definition": "A business with fewer than 250 employees. Small businesses have fewer than 50; micro businesses fewer than 10.",
+      "lesson": "0.2"
+    },
+    {
+      "id": "discovery",
+      "term": "Discovery",
+      "definition": "The first stage of an engagement: understanding how a business works, where time and money leak, and which problems are worth solving.",
+      "example": "A fixed-price discovery session and report.",
+      "lesson": "0.2"
+    },
+    {
+      "id": "positioning-statement",
+      "term": "Positioning statement",
+      "definition": "A one-sentence description of who you help, where, with what outcome and without what fear.",
+      "lesson": "0.2"
+    },
+    {
+      "id": "retainer",
+      "term": "Retainer",
+      "definition": "A regular monthly fee for ongoing support, monitoring and small improvements after a build.",
+      "lesson": "0.2"
+    },
+    {
+      "id": "automation-platform",
+      "term": "Automation platform",
+      "definition": "No-code software that connects apps and runs sequences of steps automatically, such as Zapier, Make or Power Automate.",
+      "lesson": "0.1"
     }
   ]
 }
