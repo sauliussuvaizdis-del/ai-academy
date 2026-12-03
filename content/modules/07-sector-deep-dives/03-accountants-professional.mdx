@@ -1,0 +1,111 @@
+---
+title: "Accountants, bookkeepers and professional services"
+module: 7
+lesson: "7.3"
+minutes: 7
+objectives:
+  - Describe the workflows of small accountancy, bookkeeping and professional-services firms
+  - Identify their top five AI opportunities and the confidentiality limits that apply
+  - Handle the objections of a cautious, detail-focused professional
+lastChecked: 2026-12-03
+quiz: l07-03
+---
+
+## Why this matters
+
+Accountants and bookkeepers are natural allies: they already work with your trades clients and can refer you. Small practices are also good clients in their own right, with document-heavy, deadline-driven work that suits AI well. But they are cautious professionals bound by confidentiality, so you have to earn their trust with careful, well-controlled builds.
+
+## Core explanation
+
+### How a small practice works
+
+Small accountancy and bookkeeping practices (and similar firms such as solicitors, surveyors and architects) share a pattern: **chase information from clients, process it, check it, and deliver advice or a document before a deadline**.
+
+```mermaid
+flowchart TB
+  A["Onboard client<br/>ID checks, engagement letter"] --> B["Chase records<br/>receipts, statements, questions"]
+  B --> C["Process<br/>bookkeeping, returns,<br/>accounts, drafts"]
+  C --> D["Review by<br/>qualified person"]
+  D --> E["Deliver and explain<br/>to the client"]
+  E --> B
+```
+
+The biggest time sink is usually **chasing**: missing receipts, unanswered questions and clients who send everything the day before the deadline. The second is **explaining**: turning technical output into plain English for clients.
+
+### The top five opportunities
+
+| # | Opportunity | Difficulty (1–5) |
+|---|---|---|
+| 1 | **Automated document and information chasing** before deadlines, with personalised reminders | 2 |
+| 2 | **Email triage and drafted replies** to routine client questions, for review | 2–3 |
+| 3 | **Plain-English summaries** of accounts, management figures or letters for clients | 1–2 |
+| 4 | **Meeting notes and actions** from client calls (with consent) | 1 |
+| 5 | **Document extraction** from bank statements, invoices and receipts | 2–3 |
+
+Many practices already use **practice-management software** (such as Karbon, TaxDome, Senta or IRIS) and **receipt-capture tools** (Dext, Hubdoc, AutoEntry). As with trades, start by checking what's already included.
+
+### Confidentiality and professional standards
+
+Accountants are bound by their professional body's code of ethics (for example ICAEW, ACCA or AAT), which includes confidentiality. Solicitors have stricter duties still. That means:
+
+- Client data only goes into AI tools with **business-grade data terms**, where data isn't used for training and a data processing agreement is in place (Module 9).
+- **Professional judgement stays with the professional.** AI drafts and summarises; qualified people review and sign.
+- They may need to tell clients how AI is used. Help them write a short, honest statement.
+
+<Callout type="money">
+Accountants are referral gold. Offer a practice a discounted build in exchange for being able to say "used by X & Co" and an introduction to three of their trades clients. One accountant can open a dozen doors.
+</Callout>
+
+### Common objections
+
+- **"Our data is too sensitive."** "Agreed, which is why we'll use business plans with proper data terms, and keep the most sensitive data out of general AI altogether."
+- **"We need to be 100% accurate."** "So do I. AI drafts the chasing emails and summaries; your team reviews anything technical before it leaves."
+
+## Worked example: Marsh & Kaur Bookkeeping
+
+*Fictional business; all figures are an illustrative example.*
+
+**Marsh & Kaur Bookkeeping** in Leicester has three staff and 140 clients, mainly sole traders and small trades firms. In the weeks before each VAT deadline, staff spend about 20 hours chasing missing receipts and statements.
+
+The consultant connected their client spreadsheet to Make. Fourteen days before each client's deadline, an automation checks what's missing (from a simple checklist column), drafts a personalised email listing exactly those items, and puts it in the staff member's drafts. Gentle follow-ups go at 7 and 3 days, also as drafts for approval, which the practice later switched to automatic for clients who had agreed to reminders.
+
+**Outcome (illustrative):** chasing time fell from about 20 hours to 7 hours per quarter, and the number of last-minute submissions dropped. The practice then referred four of its trades clients.
+
+## Tools
+
+<Callout type="changes" title="Changes fast: checked 3 December 2026">
+Practice-management prices are usually per user or per client and change regularly. Check current vendor pages.
+</Callout>
+
+| Tool | What it does | Approximate UK cost 🔄 |
+|---|---|---|
+| **Karbon, TaxDome, Senta, IRIS** | Practice management: workflow, client portals, reminders | Roughly £20–£90 per user per month, depending on product and plan |
+| **Dext, Hubdoc, AutoEntry** | Receipt and invoice capture and extraction | Hubdoc is included with Xero plans; others from about £20–£50/month for small practices |
+| **Microsoft 365 Copilot or Gemini in Workspace** | Email drafting and summarising inside existing tools | About £20–£25 per user per month on top of the base plan |
+| **Make or Zapier** | Chasing automations from a spreadsheet or practice system | Free tiers; paid from about £10–£30/month |
+
+## Hands-on exercise
+
+<Exercise minutes={10} title="Write a chasing sequence">
+
+Using an AI assistant, draft a three-email chasing sequence for a bookkeeper's clients who haven't sent their quarterly receipts. Use a fictional client name and a deadline.
+
+<PromptBox text={"You're writing for a friendly UK bookkeeping practice. Draft three short emails to a sole-trader client, [name], who hasn't sent [list of missing items] for their VAT return due on [date]. Email 1 goes 14 days before, email 2 at 7 days, email 3 at 3 days. Keep each under 90 words, warm but clear, with a specific list of what's missing and how to send it. No threats, no jargon."} />
+
+**Expected result:** three short emails that get progressively more direct, each listing the exact missing items and the deadline, with a clear way to send documents. Check them for accuracy and tone as if you were the bookkeeper.
+
+</Exercise>
+
+## Common mistakes
+
+1. **Treating confidentiality casually.** Use business-grade tools and say so clearly.
+2. **Automating professional judgement.** Tax and legal conclusions stay with qualified people.
+3. **Ignoring practice software.** Many reminders and portals already exist.
+4. **Missing the referral opportunity.** Practices know dozens of small businesses.
+
+## Key takeaways
+
+- Small practices **chase, process, review and explain**, all against deadlines.
+- Top opportunities: **chasing automation, email triage, plain-English summaries, meeting notes and document extraction**.
+- **Confidentiality and professional judgement** set the limits: business-grade tools, human sign-off.
+- Accountants and bookkeepers are **excellent referral partners** for trades clients.

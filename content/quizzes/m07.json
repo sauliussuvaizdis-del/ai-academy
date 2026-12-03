@@ -1,0 +1,380 @@
+{
+ "id": "m07",
+ "title": "Module 7 quiz: Sector Deep-Dives",
+ "kind": "module",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "Across almost every sector, what's the usual first step before building?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Check and set up the sector software the client already pays for",
+     "correct": true,
+     "explanation": "Correct: job apps, CRMs, booking systems, platforms."
+    },
+    {
+     "id": "b",
+     "text": "Buy new software",
+     "correct": false,
+     "explanation": "Usually unnecessary."
+    },
+    {
+     "id": "c",
+     "text": "Build a custom AI agent",
+     "correct": false,
+     "explanation": "Rarely the first step."
+    },
+    {
+     "id": "d",
+     "text": "Run an advertising campaign",
+     "correct": false,
+     "explanation": "Not part of discovery."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "In a small trades firm, who usually sits on the critical path of almost everything?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The owner",
+     "correct": true,
+     "explanation": "Correct. Taking work off their path is the aim."
+    },
+    {
+     "id": "b",
+     "text": "The accountant",
+     "correct": false,
+     "explanation": "Not involved day to day."
+    },
+    {
+     "id": "c",
+     "text": "The customer",
+     "correct": false,
+     "explanation": "Not on the firm's critical path."
+    },
+    {
+     "id": "d",
+     "text": "The supplier",
+     "correct": false,
+     "explanation": "Important, but not central."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "single",
+   "prompt": "Which sector has a hard line on allergen information?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Hospitality",
+     "correct": true,
+     "explanation": "Correct. AI never answers allergens itself."
+    },
+    {
+     "id": "b",
+     "text": "Retail clothing",
+     "correct": false,
+     "explanation": "Not the main allergen concern."
+    },
+    {
+     "id": "c",
+     "text": "Accountancy",
+     "correct": false,
+     "explanation": "Not relevant."
+    },
+    {
+     "id": "d",
+     "text": "Roofing",
+     "correct": false,
+     "explanation": "Not relevant."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "single",
+   "prompt": "Which sector handles special category health data?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Clinics such as physio, dental and aesthetics",
+     "correct": true,
+     "explanation": "Correct. Extra care is needed."
+    },
+    {
+     "id": "b",
+     "text": "Builders",
+     "correct": false,
+     "explanation": "Not usually health data."
+    },
+    {
+     "id": "c",
+     "text": "Cafés",
+     "correct": false,
+     "explanation": "Not usually health data."
+    },
+    {
+     "id": "d",
+     "text": "Garden centres",
+     "correct": false,
+     "explanation": "Not usually health data."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "multi",
+   "prompt": "Which are good referral partners for a trades-focused consultant? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Accountants and bookkeepers",
+     "correct": true,
+     "explanation": "Yes. They know many small firms."
+    },
+    {
+     "id": "b",
+     "text": "Builders' merchants",
+     "correct": true,
+     "explanation": "Yes. Trades visit them daily."
+    },
+    {
+     "id": "c",
+     "text": "Trade associations and local networks",
+     "correct": true,
+     "explanation": "Yes. Good for introductions."
+    },
+    {
+     "id": "d",
+     "text": "Competitors' customers' private data lists",
+     "correct": false,
+     "explanation": "No. Using such data would breach privacy law."
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "type": "scenario",
+   "scenario": "An agency's tenant maintenance requests take 15 minutes each, 120 a month.",
+   "prompt": "Roughly how many hours a month would cutting handling to 6 minutes save?",
+   "options": [
+    {
+     "id": "a",
+     "text": "About 18 hours",
+     "correct": true,
+     "explanation": "Correct: 9 minutes × 120 = 1,080 minutes."
+    },
+    {
+     "id": "b",
+     "text": "About 2 hours",
+     "correct": false,
+     "explanation": "Too low: 9 minutes saved × 120 requests is far more."
+    },
+    {
+     "id": "c",
+     "text": "About 120 hours",
+     "correct": false,
+     "explanation": "Too high: that would be the whole handling time and more."
+    },
+    {
+     "id": "d",
+     "text": "None",
+     "correct": false,
+     "explanation": "The saving is real."
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "type": "single",
+   "prompt": "What makes a sector package easy for an owner to buy?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A simple, fixed-price set of builds that solve known pains, with a monthly support fee",
+     "correct": true,
+     "explanation": "Correct: a simple, fixed-price set of builds that solve known pains, with a monthly support fee."
+    },
+    {
+     "id": "b",
+     "text": "An hourly rate with no estimate",
+     "correct": false,
+     "explanation": "Creates uncertainty."
+    },
+    {
+     "id": "c",
+     "text": "A 40-page technical document",
+     "correct": false,
+     "explanation": "Owners won't read it."
+    },
+    {
+     "id": "d",
+     "text": "Free work forever",
+     "correct": false,
+     "explanation": "Not sustainable."
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "type": "single",
+   "prompt": "What should an AI never do in property listings?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Invent features not in the agent's notes",
+     "correct": true,
+     "explanation": "Correct. Listings must not mislead."
+    },
+    {
+     "id": "b",
+     "text": "Improve the grammar",
+     "correct": false,
+     "explanation": "That's fine."
+    },
+    {
+     "id": "c",
+     "text": "Suggest a headline",
+     "correct": false,
+     "explanation": "Fine, with checking."
+    },
+    {
+     "id": "d",
+     "text": "Format bullet points",
+     "correct": false,
+     "explanation": "Formatting is a safe, useful task for AI."
+    }
+   ]
+  },
+  {
+   "id": "q9",
+   "type": "multi",
+   "prompt": "Which messages can usually run automatically once set up? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Appointment reminders",
+     "correct": true,
+     "explanation": "Yes. Fixed and low risk."
+    },
+    {
+     "id": "b",
+     "text": "Certificate renewal reminders to staff",
+     "correct": true,
+     "explanation": "Yes. Internal and rule-based."
+    },
+    {
+     "id": "c",
+     "text": "Booking links sent after a missed call",
+     "correct": true,
+     "explanation": "Yes. Low risk."
+    },
+    {
+     "id": "d",
+     "text": "Replies to complaints",
+     "correct": false,
+     "explanation": "No. Those need a person."
+    }
+   ]
+  },
+  {
+   "id": "q10",
+   "type": "single",
+   "prompt": "What's the main lesson from the Hollins Garden & Home example?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Bulk AI writing works when it's fed facts and checked in batches",
+     "correct": true,
+     "explanation": "Correct: bulk AI writing works when it's fed facts and checked in batches."
+    },
+    {
+     "id": "b",
+     "text": "AI should publish without checks",
+     "correct": false,
+     "explanation": "The checks were essential."
+    },
+    {
+     "id": "c",
+     "text": "Descriptions don't matter",
+     "correct": false,
+     "explanation": "They help customers and search."
+    },
+    {
+     "id": "d",
+     "text": "Only experts can write descriptions",
+     "correct": false,
+     "explanation": "AI plus checks worked well."
+    }
+   ]
+  },
+  {
+   "id": "q11",
+   "type": "single",
+   "prompt": "An accountant worries about confidentiality. What's the right response?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Use business-grade tools with proper data terms, keep the most sensitive data out, and keep human review",
+     "correct": true,
+     "explanation": "Correct: use business-grade tools with proper data terms, keep the most sensitive data out, and keep human review."
+    },
+    {
+     "id": "b",
+     "text": "Say AI is completely safe",
+     "correct": false,
+     "explanation": "Hype that undermines trust."
+    },
+    {
+     "id": "c",
+     "text": "Use free consumer accounts",
+     "correct": false,
+     "explanation": "Unsuitable for client data."
+    },
+    {
+     "id": "d",
+     "text": "Avoid AI entirely",
+     "correct": false,
+     "explanation": "There are safe, valuable uses."
+    }
+   ]
+  },
+  {
+   "id": "q12",
+   "type": "single",
+   "prompt": "Which no-show reduction tools are usually built into booking systems?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Deposits and automatic reminders",
+     "correct": true,
+     "explanation": "Correct. Switch them on first."
+    },
+    {
+     "id": "b",
+     "text": "Phone calls from the owner",
+     "correct": false,
+     "explanation": "Manual, not built in."
+    },
+    {
+     "id": "c",
+     "text": "Penalty letters",
+     "correct": false,
+     "explanation": "Not a standard feature."
+    },
+    {
+     "id": "d",
+     "text": "Nothing",
+     "correct": false,
+     "explanation": "Most include reminders."
+    }
+   ]
+  }
+ ]
+}

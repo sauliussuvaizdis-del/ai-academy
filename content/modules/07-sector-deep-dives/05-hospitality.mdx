@@ -1,0 +1,100 @@
+---
+title: "Restaurants, cafés and hospitality"
+module: 7
+lesson: "7.5"
+minutes: 6
+objectives:
+  - Describe the front-of-house and back-of-house workflows of a small hospitality business
+  - Identify the top five AI opportunities, including allergen safety limits
+  - Put together a simple hospitality package
+lastChecked: 2026-12-03
+quiz: l07-05
+---
+
+## Why this matters
+
+Independent restaurants, cafés, pubs and caterers run on thin margins, long hours and constant interruptions. Owners rarely have time for admin, and phone calls during service are a real cost. Small, reliable automations that protect bookings and reduce admin are easy to sell, as long as you respect the one area where AI must never be trusted on its own: allergens.
+
+## Core explanation
+
+### Two halves of the business
+
+- **Front of house:** bookings, enquiries (functions, large groups, opening hours, dietary questions), reviews, social media.
+- **Back of house:** rotas, stock and ordering, supplier invoices, food safety records, menus and costings.
+
+```mermaid
+flowchart TB
+  A["Enquiries and bookings<br/>phone, web, Instagram,<br/>Google"] --> B["Service"]
+  B --> C["Reviews and<br/>social posts"]
+  D["Supplier invoices,<br/>stock, rotas"] --> E["Weekly figures:<br/>sales, wage %, food cost %"]
+  B --> E
+```
+
+### The top five opportunities
+
+| # | Opportunity | Difficulty (1–5) |
+|---|---|---|
+| 1 | **Booking system and phone**: online booking everywhere, an answering message or AI receptionist for opening hours and booking links | 1–3 |
+| 2 | **Function and group enquiries**: AI-drafted replies with packages and prices, for approval | 2 |
+| 3 | **Review replies** drafted for the owner's approval | 1 |
+| 4 | **Supplier invoice extraction** into a spreadsheet for food-cost tracking | 2–3 |
+| 5 | **Weekly figures summary**: sales, wage percentage and food cost from the till and rota | 3 |
+
+### Allergens: a hard line
+
+Under UK food law, businesses must give accurate allergen information for the 14 regulated allergens, and pre-packed-for-direct-sale food needs full ingredient labelling (often called "Natasha's Law"). **Never let an AI chatbot or auto-reply answer allergen questions from its own knowledge.** The safe pattern is: the AI says "Please speak to our team about allergies", or links to the business's own checked allergen matrix, and staff confirm in person.
+
+<Callout type="warning">
+A wrong allergen answer can kill someone. Build every hospitality bot so that any mention of allergies, intolerances or dietary needs is handed to a person or pointed to the official allergen information. Test this specifically.
+</Callout>
+
+### Common objections
+
+- **"We're too busy to change anything."** "Everything happens outside service. The first fix takes one afternoon."
+- **"Our customers like ringing us."** "Keep that, but stop the phone interrupting service: callers get the booking link by text if you don't answer."
+
+## Worked example: The Copper Kettle Café
+
+*Fictional business; all figures are an illustrative example.*
+
+**The Copper Kettle** in York is a 40-cover café with a small private room for functions. The owner, Priya Shah, answered around 25 function enquiries a month by email at night, each taking 20 minutes. Many asked the same questions.
+
+The consultant created a Claude Project with the café's function packages, prices, minimum numbers, deposit terms and room details. Priya pastes each enquiry in and gets a draft reply in her style, which she checks and sends. Allergen questions are always answered with "We'll go through your group's dietary needs with you directly", followed by a phone call.
+
+**Outcome (illustrative):** reply time per enquiry fell from 20 to about 5 minutes, saving around 6 hours a month. Faster replies helped convert more Christmas bookings.
+
+## Tools
+
+<Callout type="changes" title="Changes fast: checked 3 December 2026">
+Booking platforms use a mix of monthly fees and per-cover charges for bookings that come through their networks. Check each vendor's current UK plans.
+</Callout>
+
+| Tool | What it does | Approximate UK cost 🔄 |
+|---|---|---|
+| **ResDiary, OpenTable, SevenRooms, Collins** | Table booking, reminders, deposits | From roughly £40–£200+/month; some add per-cover fees for network bookings |
+| **Square, Lightspeed, Toast, Epos Now** | Till (EPOS), sales reports | Monthly fees plus card processing |
+| **Claude Projects or custom GPTs** | Function enquiry and review reply drafting | About £18–£25 per user per month |
+| **Dext or Hubdoc** | Supplier invoice capture | About £20–£50/month, or included with some accounting plans |
+
+## Hands-on exercise
+
+<Exercise minutes={8} title="Write a safe hospitality auto-reply">
+
+Draft the instructions for an AI assistant that replies to a café's Instagram and website enquiries. Include opening hours, booking link, function information and the allergen rule.
+
+**Expected result:** a short system prompt that covers the common questions, tells the AI never to answer allergen or dietary-safety questions itself, gives the exact hand-off wording, and tells it to pass anything it's unsure about to a person.
+
+</Exercise>
+
+## Common mistakes
+
+1. **Letting AI answer allergen questions.** Always hand off to a person or the official allergen information.
+2. **Adding complexity during service.** Builds must make service quieter, not busier.
+3. **Ignoring the till and booking system data.** Weekly figures usually come from tools they already have.
+
+## Key takeaways
+
+- Hospitality has **front-of-house** (bookings, enquiries, reviews) and **back-of-house** (invoices, stock, figures) opportunities.
+- Top wins: **booking and phone handling, function enquiries, review replies, invoice extraction and weekly figures**.
+- **Allergens are a hard line**: AI never answers them itself.
+- Keep builds simple and **outside service time**.

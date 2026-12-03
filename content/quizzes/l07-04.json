@@ -1,0 +1,163 @@
+{
+ "id": "l07-04",
+ "title": "Lesson 7.4 quiz",
+ "kind": "lesson",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "What's usually the first win for a salon or clinic?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Setting up the booking system properly: deposits, reminders and rebooking prompts",
+     "correct": true,
+     "explanation": "Correct. Often already paid for."
+    },
+    {
+     "id": "b",
+     "text": "A custom AI app",
+     "correct": false,
+     "explanation": "Overkill to start."
+    },
+    {
+     "id": "c",
+     "text": "A new website",
+     "correct": false,
+     "explanation": "Not the first lever."
+    },
+    {
+     "id": "d",
+     "text": "Hiring a receptionist",
+     "correct": false,
+     "explanation": "Try the system first."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "scenario",
+   "scenario": "A salon has 3 no-shows a week at an average £50.",
+   "prompt": "Roughly what does that cost per month?",
+   "options": [
+    {
+     "id": "a",
+     "text": "About £645 (3 × £50 × 4.3 weeks)",
+     "correct": true,
+     "explanation": "Correct. A clear number to show the owner."
+    },
+    {
+     "id": "b",
+     "text": "About £50",
+     "correct": false,
+     "explanation": "That's one appointment."
+    },
+    {
+     "id": "c",
+     "text": "About £150",
+     "correct": false,
+     "explanation": "That's one week."
+    },
+    {
+     "id": "d",
+     "text": "Nothing, because the slot is free",
+     "correct": false,
+     "explanation": "An empty slot is lost income."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "single",
+   "prompt": "Why is extra care needed at clinics?",
+   "options": [
+    {
+     "id": "a",
+     "text": "They handle health data, a special category under UK GDPR",
+     "correct": true,
+     "explanation": "Correct. Keep it out of general AI tools."
+    },
+    {
+     "id": "b",
+     "text": "Clinics can't use software",
+     "correct": false,
+     "explanation": "They use plenty."
+    },
+    {
+     "id": "c",
+     "text": "Clinic owners dislike AI",
+     "correct": false,
+     "explanation": "Not the reason."
+    },
+    {
+     "id": "d",
+     "text": "Health data is less sensitive",
+     "correct": false,
+     "explanation": "The opposite."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "multi",
+   "prompt": "Which are good AI opportunities for appointment businesses? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Instant replies to DMs with a booking link",
+     "correct": true,
+     "explanation": "Yes. Speed converts enquiries."
+    },
+    {
+     "id": "b",
+     "text": "Gap-filling messages to a waiting list",
+     "correct": true,
+     "explanation": "Yes. Fills empty slots."
+    },
+    {
+     "id": "c",
+     "text": "Review requests",
+     "correct": true,
+     "explanation": "Yes. Simple and valuable."
+    },
+    {
+     "id": "d",
+     "text": "AI-generated before-and-after photos",
+     "correct": false,
+     "explanation": "No. Misleading."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "single",
+   "prompt": "What should social posts for a salon use?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Real photos of real work, with client consent",
+     "correct": true,
+     "explanation": "Correct: real photos of real work, with client consent."
+    },
+    {
+     "id": "b",
+     "text": "AI-generated hairstyles presented as their work",
+     "correct": false,
+     "explanation": "Misleading to customers."
+    },
+    {
+     "id": "c",
+     "text": "Competitors' photos",
+     "correct": false,
+     "explanation": "Copyright and honesty problems."
+    },
+    {
+     "id": "d",
+     "text": "Stock images only",
+     "correct": false,
+     "explanation": "Less convincing than real work."
+    }
+   ]
+  }
+ ]
+}

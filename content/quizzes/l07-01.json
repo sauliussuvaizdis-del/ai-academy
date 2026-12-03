@@ -1,0 +1,163 @@
+{
+ "id": "l07-01",
+ "title": "Lesson 7.1 quiz",
+ "kind": "lesson",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "Which three opportunities should you usually lead with for a trades firm?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Enquiry handling, quote drafting and quote follow-ups",
+     "correct": true,
+     "explanation": "Correct. They win work and are quick to build."
+    },
+    {
+     "id": "b",
+     "text": "A knowledge chatbot, RAMS drafting and route optimisation",
+     "correct": false,
+     "explanation": "These are later, bigger bets once trust exists."
+    },
+    {
+     "id": "c",
+     "text": "A new website, a logo and a brochure",
+     "correct": false,
+     "explanation": "Useful perhaps, but they aren't the core AI opportunities."
+    },
+    {
+     "id": "d",
+     "text": "Payroll, pensions and HR",
+     "correct": false,
+     "explanation": "Low volume and outside the main pain points."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "Before building anything for a trades firm, what should you check?",
+   "options": [
+    {
+     "id": "a",
+     "text": "What their job-management software already includes but hasn't switched on",
+     "correct": true,
+     "explanation": "Correct. Quote and invoice reminders are often already paid for."
+    },
+    {
+     "id": "b",
+     "text": "Which van they drive",
+     "correct": false,
+     "explanation": "Not relevant to the build."
+    },
+    {
+     "id": "c",
+     "text": "Their competitors' websites",
+     "correct": false,
+     "explanation": "Useful context, but not the first check for builds."
+    },
+    {
+     "id": "d",
+     "text": "Whether they use Linux",
+     "correct": false,
+     "explanation": "Irrelevant for no-code builds."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "scenario",
+   "scenario": "A roofer sends 20 quotes a month and wins 5. Average job value is £1,800.",
+   "prompt": "Why does improving follow-up matter so much?",
+   "options": [
+    {
+     "id": "a",
+     "text": "One extra won job a month is worth £1,800 of revenue, often more than all the admin time saved",
+     "correct": true,
+     "explanation": "Correct. Conversion improvements usually dwarf time savings."
+    },
+    {
+     "id": "b",
+     "text": "It reduces the number of quotes",
+     "correct": false,
+     "explanation": "Follow-up doesn't reduce quote volume."
+    },
+    {
+     "id": "c",
+     "text": "It means the owner never has to visit sites",
+     "correct": false,
+     "explanation": "Site visits still happen."
+    },
+    {
+     "id": "d",
+     "text": "It doesn't matter",
+     "correct": false,
+     "explanation": "Even a small conversion rise is valuable."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "single",
+   "prompt": "An owner says 'my customers want to talk to me, not a robot'. Best response?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Agree, and explain the AI only drafts; they approve and send, just much faster",
+     "correct": true,
+     "explanation": "Correct. It keeps control with the owner and answers the fear."
+    },
+    {
+     "id": "b",
+     "text": "Tell them customers prefer robots",
+     "correct": false,
+     "explanation": "Untrue and dismissive."
+    },
+    {
+     "id": "c",
+     "text": "Drop the subject",
+     "correct": false,
+     "explanation": "You can answer the concern honestly."
+    },
+    {
+     "id": "d",
+     "text": "Promise the AI is indistinguishable from them",
+     "correct": false,
+     "explanation": "That's hype and undermines trust."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "multi",
+   "prompt": "Which are typical pain points in small trades firms? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Missed calls while on site",
+     "correct": true,
+     "explanation": "Yes. Very common and costly."
+    },
+    {
+     "id": "b",
+     "text": "Variations agreed verbally and not recorded",
+     "correct": true,
+     "explanation": "Yes. A major cause of final-account disputes."
+    },
+    {
+     "id": "c",
+     "text": "Quotes written late at night, days after the visit",
+     "correct": true,
+     "explanation": "Yes. Slow quotes lose jobs."
+    },
+    {
+     "id": "d",
+     "text": "Too many staff with nothing to do",
+     "correct": false,
+     "explanation": "Rarely the case; most are stretched."
+    }
+   ]
+  }
+ ]
+}

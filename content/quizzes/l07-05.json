@@ -1,0 +1,163 @@
+{
+ "id": "l07-05",
+ "title": "Lesson 7.5 quiz",
+ "kind": "lesson",
+ "questions": [
+  {
+   "id": "q1",
+   "type": "single",
+   "prompt": "How should a hospitality chatbot handle an allergen question?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Hand it to a person or point to the official checked allergen information",
+     "correct": true,
+     "explanation": "Correct. Never let AI answer allergens itself."
+    },
+    {
+     "id": "b",
+     "text": "Answer from the AI's general knowledge",
+     "correct": false,
+     "explanation": "Potentially fatal if wrong."
+    },
+    {
+     "id": "c",
+     "text": "Guess based on the menu name",
+     "correct": false,
+     "explanation": "Dangerous."
+    },
+    {
+     "id": "d",
+     "text": "Ignore the question",
+     "correct": false,
+     "explanation": "Unhelpful and unsafe."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "single",
+   "prompt": "Which back-of-house task suits AI well?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Extracting supplier invoice data for food-cost tracking",
+     "correct": true,
+     "explanation": "Correct. Repetitive document work."
+    },
+    {
+     "id": "b",
+     "text": "Tasting the food",
+     "correct": false,
+     "explanation": "Not possible."
+    },
+    {
+     "id": "c",
+     "text": "Cooking",
+     "correct": false,
+     "explanation": "Not an AI task."
+    },
+    {
+     "id": "d",
+     "text": "Signing food safety records without checks",
+     "correct": false,
+     "explanation": "Records must be genuine."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "scenario",
+   "scenario": "A café owner answers 25 function enquiries a month at 20 minutes each.",
+   "prompt": "What's a sensible build?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A Claude Project or custom GPT with packages, prices and terms that drafts replies for approval",
+     "correct": true,
+     "explanation": "Correct. Quick to set up, easy to control."
+    },
+    {
+     "id": "b",
+     "text": "A fully automatic reply with prices from AI",
+     "correct": false,
+     "explanation": "Prices must come from their packages, checked."
+    },
+    {
+     "id": "c",
+     "text": "A phone line",
+     "correct": false,
+     "explanation": "Doesn't solve the writing time."
+    },
+    {
+     "id": "d",
+     "text": "Nothing",
+     "correct": false,
+     "explanation": "There's a clear saving."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "multi",
+   "prompt": "Which are top hospitality opportunities? Choose all that apply.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Online booking and phone handling",
+     "correct": true,
+     "explanation": "Yes. Protects bookings during service."
+    },
+    {
+     "id": "b",
+     "text": "Review replies for approval",
+     "correct": true,
+     "explanation": "Yes. Quick and valuable."
+    },
+    {
+     "id": "c",
+     "text": "Weekly figures summary",
+     "correct": true,
+     "explanation": "Yes. Useful for wage and food cost control."
+    },
+    {
+     "id": "d",
+     "text": "Automated allergen advice",
+     "correct": false,
+     "explanation": "No. A hard line."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "single",
+   "prompt": "When should hospitality builds demand the owner's attention?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Outside service time",
+     "correct": true,
+     "explanation": "Correct. Builds should make service quieter."
+    },
+    {
+     "id": "b",
+     "text": "During the busiest service",
+     "correct": false,
+     "explanation": "That adds stress."
+    },
+    {
+     "id": "c",
+     "text": "Every 10 minutes",
+     "correct": false,
+     "explanation": "Far too much."
+    },
+    {
+     "id": "d",
+     "text": "Never: no approvals needed",
+     "correct": false,
+     "explanation": "Approvals still matter for customer replies."
+    }
+   ]
+  }
+ ]
+}

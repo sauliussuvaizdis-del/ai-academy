@@ -1,0 +1,105 @@
+---
+title: "Salons, clinics and appointment-based businesses"
+module: 7
+lesson: "7.4"
+minutes: 6
+objectives:
+  - Describe how appointment-based businesses lose time and money
+  - Identify the top five AI opportunities, starting with what booking systems already do
+  - Recognise the extra care needed with health and treatment information
+lastChecked: 2026-12-03
+quiz: l07-04
+---
+
+## Why this matters
+
+Hair and beauty salons, barbers, physiotherapists, dental and aesthetics clinics, personal trainers and dog groomers all sell time slots. Every empty slot is money lost for good. These businesses are numerous, owner-run and quick to see the value of fewer no-shows and fuller diaries.
+
+## Core explanation
+
+### Where the money leaks
+
+The whole business runs on the diary:
+
+```mermaid
+flowchart TB
+  A["Enquiry or booking<br/>(phone, Instagram DM,<br/>WhatsApp, booking app)"] --> B["Appointment<br/>confirmed"]
+  B --> C["Reminder"]
+  C --> D["Visit<br/>(or no-show)"]
+  D --> E["Aftercare, review<br/>request, rebooking"]
+  E --> A
+```
+
+The leaks are predictable:
+- **Missed calls and unanswered DMs** while staff are with clients.
+- **No-shows and late cancellations**: each one is an empty, unpaid slot.
+- **Gaps in the diary** that nobody fills.
+- **Clients who don't rebook** because nobody prompted them.
+
+### Booking software comes first
+
+Most salons and clinics already use booking software such as **Fresha, Phorest, Timely, Treatwell, Booksy, Square Appointments** or, for clinics, **Cliniko, Jane or Pabau**. These typically include online booking, reminders, deposits and marketing messages. Your first job is to make sure they're **set up and used properly**: deposits on, reminders on, rebooking prompts on.
+
+### The top five opportunities
+
+| # | Opportunity | Difficulty (1–5) |
+|---|---|---|
+| 1 | **Booking system optimisation**: deposits, reminders, rebooking prompts | 1 |
+| 2 | **Instant replies to DMs and missed calls** with a booking link | 2 |
+| 3 | **Gap-filling messages**: last-minute availability to a waiting list | 2 |
+| 4 | **Review requests and replies** | 1–2 |
+| 5 | **Social content** from real photos of work (with client consent) | 1–2 |
+
+### Health information needs extra care
+
+Clinics (physiotherapy, dental, aesthetics) handle **health data**, which is a special category of personal data under UK GDPR. Consultation notes, medical history and treatment records shouldn't go into general AI tools. Keep AI to booking, reminders and general marketing unless there's a proper lawful basis, a data processing agreement and clinical oversight (Module 9). Healthcare regulators also expect accurate advertising; aesthetics claims in particular must not mislead.
+
+<Callout type="tip">
+A simple way to show value: ask for last month's no-show count and average appointment value. Twelve no-shows at £45 is £540 a month of lost income. Deposits and two reminders often halve that.
+</Callout>
+
+## Worked example: Blaze & Bloom Hair Studio
+
+*Fictional business; all figures are an illustrative example.*
+
+**Blaze & Bloom** in Bristol has four stylists and gets lots of Instagram DMs asking for prices and availability, often answered hours later. They used Fresha but hadn't switched on deposits for colour appointments.
+
+The consultant switched on deposits and a second reminder, and set up a Meta inbox auto-reply (using Meta Business Suite's built-in automated responses, with saved answers for prices) that sends the booking link and the top five price questions. A monthly AI-drafted message invites clients who haven't visited in 8 weeks to rebook.
+
+**Outcome (illustrative):** no-shows fell from about 14 to 6 a month (around £400 a month recovered at an average £50 appointment), and DM bookings rose because replies were instant.
+
+## Tools
+
+<Callout type="changes" title="Changes fast: checked 3 December 2026">
+Booking software pricing varies a lot: some charge per staff member, some take commission on new marketplace clients, some quote only. Check current UK prices.
+</Callout>
+
+| Tool | What it does | Approximate UK cost 🔄 |
+|---|---|---|
+| **Fresha** | Booking, payments, marketing | Subscription plans recently introduced (around £10–£15 per bookable member); commission on new marketplace clients |
+| **Phorest, Timely, Booksy, Square Appointments** | Booking, reminders, marketing | Roughly £20–£100+/month depending on product and team size |
+| **Cliniko, Jane, Pabau** | Clinic booking and records | Roughly £40–£150+/month depending on practitioners |
+| **Meta Business Suite** | Instagram and Facebook inbox, automated replies | Free |
+
+## Hands-on exercise
+
+<Exercise minutes={8} title="Calculate the no-show cost">
+
+For a salon or clinic you know (or Blaze & Bloom), estimate: appointments per week, no-show rate, average appointment value. Calculate the monthly loss. Then list the booking-system settings you would check first.
+
+**Expected result:** a monthly loss figure (e.g. 3 no-shows a week × £50 × 4.3 weeks ≈ £645), and a short checklist of settings: deposits, reminders (how many, when), cancellation policy, rebooking prompts and online booking link in social profiles.
+
+</Exercise>
+
+## Common mistakes
+
+1. **Building what the booking system already does.** Set it up properly first.
+2. **Putting health or treatment notes into general AI tools.** Health data needs extra protection.
+3. **Using AI images in place of real work.** Clients want to see real results (with consent).
+
+## Key takeaways
+
+- Appointment businesses sell **time slots**; empty slots are lost for good.
+- **Booking-system optimisation** (deposits, reminders, rebooking) is usually the first and biggest win.
+- Then add **instant DM replies, gap-filling, reviews and social content**.
+- **Health data** in clinics needs extra care and stays out of general AI tools.

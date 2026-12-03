@@ -1,0 +1,98 @@
+---
+title: "Local retail and e-commerce"
+module: 7
+lesson: "7.6"
+minutes: 6
+objectives:
+  - Describe the workflows of a small shop or online seller
+  - Identify the top five AI opportunities, from product descriptions to customer service
+  - Recognise consumer-law points that affect AI-written content and replies
+lastChecked: 2026-12-03
+quiz: l07-06
+---
+
+## Why this matters
+
+Independent shops, online sellers and those doing both (a builders' merchant with a web shop, a garden centre, a gift shop on Etsy) have high volumes of repetitive text: product descriptions, customer questions, order updates and returns. That makes them a good fit for AI. Many already use platforms with AI built in, so your value lies in setting it up well and connecting the gaps.
+
+## Core explanation
+
+### How a small retailer works
+
+```mermaid
+flowchart TB
+  A["Products added<br/>photos, descriptions,<br/>prices, stock"] --> B["Customers browse<br/>and ask questions"]
+  B --> C["Orders<br/>online or in store"]
+  C --> D["Fulfilment and<br/>delivery updates"]
+  D --> E["Returns, reviews,<br/>repeat purchase emails"]
+```
+
+The common pain points are writing **product descriptions** for hundreds of items, answering the **same customer questions** ("where's my order?", "does this fit?", "can I return it?"), keeping **stock in sync** between shop and website, and finding time for **email marketing**.
+
+### The top five opportunities
+
+| # | Opportunity | Difficulty (1–5) |
+|---|---|---|
+| 1 | **Product descriptions and SEO titles** in bulk, from supplier data and the owner's notes | 1–2 |
+| 2 | **Customer-service replies**: order status, returns, sizing, using the shop's own policies | 2–3 |
+| 3 | **Email marketing**: drafted campaigns, abandoned-basket and repeat-purchase sequences | 1–2 |
+| 4 | **Review requests and replies** | 1 |
+| 5 | **Weekly sales and stock summary** | 2–3 |
+
+Platforms such as **Shopify, Wix, Squarespace, WooCommerce, Etsy and eBay** now include AI writing tools for product descriptions and marketing. Email tools such as **Klaviyo and Mailchimp** have AI drafting too. Check what the client's plan already includes.
+
+### Consumer law points
+
+- **Descriptions must be accurate.** Under consumer protection law, misleading product claims are unlawful. AI must not invent materials, sizes, certifications or benefits.
+- **Returns information must be right.** Online buyers usually have a 14-day right to cancel under the Consumer Contracts Regulations. An AI reply that gets this wrong could mislead customers. Feed the bot the shop's actual policy and have a person handle disputes.
+- **Fake reviews are banned** (lesson 6.6).
+
+<Callout type="tip">
+For bulk product descriptions, give the AI a spreadsheet of facts per product (material, size, colour, care instructions) and a description template. It should only use facts from the row. Check a sample of 10% before uploading.
+</Callout>
+
+## Worked example: Hollins Garden & Home
+
+*Fictional business; all figures are an illustrative example.*
+
+**Hollins Garden & Home** in Shrewsbury is a family garden centre with a Shopify shop of 900 products. Half the products had only the supplier's one-line description, and the owner, Ruth Hollins, estimated it would take 150 hours to write them all.
+
+The consultant exported the product data, added a "facts" column from supplier spec sheets, and used an AI assistant to draft descriptions in batches of 25 using a template in Ruth's voice. Staff checked each batch against the facts column before importing.
+
+**Outcome (illustrative):** 450 descriptions were written and checked in about 30 hours instead of an estimated 150. Search traffic to product pages rose over the following three months (other factors also changed, so this isn't solely due to the descriptions).
+
+## Tools
+
+<Callout type="changes" title="Changes fast: checked 3 December 2026">
+E-commerce plan prices and card rates change; promotional offers are common. Prices below exclude VAT.
+</Callout>
+
+| Tool | What it does | Approximate UK cost 🔄 |
+|---|---|---|
+| **Shopify** | Online shop with built-in AI writing tools | Basic about £19/month (annual) or £25 monthly; Grow about £49/£65 |
+| **Wix, Squarespace, WooCommerce** | Websites and shops | Roughly £10–£40/month, plus hosting for WooCommerce |
+| **Klaviyo, Mailchimp** | Email marketing with AI drafting | Free tiers for small lists; paid from roughly £15–£40/month |
+| **Gorgias, Tidio or the platform's own inbox** | Customer-service inbox with AI-assisted replies | Free tiers; paid from roughly £20–£60/month |
+
+## Hands-on exercise
+
+<Exercise minutes={8} title="Write a fact-locked product description prompt">
+
+Write a prompt that turns one row of product facts into a 60–80 word description, a 60-character SEO title, and a list of facts it used. Test it on three products from any online shop.
+
+**Expected result:** three descriptions that use only the facts given, with no invented claims. If the AI adds anything not in the facts (e.g. "eco-friendly" when that wasn't stated), tighten the prompt with "use only the facts provided; if something is unknown, leave it out".
+
+</Exercise>
+
+## Common mistakes
+
+1. **Publishing bulk AI descriptions unchecked.** Invented claims can mislead customers.
+2. **Letting a bot argue about refunds.** Disputes go to a person.
+3. **Ignoring built-in platform AI.** It's often included already.
+
+## Key takeaways
+
+- Retailers have **lots of repetitive text**: descriptions, customer questions and marketing.
+- Top wins: **product descriptions, customer-service replies, email marketing, reviews and weekly summaries**.
+- Use **fact-locked prompts** and sample checks to keep content accurate.
+- Returns and product information must reflect **consumer law and the shop's actual policy**.
